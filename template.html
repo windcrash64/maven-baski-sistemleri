@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Dijital baskı sistemlerinden bir ön inceleme seçkisi.">
+  <title>Baskı Sistemleri | Ürün ön izlemesi</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="./" aria-label="Baskı Sistemleri ana sayfa"><span class="mark" aria-hidden="true"></span>Baskı Sistemleri</a>
+    <nav aria-label="Ana menü">
+      <a href="#modeller">Modeller</a>
+      <a href="{{MAVEN}}">Maven <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Ürün ön izlemesi</p>
+        <h1>Dijital baskı<br>sistemleri</h1>
+        <p>Baskı teknolojilerini ve seçili modellerin teknik özelliklerini inceleyin.</p>
+        <a class="button" href="#modeller">Modelleri incele <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="./images/{{HERO_IMAGE}}" alt="{{HERO_MODEL}}" fetchpriority="high">
+        <figcaption>{{HERO_MODEL}}</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap catalog" id="modeller" aria-labelledby="catalog-title">
+    <div class="section-head">
+      <h2 id="catalog-title">Seçili modeller</h2>
+      <p>Model adları ve teknik bilgiler üretici broşürlerinden alınmıştır. Seçki ön inceleme amaçlıdır.</p>
+    </div>
+    {{CARDS}}
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner"><span>Baskı Sistemleri · Ürün ön izlemesi</span><a href="{{MAVEN}}">Maven kurumsal sitesine git <span aria-hidden="true">↗</span></a></div>
+</footer>
+</body>
+</html>

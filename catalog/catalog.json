@@ -1,0 +1,160 @@
+{
+  "families": [
+    {
+      "id": "uv-flatbed",
+      "tr": "UV Düz Tabla",
+      "en": "UV Flatbed"
+    },
+    {
+      "id": "uv-roll",
+      "tr": "UV Rulodan Ruloya",
+      "en": "UV Roll-to-Roll"
+    },
+    {
+      "id": "uv-hybrid",
+      "tr": "Hibrit UV",
+      "en": "Hybrid UV"
+    }
+  ],
+  "products": [
+    {
+      "id": "aj-2513-uv-aj-2513t-uv",
+      "model": "AJ-2513 UV / AJ-2513T UV",
+      "family": "uv-flatbed",
+      "image": "images/aj-2513-uv-aj-2513t-uv.webp",
+      "source": {
+        "file": "AIN-2513UV-01(3)(1)(3)(1)(1).pdf",
+        "page": 1
+      },
+      "sources": [
+        {
+          "file": "AIN-2513UV-01(3)(1)(3)(1)(1).pdf",
+          "page": 2
+        }
+      ],
+      "summary": {
+        "tr": "Ricoh kafa seçenekli çok amaçlı UV düz tabla yazıcı ailesi.",
+        "en": "Multipurpose UV flatbed printer family with Ricoh printhead options."
+      },
+      "specs": [
+        {
+          "tr": "Baskı kafası",
+          "en": "Printhead",
+          "value": "Ricoh Gen5 / Gen6 | Epson T3200 (opt.)"
+        },
+        {
+          "tr": "Baskı alanı",
+          "en": "Print area",
+          "value": "2,500 × 1,300 mm"
+        },
+        {
+          "tr": "Mürekkep",
+          "en": "Ink",
+          "value": "LED UV"
+        }
+      ],
+      "status": "verified",
+      "notes": null,
+      "scope": "primary",
+      "variants": [
+        "AJ-2513 UV",
+        "AJ-2513T UV"
+      ]
+    },
+    {
+      "id": "aj-1602-uv",
+      "model": "AJ-1602 UV",
+      "family": "uv-roll",
+      "image": "images/aj-1602-uv.webp",
+      "source": {
+        "file": "AIN-1602UV(1).pdf",
+        "page": 1
+      },
+      "sources": [
+        {
+          "file": "AIN-1602UV(1).pdf",
+          "page": 2
+        }
+      ],
+      "summary": {
+        "tr": "Film ve rulo medyaya UV baskı için kompakt sistem.",
+        "en": "Compact UV printer for film and roll media."
+      },
+      "specs": [
+        {
+          "tr": "Baskı kafası",
+          "en": "Printhead",
+          "value": "2 × I1600-U1 | I3200-U1 (opt.)"
+        },
+        {
+          "tr": "Baskı genişliği",
+          "en": "Print width",
+          "value": "1,600 mm"
+        },
+        {
+          "tr": "Mürekkep",
+          "en": "Ink",
+          "value": "CMYK / W + CMYK"
+        }
+      ],
+      "status": "verified",
+      "notes": null,
+      "scope": "primary",
+      "variants": []
+    },
+    {
+      "id": "aj-1800h-aj-1800ht",
+      "model": "AJ-1800H / AJ-1800HT",
+      "family": "uv-hybrid",
+      "image": "images/aj-1800h-aj-1800ht.webp",
+      "source": {
+        "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+        "page": 1
+      },
+      "sources": [
+        {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "page": 2
+        }
+      ],
+      "summary": {
+        "tr": "1,8 m hibrit UV yazıcı ailesi.",
+        "en": "1.8 m hybrid UV printer family."
+      },
+      "specs": [
+        {
+          "tr": "Baskı genişliği",
+          "en": "Print width",
+          "value": "1.8 m"
+        },
+        {
+          "tr": "Baskı kafası",
+          "en": "Printhead",
+          "value": "Ricoh Gen5 / Gen6 | Epson T3200 (opt.)"
+        },
+        {
+          "tr": "Baskı alanı",
+          "en": "Print area",
+          "value": "1,800 × 1,900 mm"
+        },
+        {
+          "tr": "Malzeme kalınlığı",
+          "en": "Media thickness",
+          "value": "≤ 29 mm"
+        },
+        {
+          "tr": "Mürekkep",
+          "en": "Ink",
+          "value": "LED UV"
+        }
+      ],
+      "status": "verified",
+      "notes": null,
+      "scope": "primary",
+      "variants": [
+        "AJ-1800H",
+        "AJ-1800HT"
+      ]
+    }
+  ]
+}
