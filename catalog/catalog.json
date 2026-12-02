@@ -51,6 +51,11 @@
           "tr": "Mürekkep",
           "en": "Ink",
           "value": "LED UV"
+        },
+        {
+          "tr": "Malzeme kalınlığı",
+          "en": "Media thickness",
+          "value": "1–100 mm"
         }
       ],
       "status": "verified",

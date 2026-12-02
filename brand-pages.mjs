@@ -44,7 +44,9 @@ export function comparisonPage({products,families,escape,displaySpec}) {
   const rows = fields.map(field => {
     const cells = products.map(p => {
       const spec = p.specs.find(s=>s.tr === field);
-      return `<td><small>${escape(families.get(p.family))}</small>${spec ? escape(displaySpec(spec)) : '<span class="unspecified">Belirtilmemiş</span>'}</td>`;
+      const fallback = field === 'Baskı genişliği' && p.family === 'uv-flatbed' ? 'Tabla ölçüsüne bakın' :
+        field === 'Baskı alanı' && p.family === 'uv-roll' ? 'Rulo besleme' : 'Katalog kaydında yok';
+      return `<td><small>${escape(p.model)}</small>${spec ? escape(displaySpec(spec)) : '<span class="unspecified">'+fallback+'</span>'}</td>`;
     });
     return `<tr><th scope="row">${field}</th>${cells.join('')}</tr>`;
   });

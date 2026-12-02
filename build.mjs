@@ -37,7 +37,7 @@ const plates = {
 };
 const hero = products.find(item => item.id === 'aj-2513-uv-aj-2513t-uv') ?? products[0];
 const cover = hero.id === 'aj-2513-uv-aj-2513t-uv' ? plates[hero.id] : null;
-const turkishNumber = new Intl.NumberFormat('tr-TR', {maximumFractionDigits: 10});
+const turkishNumber = new Intl.NumberFormat('tr-TR', {maximumFractionDigits: 10, useGrouping:false});
 function displaySpec(spec) {
   if (['Baskı alanı', 'Baskı genişliği', 'Tabla ölçüsü', 'Baskı boyutu'].includes(spec.tr)) {
     return spec.value.replace(/(?<![\w.,])\d+(?:,\d{3})*(?:\.\d+)?(?![\w.,])/g, value =>
