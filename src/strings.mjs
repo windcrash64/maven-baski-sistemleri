@@ -1,6 +1,11 @@
 // Every reader-visible string outside the catalogue. Turkish first, English second.
 // build.mjs refuses to run if the two locales do not have the same keys.
 
+import {readFileSync} from 'node:fs';
+// The brand name lives in site.json only (still an open decision).
+export const site = JSON.parse(readFileSync(new URL('../site.json', import.meta.url), 'utf8'));
+const NAME = site.name;
+
 export const strings = {
   tr: {
     langName: 'Türkçe',
@@ -18,7 +23,7 @@ export const strings = {
     heroCaption: (model, mw, pw) => `${model}: makine eni ${mw}, baskı eni ${pw}. Fotoğraf şeritle aynı ölçekte.`,
     tapeLabel: 'Baskı enine göre makineler, 0 ile 5,4 metre arası',
     tapeCount: n => `${n} makine`,
-    stemsLegend: 'Şeridin altındaki her çizgi bir baskı eni; sayı o ende kaç makine olduğunu, çizginin boyu da çokluğunu gösterir. Çizgiye basınca o endeki makineler açılır.',
+    stemsLegend: 'Şeridin altındaki her çizgi bir baskı eni; sayı o ende kaç makine olduğunu, çizginin boyu da çokluğunu gösterir. Her endeki makineler hemen aşağıdaki listede.',
     byWidthTitle: 'Ene göre',
     byWidthLead: 'Rulo makinelerde baskı eni, düz tablalarda tablanın uzun kenarı.',
     boardTitle: '122 × 244 levha hangi tablaya sığar?',
@@ -32,7 +37,7 @@ export const strings = {
     familyRange: (a, b) => a === b ? a : `${a} – ${b}`,
     seeFamily: 'Aileyi aç',
     mavenTitle: 'Teklif, kurulum ve servis Maven’de',
-    mavenText: 'Baskı Sistemleri Maven’in makine markası. Bir modelde “Teklif isteyin” dediğinizde Maven’in teklif sayfası o model seçili açılır.',
+    mavenText: `${NAME} Maven’in makine markası. Bir modelde “Teklif isteyin” dediğinizde Maven’in teklif sayfası o model seçili açılır.`,
     mavenLink: 'Maven’e git',
     footerNote: 'Teknik değerler üreticinin broşür ve föylerinden alındı; her değerin yanında sayfası yazar.',
     footerCatalogue: n => `Katalog: ${n} model`,
@@ -57,7 +62,8 @@ export const strings = {
     printsOnSource: p => `Broşürdeki uygulama listesi, s. ${p}`,
     speedsTitle: 'Baskı hızı',
     speedsLead: 'Föydeki her mod ayrı satırda. Hız, kafa ve mod seçimine göre değişir.',
-    speedPerTime: 'Bu satırda föy alan hızı değil süre veriyor.',
+    perSheetMode: 'Sayfa süresi',
+    perSheet: (sheet, min) => `${sheet} sayfa ${min} dk`,
     specsTitle: 'Teknik değerler',
     specsNote: 'Föyde yazmayan değerler listede yok. Sağdaki sayı, değerin geçtiği föy sayfası.',
     extrasTitle: 'Föyde ayrıca yazanlar',
@@ -92,7 +98,7 @@ export const strings = {
     noResults: 'Bu aramayla eşleşen makine yok. Daha kısa bir şey yazın ya da aileyi “Hepsi” yapın.',
     noJs: 'Arama için JavaScript gerekiyor; liste yine de tam.',
     // brand
-    brandTitle: 'Baskı Sistemleri',
+    brandTitle: NAME,
     brandLead: 'Maven’in makine markası. Bu sitede makineler; teklif, kurulum, sarf ve servis Maven’de.',
     brandBody1: 'Makineleri tek bir ölçüye göre dizdik: ne kadar geniş bastıkları. Atölyede ilk soru da bu. Sonra kafa, mürekkep ve hız gelir. Her değer üreticinin broşüründen, sayfa numarasıyla.',
     brandBody2: 'Katalog Maven’in kurumsal sitesiyle ortak. Bir değer düzeltildiğinde iki sitede birden düzelir.',
@@ -100,6 +106,7 @@ export const strings = {
     notFoundTitle: 'Bu sayfa yok',
     notFoundText: 'Adres değişmiş olabilir. Makineler ene göre burada:',
     unknown: '—',
+    ogAlt: `${NAME}: makineler sarı bir şerit metre üstünde, baskı enine göre dizili`,
   },
   en: {
     langName: 'English',
@@ -117,7 +124,7 @@ export const strings = {
     heroCaption: (model, mw, pw) => `${model}: machine width ${mw}, print width ${pw}. Photo drawn to the same scale as the tape.`,
     tapeLabel: 'Machines by print width, 0 to 5.4 metres',
     tapeCount: n => `${n} machine${n === 1 ? '' : 's'}`,
-    stemsLegend: 'Each line under the tape is one print width; the number says how many machines print that wide, and the line grows with it. Click a line to see those machines.',
+    stemsLegend: 'Each line under the tape is one print width; the number says how many machines print that wide, and the line grows with it. The machines at each width are listed right below.',
     byWidthTitle: 'By width',
     byWidthLead: 'Print width for roll machines, the long side of the bed for flatbeds.',
     boardTitle: 'Which bed takes a 122 × 244 board?',
@@ -131,7 +138,7 @@ export const strings = {
     familyRange: (a, b) => a === b ? a : `${a} – ${b}`,
     seeFamily: 'Open family',
     mavenTitle: 'Quotes, installation and service through Maven',
-    mavenText: 'Baskı Sistemleri is Maven’s machine brand. When you ask for a quote on a model, Maven’s quote page opens with that model already selected.',
+    mavenText: `${NAME} is Maven’s machine brand. When you ask for a quote on a model, Maven’s quote page opens with that model already selected.`,
     mavenLink: 'Go to Maven',
     footerNote: 'Technical values come from the manufacturer’s brochures and sheets; each value shows its page.',
     footerCatalogue: n => `Catalogue: ${n} models`,
@@ -154,7 +161,8 @@ export const strings = {
     printsOnSource: p => `Applications list in the brochure, p. ${p}`,
     speedsTitle: 'Print speed',
     speedsLead: 'Each mode on the sheet gets its own row. Speed depends on the heads and the mode.',
-    speedPerTime: 'For this row the sheet gives a time, not an area rate.',
+    perSheetMode: 'Time per sheet',
+    perSheet: (sheet, min) => `${sheet} sheet ${min} min`,
     specsTitle: 'Technical values',
     specsNote: 'Values the sheet does not print are left out. The number on the right is the sheet page.',
     extrasTitle: 'Also on the sheet',
@@ -187,7 +195,7 @@ export const strings = {
     resultsCount: n => `${n} machine${n === 1 ? '' : 's'}`,
     noResults: 'No machine matches that search. Try something shorter, or set the family to “All”.',
     noJs: 'Search needs JavaScript; the full list is still here.',
-    brandTitle: 'Baskı Sistemleri',
+    brandTitle: NAME,
     brandLead: 'Maven’s machine brand. The machines are here; quotes, installation, supplies and service are at Maven.',
     brandBody1: 'We laid the machines out by one measurement: how wide they print. It’s the first question in any print shop. Heads, ink and speed come after. Every value comes from the manufacturer’s brochure, with its page number.',
     brandBody2: 'The catalogue is shared with Maven’s company site. When a value is corrected, it changes on both sites.',
@@ -195,6 +203,7 @@ export const strings = {
     notFoundTitle: 'This page doesn’t exist',
     notFoundText: 'The address may have changed. The machines, by width, are here:',
     unknown: '—',
+    ogAlt: `${NAME}: machines laid out on a yellow tape measure by print width`,
   },
 };
 

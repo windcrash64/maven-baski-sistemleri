@@ -5,7 +5,7 @@
 import {readFile, writeFile, mkdir, rm, cp, readdir} from 'node:fs/promises';
 import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {strings, familyCopy} from './src/strings.mjs';
+import {strings, familyCopy, site} from './src/strings.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const out = resolve(root, 'dist');
@@ -26,6 +26,9 @@ for (const f of families) {
 }
 const byId = new Map(products.map(p => [p.id, p]));
 const maven = new URL(process.env.MAVEN_URL || 'https://meric-baski.vercel.app/');
+// Absolute origin for OG and hreflang: site.json "url" once the domain is decided, else the Vercel deployment URL.
+const origin = site.url ? site.url.replace(/\/$/, '') : process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '';
+const NAME = site.name;
 
 // i18n parity: same keys in both locales, or no build.
 {
@@ -48,13 +51,42 @@ const appPhotos = {
   ]},
 };
 
+// Pixel size of the plate images (WebP header), so the browser reserves their space.
+async function webpSize(file) {
+  const b = await readFile(file), kind = b.toString('ascii', 12, 16);
+  if (kind === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+  if (kind === 'VP8L') { const n = b.readUInt32LE(21); return [(n & 0x3fff) + 1, ((n >> 14) & 0x3fff) + 1]; }
+  if (kind === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+  throw new Error('not a webp: ' + file);
+}
+const plateSize = {};
+for (const f of new Set([...Object.values(plates).map(x => x.file), ...Object.values(appPhotos).flatMap(x => x.files.map(y => y.file))])) plateSize[f] = await webpSize(resolve(root, 'public/plates', f));
+const dims = f => `width="${plateSize[f][0]}" height="${plateSize[f][1]}"`;
+
 // ---------- helpers ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const MAKERS = Object.keys(config.manufacturerDisplayNames);
 const makerRe = new RegExp(`\\b(${[...MAKERS, 'AINKJET', 'ORIC'].join('|')})\\b\\s*`, 'gi');
 // Every catalogue string passes through here. With the brand switch off, maker names are removed.
 const scrub = s => SHOW_BRAND ? String(s ?? '') : String(s ?? '').replace(makerRe, '').replace(/^[,;:\s]+/, '');
-const tx = (o, loc) => esc(scrub(o?.[loc]));
+// Display-only typography: "2500 x 1300" -> "2500 × 1300". The catalogue text itself is not changed.
+const times = t => t.replace(/(\d)\s*[x×*]\s*(?=\d)/g, '$1 × ');
+const tx = (o, loc) => esc(times(scrub(o?.[loc])));
+// Some sheets print the bed size in a row labelled "Printing Width"; the catalogue quotes that label.
+// On the page the row is already labelled "print area", so show the plain value.
+function specText(k, spec, loc) {
+  const a = typeof spec.value === 'string' && spec.value.match(/^(\d+)\s*x\s*(\d+)$/);
+  if (k === 'printArea' && a && /Printing Width/.test(spec.text.en)) return `${a[1]} × ${a[2]} mm`;
+  // "Renkler: C, M, Y…" under the label "Renkler": drop the repeated label when a value follows it directly.
+  const label = specMeta.labels[k]?.[loc], text = scrub(spec.text[loc]), lc = loc === 'tr' ? 'tr-TR' : 'en-GB';
+  if (label && text.toLocaleLowerCase(lc).startsWith(label.toLocaleLowerCase(lc))) {
+    const rest = text.slice(label.length).match(/^\s*:\s*(.+)$|^\s+([\dA-ZÇĞİÖŞÜ].*)$/su);
+    if (rest) return esc(times((rest[1] ?? rest[2]).replace(/^./u, c => c.toLocaleUpperCase(lc))));
+  }
+  return tx(spec.text, loc);
+}
+// Rows where the sheet gives a time per sheet ("A2 sheet in 10 mins") instead of m²/h.
+const perSheet = x => { const m = /A(\d)\s+sheet\s+in\s+(\d+)\s*min/i.exec(x.raw || ''); return m ? {sheet: 'A' + m[1], min: Number(m[2])} : null; };
 const makerName = p => SHOW_BRAND ? config.manufacturerDisplayNames[p.brand] : null;
 const HIDDEN_EXTRAS = new Set(['brand-oric', 'cover-icons', 'catalogue-advantages', 'tag']); // provenance and marketing tags, not machine facts
 
@@ -121,13 +153,30 @@ function tapeScale(loc) {
   return `<div class="tape-band" aria-hidden="true">${s}<span class="tape-unit">m</span></div>`;
 }
 // marks: [{mm, href, label, count, active}]
+// Marks closer than CLUSTER_MM share one link: at the smallest width where the links are
+// active (64rem) 160 mm of tape is ~27 px, so every slot clears the 24 px target minimum.
+const CLUSTER_MM = 160;
+function hitSlots(marks) {
+  const sorted = [...marks].sort((a, b) => a.mm - b.mm), clusters = [];
+  for (const m of sorted) { const c = clusters.at(-1); if (c && m.mm - c.at(-1).mm < CLUSTER_MM) c.push(m); else clusters.push([m]); }
+  return clusters.map((c, i) => {
+    const prev = clusters[i - 1], next = clusters[i + 1];
+    const lo = Math.max(prev ? (prev.at(-1).mm + c[0].mm) / 2 : 0, c[0].mm - 150);
+    const hi = Math.min(next ? (c.at(-1).mm + next[0].mm) / 2 : TAPE_MM, c.at(-1).mm + 150);
+    return {lo, hi, href: c[0].href, label: c.map(m => m.label).join('; ')};
+  });
+}
 function tape({loc, marks = [], fill = null, label, photo = null, compact = false, legend = ''}) {
   const L = strings[loc];
   const max = Math.max(1, ...marks.map(m => m.count || 1));
-  const stems = marks.map((m, i) => `<a class="stem${m.active ? ' is-active' : ''}" href="${esc(m.href)}" style="left:${pct(m.mm)};--h:${(0.35 + 0.65 * (m.count || 1) / max).toFixed(3)}" aria-label="${esc(m.label)}"><span class="stem-line"></span>${compact ? `<span class="stem-w${i % 2 ? ' low' : ''}">${esc(m.short)}</span>` : `<span class="stem-count">${m.count}</span>`}</a>`).join('');
+  const byMm = [...marks].sort((a, b) => a.mm - b.mm);
+  const crowded = m => { const i = byMm.indexOf(m); return i > 0 && m.mm - byMm[i - 1].mm < CLUSTER_MM && !crowded(byMm[i - 1]); };
+  const vis = byMm.map((m, i) => `<span class="stem${m.active ? ' is-active' : ''}" style="left:${pct(m.mm)};--h:${(0.35 + 0.65 * (m.count || 1) / max).toFixed(3)}"><span class="stem-line"></span>${compact ? `<span class="stem-w${i % 2 ? ' low' : ''}">${esc(m.short)}</span>` : `<span class="stem-count${crowded(m) ? ' low' : ''}">${m.count}</span>`}</span>`).join('');
+  const hits = hitSlots(marks).map(h => `<a class="hit" href="${esc(h.href)}" style="left:${pct(h.lo)};width:${pct(h.hi - h.lo)}" aria-label="${esc(h.label)}"><span class="hit-tip${h.lo > TAPE_MM * .6 ? ' end' : ''}" aria-hidden="true">${esc(h.label)}</span></a>`).join('');
+  const stems = marks.length ? `<div class="stems-vis" aria-hidden="true">${vis}</div><div class="hits">${hits}</div>` : '';
   const fillEl = fill ? `<span class="tape-fill" style="left:${pct(fill.from)};width:${pct(fill.to - fill.from)}"></span>` : '';
   const photoEl = photo ? `<div class="tape-stage"><img src="${esc(photo.src)}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}" style="left:${pct(photo.from)};width:${pct(photo.to - photo.from)}"${photo.eager ? ' fetchpriority="high"' : ' loading="lazy"'}></div>` : '';
-  return `<figure class="tape${compact ? ' tape--compact' : ''}" role="group" aria-label="${esc(label)}">
+  return `<figure class="tape${compact ? ' tape--compact' : ''}" aria-label="${esc(label)}">
   ${photoEl}<div class="tape-body">${fillEl}${tapeScale(loc)}</div>${stems ? `<div class="stems">${stems}</div>` : ''}${legend ? `<figcaption class="stems-legend">${legend}</figcaption>` : ''}
 </figure>`;
 }
@@ -140,6 +189,7 @@ function groupByWidth(list) {
 // ---------- page shell ----------
 const css = await readFile(resolve(root, 'src/styles.css'), 'utf8');
 const cssHash = (await import('node:crypto')).createHash('sha1').update(css).digest('hex').slice(0, 8);
+const jsHash = (await import('node:crypto')).createHash('sha1').update(await readFile(resolve(root, 'src/compare.js'))).digest('hex').slice(0, 8);
 function shell({loc, title, description, path, altPath, body, page}) {
   const L = strings[loc];
   const nav = [['navMachines', R[loc].home + '#aileler'], ['navCompare', R[loc].compare], ['navBrand', R[loc].brand]]
@@ -149,24 +199,29 @@ function shell({loc, title, description, path, altPath, body, page}) {
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>${esc(title)}${title === 'Baskı Sistemleri' ? '' : ' · Baskı Sistemleri'}</title>
+<title>${esc(title)}${title === NAME ? '' : ' · ' + esc(NAME)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="alternate" hreflang="${loc}" href="${path}"><link rel="alternate" hreflang="${other(loc)}" href="${altPath}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+${origin ? `<link rel="alternate" hreflang="${loc}" href="${origin}${path}"><link rel="alternate" hreflang="${other(loc)}" href="${origin}${altPath}"><link rel="alternate" hreflang="x-default" href="${origin}${loc === 'tr' ? path : altPath}">` : ''}
+<meta property="og:type" content="website"><meta property="og:site_name" content="${esc(NAME)}"><meta property="og:locale" content="${loc === 'tr' ? 'tr_TR' : 'en_GB'}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">${origin ? `<meta property="og:url" content="${origin}${path}">` : ''}
+<meta property="og:image" content="${origin}/og${loc === 'en' ? '-en' : ''}.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(L.ogAlt)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#e6e3dc">
 <link rel="preload" href="/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v=${cssHash}">
 </head>
 <body>
 <a class="skip" href="#main">${L.skip}</a>
 <header class="site-head"><div class="wrap head-bar">
-  <a class="wordmark" href="${R[loc].home}"><span class="wm-mark" aria-hidden="true"></span><span class="wm-name">Baskı Sistemleri</span><span class="wm-sub">${L.brandSub}</span></a>
-  <nav class="head-nav" aria-label="${loc === 'tr' ? 'Ana menü' : 'Main menu'}">${nav}<a class="lang" href="${altPath}" hreflang="${other(loc)}" lang="${other(loc)}" aria-label="${L.otherLangLabel}">${L.otherLang}</a></nav>
+  <a class="wordmark" href="${R[loc].home}"><span class="wm-mark" aria-hidden="true"></span><span class="wm-name">${esc(NAME)}</span><span class="wm-sub">${L.brandSub}</span></a>
+  <nav class="head-nav" aria-label="${loc === 'tr' ? 'Ana menü' : 'Main menu'}">${nav}<a class="lang" href="${altPath}" hreflang="${other(loc)}" lang="${other(loc)}" aria-label="${L.otherLang}, ${L.otherLangLabel}">${L.otherLang}</a></nav>
 </div></header>
 <main id="main">
 ${body}
 </main>
 <footer class="site-foot"><div class="wrap foot-grid">
-  <div><p class="foot-name">Baskı Sistemleri</p><p>${L.brandSub}</p></div>
+  <div><p class="foot-name">${esc(NAME)}</p><p>${L.brandSub}</p></div>
   <p>${L.footerNote}</p>
   <p><a href="${R[loc].maven}">${L.brandMaven} ↗</a><br><span class="foot-count">${L.footerCatalogue(products.length)}</span></p>
 </div></footer>
@@ -175,6 +230,8 @@ ${body}
 const pages = [];
 const addPage = (path, html) => pages.push([path, html]);
 const img = p => `/img/${p.id}.webp`;
+// Two catalogue entries can share a model name (AJ-9060X4 UV); the variant tells them apart in lists and titles.
+const modelLabel = (p, loc) => p.model + (p.variant && products.some(x => x !== p && x.model === p.model) ? ` · ${scrub(p.variant[loc])}` : '');
 const altOf = (p, loc) => scrub(p.image.alt?.[loc] || p.model);
 
 // ---------- home ----------
@@ -190,7 +247,7 @@ function homePage(loc) {
   const widthRows = groups.map(([w, list]) => `<li class="w-row" id="w-${w}">
     <a class="w-fig" href="${R[loc].compare}#w-${w}">${fmtM(w, loc)}</a>
     <span class="w-bar" style="--w:${(w / TAPE_MM).toFixed(4)}" aria-hidden="true"></span>
-    <span class="w-models">${list.map(p => `<a href="${R[loc].product(p)}">${esc(p.model)}</a>`).join('<span aria-hidden="true"> · </span>')}</span>
+    <span class="w-models">${list.map(p => `<a href="${R[loc].product(p)}">${esc(modelLabel(p, loc))}</a>`).join('<span aria-hidden="true">&nbsp;· </span>')}</span>
   </li>`).join('');
 
   const beds = [];
@@ -207,7 +264,7 @@ function homePage(loc) {
       ${bedPlan(b.m, loc, true)}
       <p class="bed-size">${widthText(b.m, loc)}</p>
       <p class="bed-verdict ${boardFits(b.m) ? 'fits' : 'nofit'}">${boardFits(b.m) ? L.boardFits : L.boardNoFit}</p>
-      <p class="bed-models">${b.list.map(p => `<a href="${R[loc].product(p)}">${esc(p.model)}</a>`).join(', ')}</p>
+      <p class="bed-models">${b.list.map(p => `<a href="${R[loc].product(p)}">${esc(modelLabel(p, loc))}</a>`).join(', ')}</p>
     </li>`).join('')}</ol>
     <p class="legend"><span class="lg lg-bed"></span>${L.boardLegendBed} <span class="lg lg-board"></span>${L.boardLegendBoard}</p>
   </div></section>`;
@@ -248,7 +305,7 @@ function homePage(loc) {
   <section class="maven-sec"><div class="wrap maven-in">
     <h2 class="sec-title">${L.mavenTitle}</h2><p>${L.mavenText}</p><a class="btn" href="${R[loc].maven}">${L.mavenLink} ↗</a>
   </div></section>`;
-  return shell({loc, title: 'Baskı Sistemleri', description: L.metaHome, path: R[loc].home, altPath: R[other(loc)].home, body, page: 'home'});
+  return shell({loc, title: NAME, description: L.metaHome, path: R[loc].home, altPath: R[other(loc)].home, body, page: 'home'});
 }
 
 // Flatbed plan drawn to scale with a 122 × 244 board laid on it.
@@ -306,7 +363,7 @@ function familyPage(f, loc) {
 function productPage(p, loc) {
   const L = strings[loc], s = p.specs;
   const maker = makerName(p);
-  const sib = products.filter(x => x.family === p.family && x.id !== p.id);
+  const sib = products.filter(x => x.family === p.family && x.id !== p.id).sort((a, b) => (a.m?.w ?? 1e9) - (b.m?.w ?? 1e9) || a.model.localeCompare(b.model));
   const off = p.mw && p.m ? (p.mw - p.m.w) / 2 : 0;
   const photoOnTape = p.mw && p.mw <= TAPE_MM && p.m?.kind === 'print';
   const tapeEl = p.m ? tape({loc, label: L.tapeThis(widthText(p.m, loc)), compact: true,
@@ -315,12 +372,12 @@ function productPage(p, loc) {
   const speeds = p.speeds.length ? (() => {
     const max = Math.max(...p.speeds.map(x => num(x.value) ?? 0)) || 1;
     return `<section class="wrap block" aria-labelledby="sp-t"><h2 id="sp-t" class="sub-title">${L.speedsTitle}</h2><p class="note">${L.speedsLead}</p>
-    <ol class="speeds">${p.speeds.map(x => { const v = num(x.value); return `<li><span class="sp-mode">${tx(x.mode, loc)}${x.resolution && !String(x.mode[loc]).includes(x.resolution) ? ` · ${esc(x.resolution)}` : ''}</span>
+    <ol class="speeds">${p.speeds.map(x => { const v = num(x.value), ps = v == null ? perSheet(x) : null; return `<li><span class="sp-mode">${ps ? esc(x.resolution ? times(x.resolution) : L.perSheetMode) : `${tx(x.mode, loc)}${x.resolution && !String(x.mode[loc]).includes(x.resolution) ? ` · ${esc(x.resolution)}` : ''}`}</span>
       <span class="sp-bar" style="--v:${v ? (v / max).toFixed(3) : 0}" aria-hidden="true"></span>
-      <span class="sp-val">${v != null ? `${esc(typeof x.value === 'string' ? x.value.replace('.', loc === 'tr' ? ',' : '.') : fmtNum(v, loc))} ${unitText(x.unit, loc)}` : `<span title="${esc(L.speedPerTime)}">${esc(x.raw)}</span>`}</span>
+      <span class="sp-val">${v != null ? `${esc(typeof x.value === 'string' ? x.value.replace('.', loc === 'tr' ? ',' : '.') : fmtNum(v, loc))} ${unitText(x.unit, loc)}` : ps ? esc(L.perSheet(ps.sheet, ps.min)) : L.unknown}</span>
       <span class="pg">${L.pageAbbr} ${x.source.page}</span></li>`; }).join('')}</ol></section>`;
   })() : '';
-  const specRows = specMeta.order.filter(k => s[k]).map(k => `<div><dt>${esc(specMeta.labels[k][loc])}</dt><dd>${tx(s[k].text, loc)}</dd><dd class="pg">${L.pageAbbr} ${s[k].source.page}</dd></div>`).join('');
+  const specRows = specMeta.order.filter(k => s[k]).map(k => `<div><dt>${esc(specMeta.labels[k][loc])}</dt><dd>${specText(k, s[k], loc)}</dd><dd class="pg">${L.pageAbbr} ${s[k].source.page}</dd></div>`).join('');
   const extras = p.extras.filter(e => !HIDDEN_EXTRAS.has(e.key));
   const printsOn = p.applications ? `<ul class="prints-list">${p.applications[loc].map(a => `<li>${esc(scrub(a))}</li>`).join('')}</ul><p class="note">${L.printsOnSource(p.applications.source.page)}</p>`
     : p.printsOn ? `<p class="prints-text">${tx(p.printsOn, loc)}</p><p class="note">${L.printsOnSource(p.printsOn.source.page)}</p>` : '';
@@ -345,16 +402,16 @@ function productPage(p, loc) {
   ${tapeEl ? `<div class="wrap-wide pd-tape">${tapeEl}<p class="tape-caption">${esc(L.tapeThis(widthText(p.m, loc)))}${photoOnTape ? ' ' + esc(L.machineAtScale(fmtM(p.mw, loc))) : ''}</p></div>` : ''}
   ${bed ? `<section class="board-sec board-sec--one"><div class="wrap board-one">${bedPlan(p.m, loc, false)}<div><h2 class="sub-title">${L.boardTitle}</h2><p class="bed-verdict big ${boardFits(p.m) ? 'fits' : 'nofit'}">${boardFits(p.m) ? L.boardFits : L.boardNoFit}</p><p class="legend"><span class="lg lg-bed"></span>${L.boardLegendBed} ${widthText(p.m, loc)} <span class="lg lg-board"></span>${L.boardLegendBoard}</p></div></div></section>` : ''}
   ${printsOn ? `<section class="wrap block" aria-labelledby="po-t"><h2 id="po-t" class="sub-title">${L.printsOnTitle}</h2>${printsOn}</section>` : ''}
-  ${apps ? `<section class="wrap block"><h2 class="sub-title">${L.appPhotosTitle}</h2><div class="apps">${apps.files.map(a => `<figure><img src="/plates/${a.file}" alt="${esc(a.alt[loc])}" loading="lazy"></figure>`).join('')}</div><p class="note">${L.appPhotosCaption(apps.page)}</p></section>` : ''}
+  ${apps ? `<section class="wrap block"><h2 class="sub-title">${L.appPhotosTitle}</h2><div class="apps">${apps.files.map(a => `<figure><img src="/plates/${a.file}" ${dims(a.file)} alt="${esc(a.alt[loc])}" loading="lazy"></figure>`).join('')}</div><p class="note">${L.appPhotosCaption(apps.page)}</p></section>` : ''}
   ${speeds}
   <section class="wrap block" id="teknik" aria-labelledby="sx-t"><h2 id="sx-t" class="sub-title">${L.specsTitle}</h2><p class="note">${L.specsNote}</p>
     <dl class="specs">${specRows}</dl>
     ${extras.length ? `<h3 class="mini-title">${L.extrasTitle}</h3><dl class="specs specs--extras">${extras.map(e => `<div><dt>${tx(e.label, loc)}</dt><dd>${tx(e.text, loc)}</dd><dd class="pg">${L.pageAbbr} ${e.source.page}</dd></div>`).join('')}</dl>` : ''}
     <p class="source-line"><strong>${L.sourceLine}:</strong> ${sources}</p>
   </section>
-  ${plate ? `<section class="wrap block"><h2 class="sub-title">${L.drawingTitle}</h2><figure class="plate"><img src="/plates/${plate.file}" alt="${esc(`${p.model}: ${L.drawingTitle}`)}" loading="lazy"><figcaption>${esc(L.drawingCaption(p.model, plate.page))}</figcaption></figure></section>` : ''}
+  ${plate ? `<section class="wrap block"><h2 class="sub-title">${L.drawingTitle}</h2><figure class="plate"><img src="/plates/${plate.file}" ${dims(plate.file)} alt="${esc(`${p.model}: ${L.drawingTitle}`)}" loading="lazy"><figcaption>${esc(L.drawingCaption(p.model, plate.page))}</figcaption></figure></section>` : ''}
   ${sib.length ? `<nav class="wrap block sib" aria-labelledby="sib-t"><h2 id="sib-t" class="sub-title">${L.sameFamily}</h2><ul>${sib.map(x => `<li><a href="${R[loc].product(x)}"><span class="sib-m"><span lang="en">${esc(x.model)}</span>${x.variant ? `<small>${tx(x.variant, loc)}</small>` : ''}</span><span class="sib-w">${widthText(x.m, loc)}</span></a></li>`).join('')}</ul></nav>` : ''}`;
-  return shell({loc, title: p.model, description: scrub(p.summary[loc]), path: R[loc].product(p), altPath: R[other(loc)].product(p), body, page: 'navMachines'});
+  return shell({loc, title: modelLabel(p, loc), description: scrub(p.summary[loc]), path: R[loc].product(p), altPath: R[other(loc)].product(p), body, page: 'navMachines'});
 }
 
 // ---------- compare / search ----------
@@ -384,7 +441,7 @@ function comparePage(loc) {
   <noscript><p class="wrap note">${L.noJs}</p></noscript>
   <div class="wrap"><table class="cmp"><thead><tr><th scope="col">${L.colModel}</th><th scope="col">${L.colWidth}</th><th scope="col">${L.colFamily}</th><th scope="col">${L.colHeads}</th><th scope="col">${L.colInk}</th><th scope="col">${L.colSpeed}</th></tr></thead><tbody>${rows}</tbody></table>
   <p class="empty" data-empty hidden>${L.noResults}</p></div>
-  <script src="/compare.js" defer></script>`;
+  <script src="/compare.js?v=${jsHash}" defer></script>`;
   return shell({loc, title: L.compareTitle, description: L.compareLead, path: R[loc].compare, altPath: R[other(loc)].compare, body, page: 'navCompare'});
 }
 function maker(p) { return makerName(p); }
@@ -420,6 +477,10 @@ await writeFile(resolve(out, '404.html'), notFound());
 await writeFile(resolve(out, 'styles.css'), css);
 await cp(resolve(root, 'src/compare.js'), resolve(out, 'compare.js'));
 await cp(resolve(root, 'public'), out, {recursive: true});
+await writeFile(resolve(out, 'site.webmanifest'), JSON.stringify({
+  name: NAME, short_name: NAME, lang: 'tr', start_url: '/', display: 'browser', background_color: '#e6e3dc', theme_color: '#e6e3dc',
+  icons: [{src: '/icon-192.png', sizes: '192x192', type: 'image/png'}, {src: '/icon-512.png', sizes: '512x512', type: 'image/png'}, {src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml'}],
+}, null, 2));
 await mkdir(resolve(out, 'img'), {recursive: true});
 for (const p of products) await cp(cat(p.image.web), resolve(out, 'img', p.id + '.webp'));
 

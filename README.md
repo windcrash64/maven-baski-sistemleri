@@ -36,6 +36,20 @@ node scripts/sync-catalogue.mjs --from ../meric-baski/catalogue
 
 Site tek bir JSON kataloğundan üretilen statik sayfalar; bileşen çatısı, istemci tarafı yönlendirme ya da görsel işleme gerekmiyor. Sıfır bağımlılıklı `build.mjs` (~450 satır) `npm install` olmadan Vercel’de çalışır ve kurumsal sitenin Astro sürümünden bağımsız kalır. Katalog ortak olduğu için iki sitenin aynı çatıyı kullanması gerekmiyor.
 
+## Marka adı, paylaşım görseli, ikonlar
+
+Ad ve alan adı henüz kesin değil (Nalba’nın kararı). İkisi de yalnız `site.json`’da: `name` her sayfaya, başlığa, `site.webmanifest`’e ve OG etiketlerine build sırasında yazılır; `url` doluysa OG ve hreflang adresleri ondan, boşsa Vercel’in deployment adresinden (`VERCEL_URL`) üretilir. Ad değişince görselleri yeniden çizin:
+
+```sh
+PLAYWRIGHT_DIR=<playwright kurulu klasör> node scripts/brand-assets.mjs
+```
+
+Bu, sitenin kendi yazı tipi ve şerit motifiyle `public/og.png`, `og-en.png` (1200×630), `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` dosyalarını yazar. Şeritteki çizgiler katalogdaki baskı enleri; üretilmiş görsel yok.
+
+## Canlı test döngüsü
+
+`scripts/live-test/`: yerel sunucu (Vercel’in `trailingSlash` ve 404 davranışı), 3 genişlikte tam tarama, akışlar, klavye odağı, axe, ekran görüntüleri, OG/manifest kontrolü ve Lighthouse. Kullanım `flows.mjs`’in başında; son rapor `docs/overnight-2026-12-07/live-test-report.md`.
+
 ## Görseller
 
 Ürün fotoğrafları yalnızca katalogdaki broşür görselleridir (`catalogue/images/`). `public/plates/` içinde aralık sitesinden kalan dört gerçek broşür görseli var: AJ-2513 ve AJ-1800H ölçülü çizimleri, AJ-1602 UV uygulama fotoğrafları (hepsi ilgili broşürün 2. sayfası). Üretilmiş görsel kullanılmaz.
