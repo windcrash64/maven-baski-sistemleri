@@ -1,0 +1,3658 @@
+{
+  "family": {
+    "id": "uv-roll",
+    "label": {
+      "tr": "UV Rulodan Ruloya",
+      "en": "UV Roll-to-Roll"
+    }
+  },
+  "products": [
+    {
+      "id": "a-3202uv",
+      "brand": "Ainkjet",
+      "model": "A-3202UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m rulodan ruloya UV baskı makinesi, 2 Epson I3200-U1 kafalı model. 3.220 mm genişliğe ve 1 mm kalınlığa kadar medya alır.",
+        "en": "A 3.2 m roll-to-roll UV printer, the 2-head I3200-U1 model of a three-model sheet. It takes media up to 3,220 mm wide and 1 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, araç sticker'ları, reklam panoları, kazıma kumaş, vinil, ışık filmi, inkjet bez, 3p bez, duvar kağıdı, duvar kumaşı, kanvas, şeffaf sticker ve diğer reklam malzemeleri (broşürdeki uygulama listesi).",
+        "en": "Light box posters, car stickers, advertising hoardings, scraping fabric, vinyl, light film, inkjet cloth, 3p cloth, wallpaper, wall fabric, canvas, transparent stickers and other advertising media (the sheet's applications list).",
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Araç sticker'ları",
+          "Reklam panoları",
+          "Kazıma kumaş",
+          "Vinil",
+          "Işık filmi",
+          "Inkjet bez",
+          "3p bez",
+          "Duvar kağıdı",
+          "Duvar kumaşı",
+          "Kanvas",
+          "Şeffaf sticker"
+        ],
+        "en": [
+          "Light box posters",
+          "Car stickers",
+          "Advertising hoardings",
+          "Scraping fabric",
+          "Vinyl",
+          "Light film",
+          "Inkjet cloth",
+          "3p cloth",
+          "Wallpaper",
+          "Wall fabric",
+          "Canvas",
+          "Transparent stickers"
+        ],
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3.200 mm baskı genişliği",
+            "en": "3,200 mm print width"
+          },
+          "raw": "3200 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 3220,
+          "unit": "mm",
+          "text": {
+            "tr": "3.220 mm medya genişliği",
+            "en": "3,220 mm media width"
+          },
+          "raw": "3220 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm kalınlık",
+            "en": "Maximum 1 mm thick"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "80 kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Double / Three / Four i3200-U1 Heads",
+          "unit": null,
+          "text": {
+            "tr": "2 adet Epson I3200-U1 kafa (tabloda 'iki / üç / dört' olarak model sırasıyla verilmiş)",
+            "en": "2 Epson I3200-U1 heads (the table lists 'Double / Three / Four' in model order)"
+          },
+          "raw": "Double / Three / Four i3200-U1 Heads",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-U1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / W+CMYK (2heads)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK / W+CMYK (2 kafa)",
+            "en": "CMYK / W+CMYK (2 heads)"
+          },
+          "raw": "CMYK / W+CMYK (2heads）",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Bulk ink supply system with 500ml ink tank",
+          "unit": null,
+          "text": {
+            "tr": "500 ml mürekkep tanklı toplu mürekkep besleme sistemi",
+            "en": "Bulk ink supply system with 500 ml ink tank"
+          },
+          "raw": "Bulk ink supply system with 500ml ink tank",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Water Cooling UV lamp",
+          "unit": null,
+          "text": {
+            "tr": "Su soğutmalı UV lamba",
+            "en": "Water cooling UV lamp"
+          },
+          "raw": "Water Cooling UV lamp",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet",
+            "en": "Ethernet"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "4580 x 970 x 1580 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "4580 (G) x 970 (D) x 1580 (Y) mm (ayaklı)",
+            "en": "4580 (W) x 970 (D) x 1580 (H) mm (with stand)"
+          },
+          "raw": "4580(W)x970(D)x1580(H) mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 800,
+          "unit": "kg",
+          "text": {
+            "tr": "800 kg (ayaklı)",
+            "en": "800 kg (with stand)"
+          },
+          "raw": "800kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "5050 x 1050 x 670 mm (split packaging); 850 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 5050 x 1050 x 670 mm (parçalı paketleme); 850 kg",
+            "en": "Package 5050 x 1050 x 670 mm (split packaging); 850 kg"
+          },
+          "raw": "Packing Size 5050(W)x1050(D)x670(H) mm (Split packaging); Packing Weight 850kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, 2 kafa CMYK",
+            "en": "4 pass, 2 heads CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x600 dpi",
+          "value": 22,
+          "unit": "m2/h",
+          "raw": "4pass（720*600dpi） 22 m²/h - 2 heads CMYK",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 2 kafa CMYK",
+            "en": "6 pass, 2 heads CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 15,
+          "unit": "m2/h",
+          "raw": "6pass（720*900dpi） 15 m²/h - 2 heads CMYK",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş, 2 kafa CMYK",
+            "en": "8 pass, 2 heads CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 11,
+          "unit": "m2/h",
+          "raw": "720x1200dpi 11 sqm/h(8pass)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "layers",
+          "label": {
+            "tr": "1-3 katmanlı baskı modu (opsiyonel)",
+            "en": "1-3 layer printing mode (optional)"
+          },
+          "text": {
+            "tr": "Tek katman renk, iki katman beyaz+renk, üç katman renk+beyaz+renk.",
+            "en": "1 layer color, 2 layer white+color, 3 layer color+white+color."
+          },
+          "raw": "1-3 Layers printing mode optional",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK hassas ray",
+            "en": "THK high-precision guide rail"
+          },
+          "text": {
+            "tr": "İthal THK hassas kılavuz ray.",
+            "en": "Imported THK high-precision guide rail."
+          },
+          "raw": "High quality imported THK high precision guide rail",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üçlü grup baskı silindiri",
+            "en": "Three-in-group pinch roller"
+          },
+          "text": {
+            "tr": "Yeni baskı silindiri yapısı besleme hassasiyetini artırıyor.",
+            "en": "The new three-in-group pinch roller structure gives more stable feeding precision."
+          },
+          "raw": "New pinch roller structure of three in group brings more stable feeding precision.",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "led-water-cooling",
+          "label": {
+            "tr": "LED lamba su soğutması",
+            "en": "LED light water cooling"
+          },
+          "text": {
+            "tr": "UV-LED kurutma, su soğutmalı lamba.",
+            "en": "UV-LED curing with water-cooled lamp."
+          },
+          "raw": "LED light water cooling, more stable",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "backlight",
+          "label": {
+            "tr": "LED aydınlatma",
+            "en": "LED backlight"
+          },
+          "text": {
+            "tr": "LED arka aydınlatma.",
+            "en": "LED backlight."
+          },
+          "raw": "LED backlight",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing-cleaning",
+          "label": {
+            "tr": "Nemlendirmeli temizleme ünitesi",
+            "en": "Moisturizing cleaning assembly"
+          },
+          "text": {
+            "tr": "Otomatik nemlendirmeli temizleme ünitesi.",
+            "en": "Automatic moisturizing cleaning assembly."
+          },
+          "raw": "Automatic moisturizing cleaning assembly ensures the stability output",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşür üç modeli kapsıyor; ölçü, ağırlık ve ambalaj değerleri tek satırda verilmiş, modele göre ayrılmamış.",
+        "en": "One sheet covers all three models; dimensions, weight and packing are printed once, not split by model."
+      },
+      "openQuestions": [
+        "Dimensions, weights and packing are printed once for A-3202UV / 3203UV / 3204UV and are copied to each model; the sheet does not say which configuration they describe.",
+        "Cover speed bars are headed '3.2m Double I3200-U1 Print Heads Speed', consistent with the two-head model; 4-pass 22 m2/h is on p1 and in the table."
+      ],
+      "slug": "a-3202uv",
+      "variant": null,
+      "image": {
+        "web": "images/a-3202uv.webp",
+        "width": 1600,
+        "height": 641,
+        "transparent": true,
+        "original": "images/originals/a-3202uv/AIN-3202_3203_3204UV__p1_obj113.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "a-3203uv",
+          "a-3204uv"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-3202UV — UV Rulodan Ruloya",
+          "en": "A-3202UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "a-3203uv",
+      "brand": "Ainkjet",
+      "model": "A-3203UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m rulodan ruloya UV baskı makinesi, 3 Epson I3200-U1 kafalı model. 3.220 mm genişliğe ve 1 mm kalınlığa kadar medya alır.",
+        "en": "A 3.2 m roll-to-roll UV printer, the 3-head I3200-U1 model of a three-model sheet. It takes media up to 3,220 mm wide and 1 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, araç sticker'ları, reklam panoları, kazıma kumaş, vinil, ışık filmi, inkjet bez, 3p bez, duvar kağıdı, duvar kumaşı, kanvas, şeffaf sticker ve diğer reklam malzemeleri (broşürdeki uygulama listesi).",
+        "en": "Light box posters, car stickers, advertising hoardings, scraping fabric, vinyl, light film, inkjet cloth, 3p cloth, wallpaper, wall fabric, canvas, transparent stickers and other advertising media (the sheet's applications list).",
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Araç sticker'ları",
+          "Reklam panoları",
+          "Kazıma kumaş",
+          "Vinil",
+          "Işık filmi",
+          "Inkjet bez",
+          "3p bez",
+          "Duvar kağıdı",
+          "Duvar kumaşı",
+          "Kanvas",
+          "Şeffaf sticker"
+        ],
+        "en": [
+          "Light box posters",
+          "Car stickers",
+          "Advertising hoardings",
+          "Scraping fabric",
+          "Vinyl",
+          "Light film",
+          "Inkjet cloth",
+          "3p cloth",
+          "Wallpaper",
+          "Wall fabric",
+          "Canvas",
+          "Transparent stickers"
+        ],
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3.200 mm baskı genişliği",
+            "en": "3,200 mm print width"
+          },
+          "raw": "3200 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 3220,
+          "unit": "mm",
+          "text": {
+            "tr": "3.220 mm medya genişliği",
+            "en": "3,220 mm media width"
+          },
+          "raw": "3220 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm kalınlık",
+            "en": "Maximum 1 mm thick"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "80 kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Double / Three / Four i3200-U1 Heads",
+          "unit": null,
+          "text": {
+            "tr": "3 adet Epson I3200-U1 kafa (tabloda 'iki / üç / dört' olarak model sırasıyla verilmiş)",
+            "en": "3 Epson I3200-U1 heads (the table lists 'Double / Three / Four' in model order)"
+          },
+          "raw": "Double / Three / Four i3200-U1 Heads",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson I3200-U1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK + W + CMYK (3heads)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK + W + CMYK (3 kafa)",
+            "en": "CMYK + W + CMYK (3 heads)"
+          },
+          "raw": "CMYK + W + CMYK (3heads）",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Bulk ink supply system with 500ml ink tank",
+          "unit": null,
+          "text": {
+            "tr": "500 ml mürekkep tanklı toplu mürekkep besleme sistemi",
+            "en": "Bulk ink supply system with 500 ml ink tank"
+          },
+          "raw": "Bulk ink supply system with 500ml ink tank",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Water Cooling UV lamp",
+          "unit": null,
+          "text": {
+            "tr": "Su soğutmalı UV lamba",
+            "en": "Water cooling UV lamp"
+          },
+          "raw": "Water Cooling UV lamp",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet",
+            "en": "Ethernet"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "4580 x 970 x 1580 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "4580 (G) x 970 (D) x 1580 (Y) mm (ayaklı)",
+            "en": "4580 (W) x 970 (D) x 1580 (H) mm (with stand)"
+          },
+          "raw": "4580(W)x970(D)x1580(H) mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 800,
+          "unit": "kg",
+          "text": {
+            "tr": "800 kg (ayaklı)",
+            "en": "800 kg (with stand)"
+          },
+          "raw": "800kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "5050 x 1050 x 670 mm (split packaging); 850 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 5050 x 1050 x 670 mm (parçalı paketleme); 850 kg",
+            "en": "Package 5050 x 1050 x 670 mm (split packaging); 850 kg"
+          },
+          "raw": "Packing Size 5050(W)x1050(D)x670(H) mm (Split packaging); Packing Weight 850kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "6 geçiş, 3 kafa CMYK+W+CMYK",
+            "en": "6 pass, 3 heads CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 8,
+          "unit": "m2/h",
+          "raw": "720x900dpi 8 sqm/h(6pass)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş, 3 kafa CMYK+W+CMYK",
+            "en": "8 pass, 3 heads CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 6,
+          "unit": "m2/h",
+          "raw": "720x1200dpi 6 sqm/h(8pass)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "layers",
+          "label": {
+            "tr": "1-3 katmanlı baskı modu (opsiyonel)",
+            "en": "1-3 layer printing mode (optional)"
+          },
+          "text": {
+            "tr": "Tek katman renk, iki katman beyaz+renk, üç katman renk+beyaz+renk.",
+            "en": "1 layer color, 2 layer white+color, 3 layer color+white+color."
+          },
+          "raw": "1-3 Layers printing mode optional",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK hassas ray",
+            "en": "THK high-precision guide rail"
+          },
+          "text": {
+            "tr": "İthal THK hassas kılavuz ray.",
+            "en": "Imported THK high-precision guide rail."
+          },
+          "raw": "High quality imported THK high precision guide rail",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üçlü grup baskı silindiri",
+            "en": "Three-in-group pinch roller"
+          },
+          "text": {
+            "tr": "Yeni baskı silindiri yapısı besleme hassasiyetini artırıyor.",
+            "en": "The new three-in-group pinch roller structure gives more stable feeding precision."
+          },
+          "raw": "New pinch roller structure of three in group brings more stable feeding precision.",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "led-water-cooling",
+          "label": {
+            "tr": "LED lamba su soğutması",
+            "en": "LED light water cooling"
+          },
+          "text": {
+            "tr": "UV-LED kurutma, su soğutmalı lamba.",
+            "en": "UV-LED curing with water-cooled lamp."
+          },
+          "raw": "LED light water cooling, more stable",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "backlight",
+          "label": {
+            "tr": "LED aydınlatma",
+            "en": "LED backlight"
+          },
+          "text": {
+            "tr": "LED arka aydınlatma.",
+            "en": "LED backlight."
+          },
+          "raw": "LED backlight",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing-cleaning",
+          "label": {
+            "tr": "Nemlendirmeli temizleme ünitesi",
+            "en": "Moisturizing cleaning assembly"
+          },
+          "text": {
+            "tr": "Otomatik nemlendirmeli temizleme ünitesi.",
+            "en": "Automatic moisturizing cleaning assembly."
+          },
+          "raw": "Automatic moisturizing cleaning assembly ensures the stability output",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşür üç modeli kapsıyor; ölçü, ağırlık ve ambalaj değerleri tek satırda verilmiş, modele göre ayrılmamış.",
+        "en": "One sheet covers all three models; dimensions, weight and packing are printed once, not split by model."
+      },
+      "openQuestions": [
+        "Dimensions, weights and packing are printed once for A-3202UV / 3203UV / 3204UV and are copied to each model; the sheet does not say which configuration they describe.",
+        "Speeds are printed for two heads (CMYK) and three heads (CMYK+W+CMYK) only."
+      ],
+      "slug": "a-3203uv",
+      "variant": null,
+      "image": {
+        "web": "images/a-3203uv.webp",
+        "width": 1600,
+        "height": 641,
+        "transparent": true,
+        "original": "images/originals/a-3202uv/AIN-3202_3203_3204UV__p1_obj113.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "a-3202uv",
+          "a-3204uv"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-3203UV — UV Rulodan Ruloya",
+          "en": "A-3203UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "a-3204uv",
+      "brand": "Ainkjet",
+      "model": "A-3204UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m rulodan ruloya UV baskı makinesi, 4 Epson I3200-U1 kafalı model. 3.220 mm genişliğe ve 1 mm kalınlığa kadar medya alır.",
+        "en": "A 3.2 m roll-to-roll UV printer, the 4-head I3200-U1 model of a three-model sheet. It takes media up to 3,220 mm wide and 1 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, araç sticker'ları, reklam panoları, kazıma kumaş, vinil, ışık filmi, inkjet bez, 3p bez, duvar kağıdı, duvar kumaşı, kanvas, şeffaf sticker ve diğer reklam malzemeleri (broşürdeki uygulama listesi).",
+        "en": "Light box posters, car stickers, advertising hoardings, scraping fabric, vinyl, light film, inkjet cloth, 3p cloth, wallpaper, wall fabric, canvas, transparent stickers and other advertising media (the sheet's applications list).",
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Araç sticker'ları",
+          "Reklam panoları",
+          "Kazıma kumaş",
+          "Vinil",
+          "Işık filmi",
+          "Inkjet bez",
+          "3p bez",
+          "Duvar kağıdı",
+          "Duvar kumaşı",
+          "Kanvas",
+          "Şeffaf sticker"
+        ],
+        "en": [
+          "Light box posters",
+          "Car stickers",
+          "Advertising hoardings",
+          "Scraping fabric",
+          "Vinyl",
+          "Light film",
+          "Inkjet cloth",
+          "3p cloth",
+          "Wallpaper",
+          "Wall fabric",
+          "Canvas",
+          "Transparent stickers"
+        ],
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3.200 mm baskı genişliği",
+            "en": "3,200 mm print width"
+          },
+          "raw": "3200 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 3220,
+          "unit": "mm",
+          "text": {
+            "tr": "3.220 mm medya genişliği",
+            "en": "3,220 mm media width"
+          },
+          "raw": "3220 mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm kalınlık",
+            "en": "Maximum 1 mm thick"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "80 kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Double / Three / Four i3200-U1 Heads",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-U1 kafa (tabloda 'iki / üç / dört' olarak model sırasıyla verilmiş)",
+            "en": "4 Epson I3200-U1 heads (the table lists 'Double / Three / Four' in model order)"
+          },
+          "raw": "Double / Three / Four i3200-U1 Heads",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-U1",
+          "options": null
+        },
+        "colors": null,
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Bulk ink supply system with 500ml ink tank",
+          "unit": null,
+          "text": {
+            "tr": "500 ml mürekkep tanklı toplu mürekkep besleme sistemi",
+            "en": "Bulk ink supply system with 500 ml ink tank"
+          },
+          "raw": "Bulk ink supply system with 500ml ink tank",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Water Cooling UV lamp",
+          "unit": null,
+          "text": {
+            "tr": "Su soğutmalı UV lamba",
+            "en": "Water cooling UV lamp"
+          },
+          "raw": "Water Cooling UV lamp",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet",
+            "en": "Ethernet"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "4580 x 970 x 1580 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "4580 (G) x 970 (D) x 1580 (Y) mm (ayaklı)",
+            "en": "4580 (W) x 970 (D) x 1580 (H) mm (with stand)"
+          },
+          "raw": "4580(W)x970(D)x1580(H) mm",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 800,
+          "unit": "kg",
+          "text": {
+            "tr": "800 kg (ayaklı)",
+            "en": "800 kg (with stand)"
+          },
+          "raw": "800kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "5050 x 1050 x 670 mm (split packaging); 850 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 5050 x 1050 x 670 mm (parçalı paketleme); 850 kg",
+            "en": "Package 5050 x 1050 x 670 mm (split packaging); 850 kg"
+          },
+          "raw": "Packing Size 5050(W)x1050(D)x670(H) mm (Split packaging); Packing Weight 850kg",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "layers",
+          "label": {
+            "tr": "1-3 katmanlı baskı modu (opsiyonel)",
+            "en": "1-3 layer printing mode (optional)"
+          },
+          "text": {
+            "tr": "Tek katman renk, iki katman beyaz+renk, üç katman renk+beyaz+renk.",
+            "en": "1 layer color, 2 layer white+color, 3 layer color+white+color."
+          },
+          "raw": "1-3 Layers printing mode optional",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK hassas ray",
+            "en": "THK high-precision guide rail"
+          },
+          "text": {
+            "tr": "İthal THK hassas kılavuz ray.",
+            "en": "Imported THK high-precision guide rail."
+          },
+          "raw": "High quality imported THK high precision guide rail",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üçlü grup baskı silindiri",
+            "en": "Three-in-group pinch roller"
+          },
+          "text": {
+            "tr": "Yeni baskı silindiri yapısı besleme hassasiyetini artırıyor.",
+            "en": "The new three-in-group pinch roller structure gives more stable feeding precision."
+          },
+          "raw": "New pinch roller structure of three in group brings more stable feeding precision.",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "led-water-cooling",
+          "label": {
+            "tr": "LED lamba su soğutması",
+            "en": "LED light water cooling"
+          },
+          "text": {
+            "tr": "UV-LED kurutma, su soğutmalı lamba.",
+            "en": "UV-LED curing with water-cooled lamp."
+          },
+          "raw": "LED light water cooling, more stable",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "backlight",
+          "label": {
+            "tr": "LED aydınlatma",
+            "en": "LED backlight"
+          },
+          "text": {
+            "tr": "LED arka aydınlatma.",
+            "en": "LED backlight."
+          },
+          "raw": "LED backlight",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing-cleaning",
+          "label": {
+            "tr": "Nemlendirmeli temizleme ünitesi",
+            "en": "Moisturizing cleaning assembly"
+          },
+          "text": {
+            "tr": "Otomatik nemlendirmeli temizleme ünitesi.",
+            "en": "Automatic moisturizing cleaning assembly."
+          },
+          "raw": "Automatic moisturizing cleaning assembly ensures the stability output",
+          "source": {
+            "file": "AIN-3202 3203 3204UV .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşür üç modeli kapsıyor; ölçü, ağırlık ve ambalaj değerleri tek satırda verilmiş, modele göre ayrılmamış.",
+        "en": "One sheet covers all three models; dimensions, weight and packing are printed once, not split by model."
+      },
+      "openQuestions": [
+        "Dimensions, weights and packing are printed once for A-3202UV / 3203UV / 3204UV and are copied to each model; the sheet does not say which configuration they describe.",
+        "No colour configuration and no speed is printed for the four-head model; the cover diagram only shows four head blocks. Ask the maker for A-3204UV speeds and ink layout.",
+        "Cover ink-dot rows show CMYK / CMYK+W / CMYK+W+CMYK; the spec table colour line covers 2 and 3 heads only."
+      ],
+      "slug": "a-3204uv",
+      "variant": null,
+      "image": {
+        "web": "images/a-3204uv.webp",
+        "width": 1600,
+        "height": 641,
+        "transparent": true,
+        "original": "images/originals/a-3202uv/AIN-3202_3203_3204UV__p1_obj113.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-3202 3203 3204UV .pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "a-3202uv",
+          "a-3203uv"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-3204UV — UV Rulodan Ruloya",
+          "en": "A-3204UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-1602-uv",
+      "brand": "Ainkjet",
+      "model": "AJ-1602 UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "İki Epson I1600-U1 kafalı, 1600 mm baskı genişlikli rulodan ruloya UV yazıcı. CMYK veya beyaz + CMYK basar; CMYK 6 pasta 21 m²/saat.",
+        "en": "Roll-to-roll UV printer with two Epson I1600-U1 heads and a 1600 mm print width. Prints CMYK or white + CMYK; CMYK at 6 passes runs 21 m2/h."
+      },
+      "printsOn": {
+        "tr": "Light box posteri, araç stickerı, reklam panosu, yaldız ve gümüş kâğıt, deri, hediye kutusu, gıda ambalajı, etiket, kumanda paneli ve anahtar baskısı.",
+        "en": "Light box posters, car stickers, advertising hoardings, golden and silver paper, leather, gift boxes, food packaging, labels, operation panels and switches.",
+        "source": {
+          "file": "AIN-1602UV(1).pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Light box posterleri",
+          "Araç stickerları",
+          "Reklam panoları",
+          "Yaldız ve gümüş kâğıt",
+          "Deri baskı",
+          "Üst segment hediye kutuları",
+          "Gıda ambalajı",
+          "Etiketler",
+          "Kumanda paneli ve anahtar baskısı"
+        ],
+        "en": [
+          "Light box posters",
+          "Car stickers",
+          "Advertising hoardings",
+          "Golden and silver paper",
+          "Leather printing",
+          "High-end gift boxes",
+          "Food packaging",
+          "Labels",
+          "Operation panel and switch printing"
+        ],
+        "source": {
+          "file": "AIN-1602UV(1).pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1600,
+          "unit": "mm",
+          "text": {
+            "tr": "Baskı genişliği 63 in. (1600 mm)",
+            "en": "Print width 63 in. (1600 mm)"
+          },
+          "raw": "63 in.(1600 mm)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1620,
+          "unit": "mm",
+          "text": {
+            "tr": "Malzeme genişliği 63,7 in. (1620 mm)",
+            "en": "Media width 63.7 in. (1620 mm)"
+          },
+          "raw": "63.7 in.(1620 mm)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "Malzeme kalınlığı en fazla 59 mil (1,5 mm)",
+            "en": "Media thickness maximum 59 mil (1.5 mm)"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "Malzeme ağırlığı 176 lb (80 kg)",
+            "en": "Media weight 176 lb (80 kg)"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Double I1600-U1 Print Heads (i3200-U1 Optional)",
+          "unit": null,
+          "text": {
+            "tr": "Çift I1600-U1 baskı kafası (i3200-U1 opsiyonel)",
+            "en": "Double I1600-U1 print heads (i3200-U1 optional)"
+          },
+          "raw": "Double I1600-U1 Print Heads (i3200-U1 Optional)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I1600-U1",
+          "options": "I3200-U1 optional"
+        },
+        "colors": {
+          "value": "CMYK / W+CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK / W+CMYK",
+            "en": "CMYK / W+CMYK"
+          },
+          "raw": "CMYK / W+CMYK",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Bulk ink supply system with 500ml ink tank",
+          "unit": null,
+          "text": {
+            "tr": "500 ml tanklı toplu mürekkep besleme sistemi",
+            "en": "Bulk ink supply system with 500 ml ink tank"
+          },
+          "raw": "Bulk ink supply system with 500ml ink tank",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Water-cooling UV lamp",
+          "unit": null,
+          "text": {
+            "tr": "Su soğutmalı UV lamba",
+            "en": "Water-cooling UV lamp"
+          },
+          "raw": "Water-cooling UV lamp",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet",
+            "en": "Ethernet"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken 15-32 °C, %35-80 nem; kapalıyken 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on 15-32 C, 35-80% RH; power off 5-40 C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2600 x 680 x 1580",
+          "unit": "mm",
+          "text": {
+            "tr": "Ölçüler (ayaklı) 2600 x 680 x 1580 mm",
+            "en": "Dimensions (with stand) 2600 x 680 x 1580 mm"
+          },
+          "raw": "102(W)x30(D)x62(H) in. ( 2600(W)x680(D)x1580(H) mm )",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 280,
+          "unit": "kg",
+          "text": {
+            "tr": "Ağırlık (ayaklı) 617 lb (280 kg)",
+            "en": "Weight (with stand) 617 lb (280 kg)"
+          },
+          "raw": "617 lb. (280 kg)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "2800 x 760 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj ölçüleri 2800 x 760 x 760 mm",
+            "en": "Packing size 2800 x 760 x 760 mm"
+          },
+          "raw": "110(W)x30(D)x30(H) in. ( 2800(W)x760(D)x760(H) mm )",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "CMYK, 720x600 dpi, 4 pas",
+            "en": "CMYK, 720x600 dpi, 4 passes"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x600 dpi",
+          "value": 25,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*600dpi 4pass 25 m2/h",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "CMYK, 720x900 dpi, 6 pas",
+            "en": "CMYK, 720x900 dpi, 6 passes"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 21,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*900dpi 6pass 21 m2/h",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "CMYK, 720x1200 dpi, 8 pas",
+            "en": "CMYK, 720x1200 dpi, 8 passes"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 17,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*1200dpi 8pass 17 m2/h",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "CMYK, 6 pas (720x900 dpi), teknik tablo",
+            "en": "CMYK, 6 passes (720x900 dpi), spec table"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 21,
+          "unit": "m2/h",
+          "raw": "6pass (720*900dpi) 21 m2/h",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "W+CMYK, 6 pas (720x900 dpi), teknik tablo",
+            "en": "W+CMYK, 6 passes (720x900 dpi), spec table"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 11,
+          "unit": "m2/h",
+          "raw": "6pass (720*900dpi) 11 m2/h",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "W+CMYK, 720x1200 dpi, 8 pas",
+            "en": "W+CMYK, 720x1200 dpi, 8 passes"
+          },
+          "colors": "W+CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 8,
+          "unit": "m2/h",
+          "raw": "W+CMYK 720x1200dpi 8 sqm/h(8pass)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "two-layer-print",
+          "label": {
+            "tr": "Çift katman baskı",
+            "en": "Two-layer printing"
+          },
+          "text": {
+            "tr": "Birinci katman beyaz mürekkep, ikinci katman renk; beyaz + CMYK için.",
+            "en": "First layer white ink, second layer colour, for white + CMYK printing."
+          },
+          "raw": "The 1st layer White Ink / The 2nd layer Color Ink",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "servo-motor",
+          "label": {
+            "tr": "Servo motor",
+            "en": "Servo motor"
+          },
+          "text": {
+            "tr": "Leadshine DC servo motor.",
+            "en": "Leadshine DC servo motor."
+          },
+          "raw": "Leadshine DC Servo Motor",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "Kılavuz ray",
+            "en": "Guide rail"
+          },
+          "text": {
+            "tr": "THK yüksek hassasiyetli sessiz ray.",
+            "en": "THK high-precision mute rail."
+          },
+          "raw": "THK high precision mute rail",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drag-chain",
+          "label": {
+            "tr": "Kablo zinciri",
+            "en": "Drag chain"
+          },
+          "text": {
+            "tr": "Igus sessiz kablo zinciri.",
+            "en": "Igus mute drag chain."
+          },
+          "raw": "Igus mute drag chain, quite working environment guaranteed",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "capping",
+          "label": {
+            "tr": "Kapping istasyonu",
+            "en": "Capping station"
+          },
+          "text": {
+            "tr": "Otomatik aşağı yukarı hareket eden kapping istasyonu baskı kafasını korur.",
+            "en": "Automatic up-and-down capping station protects the print head."
+          },
+          "raw": "Automatic up-and-down capping station, protects the print head more effectively",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-droplet",
+          "label": {
+            "tr": "Damla boyutu",
+            "en": "Ink droplet"
+          },
+          "text": {
+            "tr": "En küçük 3,5 pl değişken damla.",
+            "en": "Minimum 3.5 pl variable droplet."
+          },
+          "raw": "Min 3.5pl Variable Ink Droplet",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-size",
+          "label": {
+            "tr": "Rulo genişliği",
+            "en": "Roll size"
+          },
+          "text": {
+            "tr": "1,6 m / 1,8 m beyaz + renk baskıya ayrılmış rulodan ruloya UV yazıcı.",
+            "en": "1.6 m / 1.8 m UV roll-to-roll printer dedicated to white + colour printing."
+          },
+          "raw": "1.6m/1.8m UV roll to roll printer dedicated for white + color printing",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Otomatik sarma",
+            "en": "Automatic take-up"
+          },
+          "text": {
+            "tr": "Otomatik sarma ünitesi.",
+            "en": "Automatic take-up."
+          },
+          "raw": "Automatic take-up",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "led-backlight",
+          "label": {
+            "tr": "LED arka aydınlatma",
+            "en": "LED backlight"
+          },
+          "text": {
+            "tr": "LED arka aydınlatma.",
+            "en": "LED backlight."
+          },
+          "raw": "LED backlight",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-rollers",
+          "label": {
+            "tr": "Ayarlanabilir baskı silindirleri",
+            "en": "Adjustable pinch rollers"
+          },
+          "text": {
+            "tr": "Ayarlanabilir pinch rulolar.",
+            "en": "Adjustable pinch rollers."
+          },
+          "raw": "Adjustable pinch rollers",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing",
+          "label": {
+            "tr": "Nemlendirme ve temizleme",
+            "en": "Moisturizing cleaning assembly"
+          },
+          "text": {
+            "tr": "Nemlendirme ve temizleme düzeneği.",
+            "en": "Moisturizing cleaning assembly."
+          },
+          "raw": "Moisturizing cleaning assembly",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-tank",
+          "label": {
+            "tr": "Mürekkep sistemi",
+            "en": "Ink supply"
+          },
+          "text": {
+            "tr": "500 ml büyük kapasiteli mürekkep besleme sistemi.",
+            "en": "500 ml large-capacity ink supply system."
+          },
+          "raw": "500ml large capacity ink supply system",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "packing-weight",
+          "label": {
+            "tr": "Ambalaj ağırlığı",
+            "en": "Packing weight"
+          },
+          "text": {
+            "tr": "Tabloda iki değer: 661 lb (300 kg) ve 705 lb (320 kg); ikincisinin neyi gösterdiği yazmıyor.",
+            "en": "Two values printed: 661 lb (300 kg) and 705 lb (320 kg); the second is not labelled."
+          },
+          "raw": "661 lb. (300 kg)     705 lb. (320 kg)",
+          "source": {
+            "file": "AIN-1602UV(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-1602UV(1).pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kapak \"Economical UV roll to roll printer\" diyor; aynı sayfada 1,6 m / 1,8 m geçiyor ama tabloda yalnızca 1600 mm baskı genişliği var.",
+        "en": "The cover says \"Economical UV roll to roll printer\"; it mentions 1.6 m / 1.8 m but the table only gives a 1600 mm print width."
+      },
+      "openQuestions": [
+        "Dimensions: depth reads 30 in. in the inch figure but 680 mm in the metric figure (30 in. is about 762 mm). Width and height agree. Metric value recorded; confirm depth.",
+        "Packing weight shows two values (300 kg and 320 kg) with only one label; second is probably a variant (1.8 m?) but the sheet does not say.",
+        "Cover and table speeds agree (21 m2/h CMYK at 720x900, 6 pass). The 25 m2/h (720x600, 4 pass) figure appears only on the cover.",
+        "Cover footnote says \"1.6m/1.8m\"; only the 1.6 m figures are given in the table.",
+        "Model prints as AJ-1602 UV on the cover and AJ-1602UV in the table (same machine)."
+      ],
+      "slug": "aj-1602-uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1602-uv.webp",
+        "width": 1395,
+        "height": 861,
+        "transparent": true,
+        "original": "images/originals/aj-1602-uv/AIN-1602UV_1__p1_obj126.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-1602UV(1).pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1602 UV — UV Rulodan Ruloya",
+          "en": "AJ-1602 UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-1902uv",
+      "brand": "Ainkjet",
+      "model": "AJ-1902UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,9 m rulodan ruloya UV baskı makinesi. İki Epson kafası var; CMYK ya da beyaz + CMYK basar, medya 1.920 mm genişliğe ve 1,5 mm kalınlığa kadar çıkar.",
+        "en": "A 1.9 m roll-to-roll UV printer with two Epson heads. It prints CMYK or white plus CMYK on media up to 1,920 mm wide and 1.5 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, araç sticker'ları, reklam panoları, altın ve gümüş kağıt, deri, hediye kutuları, gıda ambalajı, etiket, kumanda paneli ve anahtar baskısı (broşürdeki uygulama listesi).",
+        "en": "Light box posters, car stickers, advertising hoardings, gold and silver paper, leather, gift boxes, food packaging, labels, operation panels and switches (the sheet's applications list).",
+        "source": {
+          "file": "AJ-1902UV.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Araç sticker'ları",
+          "Reklam panoları",
+          "Altın ve gümüş kağıt",
+          "Deri baskı",
+          "Üst düzey hediye kutuları",
+          "Gıda ambalajı",
+          "Etiket",
+          "Kumanda paneli ve anahtar baskısı"
+        ],
+        "en": [
+          "Light box posters",
+          "Car stickers",
+          "Advertising hoardings",
+          "Golden and silver paper",
+          "Leather printing",
+          "High-end gift boxes",
+          "Food packaging",
+          "Labels",
+          "Operation panel and switch printing"
+        ],
+        "source": {
+          "file": "AJ-1902UV.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1.900 mm baskı genişliği",
+            "en": "1,900 mm print width"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1920,
+          "unit": "mm",
+          "text": {
+            "tr": "1.920 mm medya genişliği",
+            "en": "1,920 mm media width"
+          },
+          "raw": "75.5 in.(1920 mm)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Double I1600-U1 Print Heads (i3200-U1 Optional)",
+          "unit": null,
+          "text": {
+            "tr": "İki adet I1600-U1 baskı kafası (i3200-U1 opsiyonel)",
+            "en": "Two I1600-U1 print heads (i3200-U1 optional)"
+          },
+          "raw": "Double I1600-U1 Print Heads (i3200-U1 Optional)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I1600-U1",
+          "options": "i3200-U1 optional"
+        },
+        "colors": {
+          "value": "CMYK / W+CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK / W+CMYK (beyaz + CMYK)",
+            "en": "CMYK / W+CMYK"
+          },
+          "raw": "CMYK / W+CMYK",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Bulk ink supply system with 500ml ink tank",
+          "unit": null,
+          "text": {
+            "tr": "500 ml mürekkep tanklı toplu mürekkep besleme sistemi",
+            "en": "Bulk ink supply system with 500 ml ink tank"
+          },
+          "raw": "Bulk ink supply system with 500ml ink tank",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Water-cooling UV lamp",
+          "unit": null,
+          "text": {
+            "tr": "Su soğutmalı UV lamba",
+            "en": "Water-cooling UV lamp"
+          },
+          "raw": "Water-cooling UV lamp",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet",
+            "en": "Ethernet"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3130 x 1680 x 930 mm (with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "3130 x 1680 x 930 mm (ayaklı)",
+            "en": "3130 x 1680 x 930 mm (with stand)"
+          },
+          "raw": "3130*1680*930(mm)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 340,
+          "unit": "kg",
+          "text": {
+            "tr": "340 kg (ayaklı)",
+            "en": "340 kg (with stand)"
+          },
+          "raw": "750 lb. (340 kg)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3950 x 850 x 1100 mm; 439.5 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 3950 x 850 x 1100 mm; 439,5 kg",
+            "en": "Package 3950 x 850 x 1100 mm; 439.5 kg"
+          },
+          "raw": "Packing Size 3950*850*1100(mm); Packing Weight 969 lb. (439.5 kg)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x600 dpi",
+          "value": 29,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*600dpi 4pass 29 m²/h",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Üretim modu, 6 geçiş",
+            "en": "Production mode, 6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 21,
+          "unit": "m2/h",
+          "raw": "6pass (720*900dpi) 21 m²/h",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Yüksek çözünürlük, 8 geçiş",
+            "en": "High-res mode, 8 pass"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 17,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*1200dpi 8pass 17 m²/h",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Üretim modu, 6 geçiş",
+            "en": "Production mode, 6 pass"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 11,
+          "unit": "m2/h",
+          "raw": "6pass (720*900dpi) 11 m²/h",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Yüksek çözünürlük, 8 geçiş",
+            "en": "High-res mode, 8 pass"
+          },
+          "colors": "W+CMYK",
+          "passes": 8,
+          "resolution": null,
+          "value": 8,
+          "unit": "m2/h",
+          "raw": "High-res Model : 8 sqm/h (8pass)",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "multi-layer",
+          "label": {
+            "tr": "Çok katmanlı baskı",
+            "en": "Multi-layer printing"
+          },
+          "text": {
+            "tr": "Kapakta 'Multi-layer Printing, Build Layered' ibaresi var; sayfa 2'de önce beyaz, sonra renk katmanı anlatılıyor.",
+            "en": "Cover tag reads 'Multi-layer Printing, Build Layered'; page 2 describes a white first layer and a colour second layer."
+          },
+          "raw": "The 1st layer: White Ink / The 2nd layer: Color Layer",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "aluminium-beam",
+          "label": {
+            "tr": "Alüminyum ana kiriş",
+            "en": "Aluminium main beam"
+          },
+          "text": {
+            "tr": "Eski çelik yapının yerine alüminyum profil ana kiriş kullanılıyor.",
+            "en": "An aluminium profile main beam replaces the original steel structure."
+          },
+          "raw": "The aluminum profile main beam is used to replace the original steel structure",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "encoder-cover",
+          "label": {
+            "tr": "Manyetik enkoder koruması",
+            "en": "Magnetic encoder cover"
+          },
+          "text": {
+            "tr": "Manyetik koruma kapağı enkoder şeridinin ömrünü uzatıyor.",
+            "en": "A magnetic protection cover extends the life of the encoder strip."
+          },
+          "raw": "New magnetic protection cover can prevent encoder strip and extend the service life of the encoder strip.",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "lcd-panel",
+          "label": {
+            "tr": "LCD kontrol paneli",
+            "en": "LCD control panel"
+          },
+          "text": {
+            "tr": "Yenilenmiş LCD kontrol paneli.",
+            "en": "Upgraded LCD control panel."
+          },
+          "raw": "Upgraded LCD control panel",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep fıçısı alarmı",
+            "en": "Waste ink barrel alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep fıçısı için alarm sistemi var.",
+            "en": "A waste ink barrel alarm system is fitted."
+          },
+          "raw": "Added a waste ink barrel alarm system",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Taze hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltan standart taze hava sistemi.",
+            "en": "Standard fresh air system reduces dust and ink mist in the printing chamber."
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1902UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1902UV.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kafa modeli broşürde tutarsız: teknik tabloda I1600-U1 (i3200-U1 opsiyonel), kapakta ve hız çubuklarında I3200-U1 standart (i1600-U1 opsiyonel). Tablodaki değer kullanıldı.",
+        "en": "Head model is inconsistent in the brochure: spec table says I1600-U1 (i3200-U1 optional); the cover and speed bars say I3200-U1 standard (i1600-U1 optional). The spec-table value is used."
+      },
+      "openQuestions": [
+        "Printhead model conflict: spec table (p2) 'Double I1600-U1 (i3200-U1 Optional)' vs cover (p1) 'EPSON I3200-U1x2 - i1600-U1 Optional' and speed bars headed 'Dual I3200-U1'. Ask the maker which head ships as standard.",
+        "Archive series catalogue (AIN SERIES PRINTER p15) shows a neon/fluorescent configuration with 'EPSON 2*i1600/i3200 Print Heads Optional'; this sheet does not mention fluorescent inks."
+      ],
+      "slug": "aj-1902uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1902uv.webp",
+        "width": 1556,
+        "height": 871,
+        "transparent": true,
+        "original": "images/originals/aj-1902uv/AJ-1902UV_p1_obj129.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AJ-1902UV.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1902UV — UV Rulodan Ruloya",
+          "en": "AJ-1902UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-1904e-uv",
+      "brand": "Ainkjet",
+      "model": "AJ-1904E UV",
+      "family": "uv-roll",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,9 m rulodan ruloya, çok katmanlı UV baskı makinesi. Dört Epson I3200-U1 kafası var; beyaz, mat vernik ve bronzlaştırma katmanlarıyla basabilir.",
+        "en": "A 1.9 m multi-layer roll-to-roll UV printer with four Epson I3200-U1 heads. It can print white, matte varnish and bronzing layers on top of CMYK."
+      },
+      "printsOn": {
+        "tr": "Cam sticker, PVC hediye kutusu ambalajı, ışıklı kutu posterleri, araç sticker'ları, duvar kaplaması, altın ve gümüş kağıt, deri, gıda ambalajı ve etiket baskısı (broşürdeki uygulama listesi).",
+        "en": "Glass stickers, PVC gift box packaging, light box posters, car stickers, background wall cloth, gold and silver paper, leather, food packaging and labels (the sheet's applications list).",
+        "source": {
+          "file": "AJ-1904E UV.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Cam sticker",
+          "PVC hediye kutusu ambalajı",
+          "Işıklı kutu posterleri",
+          "Özel araç sticker'ları",
+          "Arka plan duvar bezi",
+          "Altın ve gümüş kağıt baskı",
+          "Deri baskı",
+          "Üst düzey hediye kutusu baskısı",
+          "Gıda ambalajı baskısı",
+          "Etiket baskısı",
+          "Kumanda paneli ve anahtar baskısı"
+        ],
+        "en": [
+          "Glass stickers",
+          "PVC gift box packaging",
+          "Light box posters",
+          "Customized car stickers",
+          "Background wall cloth",
+          "Gold paper and silver paper printing",
+          "Leather printing",
+          "High-end gift box printing",
+          "Food packaging printing",
+          "Label printing",
+          "Operation panel & switch printing"
+        ],
+        "source": {
+          "file": "AJ-1904E UV.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1.900 mm baskı genişliği",
+            "en": "1,900 mm print width"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1920,
+          "unit": "mm",
+          "text": {
+            "tr": "1.920 mm medya genişliği",
+            "en": "1,920 mm media width"
+          },
+          "raw": "75.5 in.(1920 mm)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Four Epson I3200-U1 Print Heads",
+          "unit": null,
+          "text": {
+            "tr": "Dört adet Epson I3200-U1 baskı kafası",
+            "en": "Four Epson I3200-U1 print heads"
+          },
+          "raw": "Four Epson I3200-U1 Print Heads",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-U1",
+          "options": "i1600-U1 optional (cover, p1)"
+        },
+        "colors": {
+          "value": "CMYK(3H) / CMYK+W + CMYK / CMYK+W + CMYK+MV / CMYK+W+K+W+CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK (3 kafa) / CMYK+W+CMYK / CMYK+W+CMYK+MV / CMYK+W+K+W+CMYK; MV = mat vernik",
+            "en": "CMYK(3H) / CMYK+W + CMYK / CMYK+W + CMYK+MV / CMYK+W+K+W+CMYK; MV = matte varnish"
+          },
+          "raw": "CMYK(3H) / CMYK+W + CMYK / CMYK+W + CMYK+MV / CMYK+W+K+W+CMYK",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep (kapakta bronzlaştırma ve mat vernik de sayılıyor)",
+            "en": "UV ink (cover also lists bronzing varnish and matte varnish)"
+          },
+          "raw": "UV Ink",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Continual Ink Supply System (1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "Sürekli mürekkep besleme sistemi (1,5 L tank)",
+            "en": "Continual ink supply system (1.5 L ink tank)"
+          },
+          "raw": "Continual Ink Supply System ( 1.5L ink tank )",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Dual UV LED Lamps (Water Cooling)",
+          "unit": null,
+          "text": {
+            "tr": "Çift UV LED lamba (su soğutmalı)",
+            "en": "Dual UV LED lamps (water cooling)"
+          },
+          "raw": "Dual UV LED Lamps （Water Cooling）",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 2.0",
+          "unit": null,
+          "text": {
+            "tr": "USB 2.0",
+            "en": "USB 2.0"
+          },
+          "raw": "USB 2.0",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "Onyx / Photoprint",
+          "unit": null,
+          "text": {
+            "tr": "Onyx / Photoprint",
+            "en": "Onyx / Photoprint"
+          },
+          "raw": "Onyx / Photoprint",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] (68 °F[20 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3130 x 1680 x 930 mm (with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "3130 x 1680 x 930 mm (ayaklı)",
+            "en": "3130 x 1680 x 930 mm (with stand)"
+          },
+          "raw": "3130*1680*930(mm)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 340,
+          "unit": "kg",
+          "text": {
+            "tr": "340 kg (ayaklı)",
+            "en": "340 kg (with stand)"
+          },
+          "raw": "750 lb. (340 kg)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3950 x 850 x 1100 mm; 439.5 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 3950 x 850 x 1100 mm; 439,5 kg",
+            "en": "Package 3950 x 850 x 1100 mm; 439.5 kg"
+          },
+          "raw": "Package Dimensions 3950*850*1100(mm); Package Weight 969 lb. (439.5 kg)",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x600 dpi",
+          "value": 48,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*600dpi 4pass 48 m²/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x900 dpi",
+          "value": 41,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*900dpi 6pass 41 m²/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş",
+            "en": "8 pass"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*1200dpi 8pass 32 m²/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Üretim modeli, CMYK(3H)",
+            "en": "Production models, CMYK(3H)"
+          },
+          "colors": "CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 41,
+          "unit": "m2/h",
+          "raw": "Production Models CMYK(3H) 41 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Yüksek çözünürlük modeli, CMYK(3H)",
+            "en": "High-res models, CMYK(3H)"
+          },
+          "colors": "CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "High-res Models CMYK(3H) 32 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Foto modeli, CMYK(3H)",
+            "en": "Photo models, CMYK(3H)"
+          },
+          "colors": "CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 22,
+          "unit": "m2/h",
+          "raw": "Photo Models CMYK(3H) 22 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Üretim modeli, CMYK+W+CMYK",
+            "en": "Production models, CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 17,
+          "unit": "m2/h",
+          "raw": "Production Models CMYK+W+CMYK 17 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Yüksek çözünürlük modeli, CMYK+W+CMYK",
+            "en": "High-res models, CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 11,
+          "unit": "m2/h",
+          "raw": "High-res Models CMYK+W+CMYK 11 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Foto modeli, CMYK+W+CMYK",
+            "en": "Photo models, CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": null,
+          "resolution": null,
+          "value": 8,
+          "unit": "m2/h",
+          "raw": "Photo Models CMYK+W+CMYK 8 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Üretim modeli, CMYK+W+MV",
+            "en": "Production models, CMYK+W+MV (matte varnish)"
+          },
+          "colors": null,
+          "passes": null,
+          "resolution": null,
+          "value": 10,
+          "unit": "m2/h",
+          "raw": "Production Models CMYK+W+MV 10 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Yüksek çözünürlük modeli, CMYK+W+MV",
+            "en": "High-res models, CMYK+W+MV (matte varnish)"
+          },
+          "colors": null,
+          "passes": null,
+          "resolution": null,
+          "value": 7,
+          "unit": "m2/h",
+          "raw": "High-res Models CMYK+W+MV 7 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Foto modeli, CMYK+W+MV",
+            "en": "Photo models, CMYK+W+MV (matte varnish)"
+          },
+          "colors": null,
+          "passes": null,
+          "resolution": null,
+          "value": 6,
+          "unit": "m2/h",
+          "raw": "Photo Models CMYK+W+MV 6 sqm/h",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "layers",
+          "label": {
+            "tr": "3-5 katmanlı baskı",
+            "en": "3-5 layer printing"
+          },
+          "text": {
+            "tr": "Renk+beyaz+renk, +mat vernik, +bronzlaştırma ve +bronzlaştırma+mat vernik kombinasyonları gösteriliyor.",
+            "en": "Shows color+white+color, +matte varnish, +bronzing varnish and +bronzing+matte varnish stacks."
+          },
+          "raw": "3-5 layers Printing technology: color+white+color / color+white+color+mv / color+white+color+bv / color+white+color+bv+mv",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "front-rollers",
+          "label": {
+            "tr": "Ön gerdirme/tahrik silindirleri",
+            "en": "Front tension / drive rollers"
+          },
+          "text": {
+            "tr": "Reklam modellerine standart ön gerdirme silindiri, profesyonel modellere standart ön tahrik silindiri eklenmiş.",
+            "en": "Advertising models have standard front tension rollers; professional models have standard front drive rollers."
+          },
+          "raw": "Advertising models have added standard front tension rollers, professional models have added standard front drive rollers to ensure smooth paper feeding.",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "suction-platform",
+          "label": {
+            "tr": "Yenilenmiş vakum platformu",
+            "en": "Upgraded suction platform"
+          },
+          "text": {
+            "tr": "Medya beslemesi daha düzgün, kabarmaya daha az yatkın.",
+            "en": "Media feeding is smoother and less prone to bulging."
+          },
+          "raw": "Upgraded suction platform, media feeding is smoother and less prone to bulging.",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "encoder-cover",
+          "label": {
+            "tr": "Manyetik enkoder koruması",
+            "en": "Magnetic encoder cover"
+          },
+          "text": {
+            "tr": "Manyetik koruma kapağı enkoder şeridinin ömrünü uzatıyor.",
+            "en": "Magnetic protection cover extends the life of the encoder strip."
+          },
+          "raw": "New magnetic protection cover can prevent encoder strip and extend the service life of the encoder strip.",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep fıçısı alarmı",
+            "en": "Waste ink barrel alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep fıçısı için alarm sistemi var.",
+            "en": "A waste ink barrel alarm system is fitted."
+          },
+          "raw": "Added a waste ink barrel alarm system for a more user-friendly experience.",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "USB kablo, medya kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc.",
+          "source": {
+            "file": "AJ-1904E UV.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1904E UV.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Hız tablosundaki üretim/yüksek çözünürlük/foto modları geçiş sayısıyla etiketlenmemiş; geçiş sayıları yalnızca kapak çubuklarında (4/6/8 geçiş) var ve eşleştirme yapılmadı.",
+        "en": "The production / high-res / photo rows in the p2 speed table carry no pass count; pass counts appear only on the cover bars (4/6/8 pass). No mapping between the two was made."
+      },
+      "openQuestions": [
+        "Cover bars give 48 / 41 / 32 m2/h at 4 / 6 / 8 pass; the p2 table gives 41 / 32 / 22 for 'Production / High-res / Photo' with CMYK(3H). The 41 and 32 match the 6 and 8 pass bars but the sheet never says so; 4-pass 48 has no table row.",
+        "p2 table labels the CMYK column 'CMYK(3H)' (three heads) while the spec table says four heads; confirm what 3H means.",
+        "Head option 'i1600-U1 Optional' appears only on the cover (p1), not in the spec table.",
+        "Environment power-on line prints '(68 F[20 C]' with an unmatched bracket; kept as printed in raw."
+      ],
+      "slug": "aj-1904e-uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904e-uv.webp",
+        "width": 1444,
+        "height": 810,
+        "transparent": true,
+        "original": "images/originals/aj-1904e-uv/AJ-1904E_UV_p1_obj94.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AJ-1904E UV.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1904E UV — UV Rulodan Ruloya",
+          "en": "AJ-1904E UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-1903uv",
+      "brand": "Ainkjet",
+      "model": "AJ-1903UV",
+      "family": "uv-roll",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m multi-layer UV roll-to-roll printer with 3 Epson i3200-U1 heads (i1600-U1 optional); 41 sqm/h at 720x1200 dpi, 4 passes, CMYK.",
+        "tr": "3 adet Epson i3200-U1 kafalı (i1600-U1 opsiyonel) 1,9 m çok katmanlı UV rulodan ruloya yazıcı; 720x1200 dpi, 4 geçiş, CMYK modunda 41 m²/saat."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Multi-layer Printing UV roll to roll Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "3 × Epson I3200-U1",
+          "unit": null,
+          "text": {
+            "tr": "3 adet Epson I3200-U1 baskı kafası",
+            "en": "3 × Epson I3200-U1 print heads"
+          },
+          "raw": "Epson i3200-U1*3 (i1600-U1 Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson I3200-U1",
+          "options": "I1600-U1 optional"
+        },
+        "colors": {
+          "value": "C M Y K / C M Y K W / C M Y K W C M Y K",
+          "unit": null,
+          "text": {
+            "tr": "CMYK; CMYK+W; veya CMYK+W+CMYK (beyazın iki yanında renk katmanı)",
+            "en": "CMYK; CMYK+W; or CMYK+W+CMYK (two colour layers around white)"
+          },
+          "raw": "C M Y K / C M Y K W /C M Y K W C M Y K",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep (UV rulodan ruloya yazıcı)",
+            "en": "UV ink (UV roll-to-roll printer)"
+          },
+          "raw": "1.9m Multi-layer Printing UV roll to roll Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK",
+            "en": "4-pass, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 41,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi ):41 sqm/h (CMYK)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      ],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"1.9m\" is the class label."
+      ],
+      "slug": "aj-1903uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1903uv.webp",
+        "width": 359,
+        "height": 200,
+        "transparent": true,
+        "original": "images/originals/aj-1903uv/AIN_SERIES_PRINTER_p9_obj279.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 9
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1903UV — UV Rulodan Ruloya",
+          "en": "AJ-1903UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-1904uv",
+      "brand": "Ainkjet",
+      "model": "AJ-1904UV",
+      "family": "uv-roll",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m multi-layer UV roll-to-roll printer with 4 Epson i3200-U1 heads (i1600-U1 optional). CMYK plus white, bronzing varnish and matte varnish; 48 sqm/h at 720x1200 dpi, 4 passes, CMYK.",
+        "tr": "4 adet Epson i3200-U1 kafalı (i1600-U1 opsiyonel) 1,9 m çok katmanlı UV rulodan ruloya yazıcı. CMYK artı beyaz, bronzlaştırma verniği ve mat vernik; 720x1200 dpi, 4 geçiş, CMYK modunda 48 m²/saat."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Multi-layer Printing UV roll to roll Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Epson I3200-U1",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-U1 baskı kafası",
+            "en": "4 × Epson I3200-U1 print heads"
+          },
+          "raw": "4*i3200-U1 ( i1600-U1 Optional ); Epson i3200-U1*4 (i1600-U1 Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-U1",
+          "options": "I1600-U1 optional"
+        },
+        "colors": {
+          "value": "C M Y K W + Bronzing Varnish + Matte Varnish",
+          "unit": null,
+          "text": {
+            "tr": "CMYK, beyaz, bronzlaştırma verniği ve mat vernik",
+            "en": "CMYK, white, bronzing varnish and matte varnish"
+          },
+          "raw": "C M Y K W+Bronzing Varnish + Matte Varnish",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep (UV rulodan ruloya yazıcı)",
+            "en": "UV ink (UV roll-to-roll printer)"
+          },
+          "raw": "1.9m Multi-layer Printing UV roll to roll Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK",
+            "en": "4-pass, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 48,
+          "unit": "m2/h",
+          "raw": "720x1200dpi - 4pass(CMYK) 48 sqm/h; 4pass(720x1200dpi ):48 sqm/h (CMYK)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "special-uv",
+          "label": {
+            "tr": "Özel UV efektleri",
+            "en": "Special UV effects"
+          },
+          "text": {
+            "tr": "Beyaz / mat / oyma efekt / bronzlaştırma özel UV entegre yazıcı",
+            "en": "White / Matte / Hollowed / Bronzing special UV integrated printer"
+          },
+          "raw": "White / Matte / Hollowed / Bronzing Special UV Integrated Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Cover headline and thumbnail text agree (48 sqm/h).",
+        "tr": "Kapak başlığı ile küçük resim altı yazısı uyumlu (48 m²/saat)."
+      },
+      "openQuestions": [
+        "The archive keeps AJ-1904E UV (own brochure) separately. This catalogue entry is spelled AJ-1904UV; whoever handles AJ-1904E UV should say whether they are the same machine.",
+        "No exact print width printed; \"1.9m\" is the class label."
+      ],
+      "slug": "aj-1904uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904uv.webp",
+        "width": 964,
+        "height": 541,
+        "transparent": false,
+        "original": "images/originals/aj-1904uv/AIN_SERIES_PRINTER_p9_obj317.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 9
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1904UV — UV Rulodan Ruloya",
+          "en": "AJ-1904UV — UV Roll-to-Roll"
+        }
+      }
+    },
+    {
+      "id": "aj-6800t-uv",
+      "brand": "Ainkjet",
+      "model": "AJ-6800T UV",
+      "family": "uv-roll",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "An industrial LED-UV roll printer built on three staggered Epson T3200 heads. 38 sqm/h in CMYK at 3 passes; colour sets CMYK, CMYK+W and CMYK+W+CMYK, with colour-white-colour layering.",
+        "tr": "Üç kademeli Epson T3200 kafa üzerine kurulu endüstriyel LED-UV rulo yazıcı. CMYK, 3 geçişte 38 m²/saat; CMYK, CMYK+W ve CMYK+W+CMYK renk setleri, renk-beyaz-renk katmanlama."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "3 × Epson T3200",
+          "unit": null,
+          "text": {
+            "tr": "3 adet kademeli dizilmiş Epson T3200 endüstriyel baskı kafası",
+            "en": "3 staggered Epson T3200 industrial print heads"
+          },
+          "raw": "Equipped with three staggered lined industrial print heads; EPSON T3200",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson T3200",
+          "options": null
+        },
+        "colors": {
+          "value": "C M Y K / C M Y K W / C M Y K W C M Y K",
+          "unit": null,
+          "text": {
+            "tr": "CMYK; CMYK+W; veya CMYK+W+CMYK (renk + beyaz + renk katmanlama)",
+            "en": "CMYK; CMYK+W; or CMYK+W+CMYK (colour + white + colour layering)"
+          },
+          "raw": "C M Y K / C M Y K W / C M Y K W C M Y K; COLOR+W+COLOR Multilayer printing to build layered",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "International environmental standard UV inks",
+          "unit": null,
+          "text": {
+            "tr": "Uluslararası çevre standartlarına uygun UV mürekkepler (LED-UV)",
+            "en": "International environmental-standard UV inks (LED-UV)"
+          },
+          "raw": "International environmental standard UV inks",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": {
+          "value": "High-end RIP software available",
+          "unit": null,
+          "text": {
+            "tr": "Üst seviye RIP yazılımı mevcut",
+            "en": "High-end RIP software available"
+          },
+          "raw": "Available high-end RIP software, the best partner of large format equipment",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "3 geçiş, CMYK",
+            "en": "3-pass, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 3,
+          "resolution": null,
+          "value": 38,
+          "unit": "m2/h",
+          "raw": "38 sqm/h 3Pass-CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "variable-drop",
+          "label": {
+            "tr": "Değişken damla ve ısıtıcı",
+            "en": "Variable drop and heater"
+          },
+          "text": {
+            "tr": "Yeni değişken damla teknolojisi ve UV mürekkep uyumluluğu için dahili ısıtıcı (Epson T3200 için yazılmış)",
+            "en": "New variable ink drop technology and a built-in heater for greater UV ink compatibility (printed about the Epson T3200)"
+          },
+          "raw": "With new variable ink drop technology, a built-in heater for greater UV inkcompatibility.",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        },
+        {
+          "key": "industrial-frame",
+          "label": {
+            "tr": "Gövde ve koku",
+            "en": "Frame and odor"
+          },
+          "text": {
+            "tr": "Endüstriyel sınıf gövde tasarımı; kokusuz, daha az çevresel etki",
+            "en": "Industrial-grade frame design; odorless, less environmental impact"
+          },
+          "raw": "Industrial grade frame design, simple operation, stable output; Odorless, LESS environmental impact",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 14
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "notes": {
+        "en": "The page header calls it an \"Industrial LED-UV Inkjet Printer\"; the roll in the photo and the layer-printing claim point to a roll-fed UV machine, so it is filed as uv-roll. The page does not use the words \"roll-to-roll\".",
+        "tr": "Sayfa başlığı \"Industrial LED-UV Inkjet Printer\"; fotoğraftaki rulo ve katman baskı ifadesi rulo beslemeli UV makineye işaret ediyor, bu yüzden uv-roll olarak sınıflandı. Sayfada \"roll-to-roll\" ifadesi geçmiyor."
+      },
+      "openQuestions": [
+        "Family uv-roll is inferred from the photo (printing on a roll); the page text never says roll-to-roll.",
+        "No print width, resolution or media specs printed."
+      ],
+      "slug": "aj-6800t-uv",
+      "variant": null,
+      "image": {
+        "web": "images/aj-6800t-uv.webp",
+        "width": 926,
+        "height": 415,
+        "transparent": true,
+        "original": "images/originals/aj-6800t-uv/AIN_SERIES_PRINTER_p14_obj545.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 14
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-6800T UV — UV Rulodan Ruloya",
+          "en": "AJ-6800T UV — UV Roll-to-Roll"
+        }
+      }
+    }
+  ]
+}

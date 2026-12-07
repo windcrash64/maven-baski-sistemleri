@@ -1,0 +1,104 @@
+{
+  "families": [
+    {
+      "id": "uv-flatbed",
+      "label": {
+        "tr": "UV Düz Tabla",
+        "en": "UV Flatbed"
+      },
+      "file": "uv-flatbed.json",
+      "count": 13
+    },
+    {
+      "id": "uv-hybrid",
+      "label": {
+        "tr": "Hibrit UV (rulo ve tabla)",
+        "en": "Hybrid UV (roll and board)"
+      },
+      "file": "uv-hybrid.json",
+      "count": 6
+    },
+    {
+      "id": "uv-roll",
+      "label": {
+        "tr": "UV Rulodan Ruloya",
+        "en": "UV Roll-to-Roll"
+      },
+      "file": "uv-roll.json",
+      "count": 9
+    },
+    {
+      "id": "uv-dtf",
+      "label": {
+        "tr": "UV DTF",
+        "en": "UV DTF"
+      },
+      "file": "uv-dtf.json",
+      "count": 2
+    },
+    {
+      "id": "dtf",
+      "label": {
+        "tr": "DTF (Film Transfer)",
+        "en": "DTF (Film Transfer)"
+      },
+      "file": "dtf.json",
+      "count": 6
+    },
+    {
+      "id": "textile-tx",
+      "label": {
+        "tr": "Süblimasyon ve Tekstil (TX)",
+        "en": "Sublimation and Textile (TX)"
+      },
+      "file": "textile-tx.json",
+      "count": 22
+    },
+    {
+      "id": "eco-solvent",
+      "label": {
+        "tr": "Eko Solvent",
+        "en": "Eco-Solvent"
+      },
+      "file": "eco-solvent.json",
+      "count": 5
+    },
+    {
+      "id": "label",
+      "label": {
+        "tr": "Etiket Baskı",
+        "en": "Label Printing"
+      },
+      "file": "label.json",
+      "count": 1
+    },
+    {
+      "id": "specialty",
+      "label": {
+        "tr": "Özel Baskı (silindir, 3D doku)",
+        "en": "Specialty (cylinder, 3D texture)"
+      },
+      "file": "specialty.json",
+      "count": 2
+    },
+    {
+      "id": "dtf-accessory",
+      "label": {
+        "tr": "DTF Yan Ekipman",
+        "en": "DTF Accessories"
+      },
+      "file": "dtf-accessory.json",
+      "count": 5
+    },
+    {
+      "id": "cutting-table",
+      "label": {
+        "tr": "Kesim Masası",
+        "en": "Cutting Table"
+      },
+      "file": "cutting-table.json",
+      "count": 1
+    }
+  ],
+  "total": 72
+}

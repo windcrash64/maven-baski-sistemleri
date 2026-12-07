@@ -1,0 +1,4343 @@
+{
+  "family": {
+    "id": "uv-hybrid",
+    "label": {
+      "tr": "Hibrit UV (rulo ve tabla)",
+      "en": "Hybrid UV (roll and board)"
+    }
+  },
+  "products": [
+    {
+      "id": "aj-1800h",
+      "brand": "Ainkjet",
+      "model": "AJ-1800H",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,8 m hibrit UV makine (rulo ve sert medya). Ricoh Gen5/Gen6 kafalı, 3-9 kafa seçenekli; baskı alanı 1800 x 1900 mm, medya 29 mm'ye kadar.",
+        "en": "A 1.8 m hybrid UV machine for roll and rigid media. Ricoh Gen5/Gen6 heads, 3 to 9 optional; print size 1800 x 1900 mm, media up to 29 mm thick."
+      },
+      "printsOn": {
+        "tr": "Hem rulo hem sert medya: entegre bant ve düz tabla besleme sistemi her ikisine de basıyor; medya kalınlığı 29 mm'ye kadar.",
+        "en": "Both roll and rigid media: the integrated belt and flatbed feeding system prints on both; media up to 29 mm thick.",
+        "source": {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "page": 2
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1800,
+          "unit": "mm",
+          "text": {
+            "tr": "1.800 mm baskı genişliği (X)",
+            "en": "1,800 mm print width (X)"
+          },
+          "raw": "1800(X)*1900mm(Y)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "1800 x 1900",
+          "unit": "mm",
+          "text": {
+            "tr": "1800 (X) x 1900 (Y) mm baskı alanı",
+            "en": "1800 (X) x 1900 (Y) mm print size"
+          },
+          "raw": "1800(X)*1900mm(Y)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": {
+          "value": 29,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 29 mm kalınlık",
+            "en": "Up to 29 mm thick"
+          },
+          "raw": "≤29mm",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "RicohGen5/Gen6; 3-9 pcs optional",
+          "unit": null,
+          "text": {
+            "tr": "Ricoh Gen5/Gen6 baskı kafası; 3-9 adet seçenekli",
+            "en": "Ricoh Gen5/Gen6 print heads; 3-9 pcs optional"
+          },
+          "raw": "PRINTHEAD TYPE RicohGen5/Gen6; HEAD NUMBER 3-9 pcs optional",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": null,
+          "model": "Ricoh Gen5/Gen6",
+          "options": "3-9 pcs optional"
+        },
+        "colors": {
+          "value": "C/M/Y/K/Lc/Lm/W/Varnish, FM/FG/FY/FO optional",
+          "unit": null,
+          "text": {
+            "tr": "C/M/Y/K/Lc/Lm/beyaz/vernik; FM/FG/FY/FO (floresan) opsiyonel",
+            "en": "C/M/Y/K/Lc/Lm/W/Varnish, FM/FG/FY/FO optional"
+          },
+          "raw": "C/M/Y/K/Lc/Lm/W/Varnish , FM/FG/FY/FO optional",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "LED UV INK",
+          "unit": null,
+          "text": {
+            "tr": "LED UV mürekkep",
+            "en": "LED UV ink"
+          },
+          "raw": "LED UV INK",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Continual Ink Supply Systems (2.5L Ink Tank)",
+          "unit": null,
+          "text": {
+            "tr": "Sürekli mürekkep besleme sistemi (2,5 L tank)",
+            "en": "Continual ink supply system (2.5 L ink tank)"
+          },
+          "raw": "Continual Ink Supply Systems(2.5L Ink Tank)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "2400dpi",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Cold light LED curing",
+          "unit": null,
+          "text": {
+            "tr": "Soğuk ışık LED kurutma",
+            "en": "Cold light LED curing"
+          },
+          "raw": "Cold light LED curing with tiny temperature variation ensures high printing quality.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": null,
+        "rip": {
+          "value": "PhotoPrint",
+          "unit": null,
+          "text": {
+            "tr": "PhotoPrint",
+            "en": "PhotoPrint"
+          },
+          "raw": "PhotoPrint",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": {
+          "value": "Printing mode: 5000 W; sleep mode: 600 W",
+          "unit": null,
+          "text": {
+            "tr": "Baskı modunda 5000 W, uyku modunda 600 W",
+            "en": "Printing mode: 5000 W; sleep mode: 600 W"
+          },
+          "raw": "Printing mode:5000W Sleep mode:600W",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "18-26 °C, 30%-75% RH",
+          "unit": null,
+          "text": {
+            "tr": "18-26 °C, %30-75 bağıl nem",
+            "en": "18-26 °C, 30%-75% RH"
+          },
+          "raw": "Temperature: 18 ℃-26 ℃, Humidity: 30%-75% (RH)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3704 x 1604 x 1588 mm (L x W x H)",
+          "unit": "mm",
+          "text": {
+            "tr": "3.704 (U) x 1.604 (G) x 1.588 (Y) mm",
+            "en": "3,704 (L) x 1,604 (W) x 1,588 (H) mm"
+          },
+          "raw": "3,704(L) x1,604(W) x 1,588H(Unit : mm)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": null,
+        "packing": {
+          "value": "3850 x 1150 x 1800 mm; 1.4 t",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 3.850 (U) x 1.150 (G) x 1.800 (Y) mm; 1,4 ton",
+            "en": "Packing 3,850 (L) x 1,150 (W) x 1,800 (H) mm; 1.4 t"
+          },
+          "raw": "Packing dimension 3,850(L) x1,150(W) x 1,800H(Unit : mm); Packing weight 1.4T",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, üretim modu, CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "4 pass, production mode, CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "4 PASS - PRODUCTION MODE: CMYK 32 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, üretim modu, CMYK+W, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "4 pass, production mode, CMYK+W, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 18,
+          "unit": "m2/h",
+          "raw": "4 PASS - PRODUCTION MODE: CMYK+W 18 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, üretim modu, CMYK+W+CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "4 pass, production mode, CMYK+W+CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 18,
+          "unit": "m2/h",
+          "raw": "4 PASS - PRODUCTION MODE: CMYK+W+CMYK 18 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, kalite modu, CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "6 pass, quality mode, CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 26,
+          "unit": "m2/h",
+          "raw": "6 PASS - QUALITY MODE: CMYK 26 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, kalite modu, CMYK+W, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "6 pass, quality mode, CMYK+W, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 12,
+          "unit": "m2/h",
+          "raw": "6 PASS - QUALITY MODE: CMYK+W 12 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, kalite modu, CMYK+W+CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "6 pass, quality mode, CMYK+W+CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 12,
+          "unit": "m2/h",
+          "raw": "6 PASS - QUALITY MODE: CMYK+W+CMYK 12 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş, yüksek kalite modu, CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "8 pass, high quality mode, CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": null,
+          "value": 15,
+          "unit": "m2/h",
+          "raw": "8 PASS - HIGH QUALITY MODE: CMYK 15 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş, yüksek kalite modu, CMYK+W, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "8 pass, high quality mode, CMYK+W, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 8,
+          "resolution": null,
+          "value": 9,
+          "unit": "m2/h",
+          "raw": "8 PASS - HIGH QUALITY MODE: CMYK+W 9 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş, yüksek kalite modu, CMYK+W+CMYK, 5 adet Ricoh Gen5 (2+1+2)",
+            "en": "8 pass, high quality mode, CMYK+W+CMYK, 5 Ricoh Gen5 heads (2+1+2)"
+          },
+          "colors": "W+CMYK",
+          "passes": 8,
+          "resolution": null,
+          "value": 9,
+          "unit": "m2/h",
+          "raw": "8 PASS - HIGH QUALITY MODE: CMYK+W+CMYK 9 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "led-cure",
+          "label": {
+            "tr": "Soğuk ışık LED kurutma",
+            "en": "Cold light LED curing"
+          },
+          "text": {
+            "tr": "Küçük sıcaklık değişimiyle yüksek baskı kalitesi.",
+            "en": "Tiny temperature variation ensures high printing quality."
+          },
+          "raw": "Cold light LED curing with tiny temperature variation ensures high printing quality.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "head-height",
+          "label": {
+            "tr": "Ayarlanabilir kafa yüksekliği, lazer konumlandırma, hareketli baskı platformu",
+            "en": "Adjustable head height, laser positioning, movable printing platform"
+          },
+          "text": {
+            "tr": "Verimli baskı için.",
+            "en": "For high-efficiency printing jobs."
+          },
+          "raw": "Adjustable head height, laser positioning system and movable printing platform result in high-efficiency printing jobs",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "air-shaft",
+          "label": {
+            "tr": "Hava milli sarma sistemi",
+            "en": "Air-shaft take-up system"
+          },
+          "text": {
+            "tr": "Daha düzgün sarım sağlıyor.",
+            "en": "Gives more stable paper collecting."
+          },
+          "raw": "Air-shaft take up system makes more stable paper collecting",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "belt-flatbed",
+          "label": {
+            "tr": "Entegre bant ve düz tabla besleme",
+            "en": "Integrated belt & flatbed feeding"
+          },
+          "text": {
+            "tr": "Hem rulo hem sert medyaya baskı yapabiliyor.",
+            "en": "Prints on both roll and rigid media."
+          },
+          "raw": "Integrated belt & flatbed media feeding system is competent to print both roll and rigid media.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rails",
+          "label": {
+            "tr": "Çift sessiz THK kılavuz ray, otomatik yükseklik ölçümü",
+            "en": "Dual mute THK guide rails, automatic height measurement"
+          },
+          "text": {
+            "tr": "Kafa tabanı ile medya arası mesafe otomatik ayarlanıyor.",
+            "en": "The distance between the baseplate and the media is adjusted automatically."
+          },
+          "raw": "Dual mute THK guide rails ensure stability of printing... Automatic height measurement system, adjust the distance between the baseplate and the media automatically",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "vacuum-zones",
+          "label": {
+            "tr": "Bölgeli vakum platformu",
+            "en": "Zoned vacuum platform"
+          },
+          "text": {
+            "tr": "Vakum platformu birkaç bölgeye ayrılıp ayarlanabiliyor.",
+            "en": "The vacuum platform is divided into several areas with adjustable vacuum power."
+          },
+          "raw": "vacuum platform is divided into several areas to control accordingly with adjustable vacuum power",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fluorescence",
+          "label": {
+            "tr": "Floresan renk (opsiyonel)",
+            "en": "Fluorescence colours (optional)"
+          },
+          "text": {
+            "tr": "Kapakta FM, FG, FY, FO floresan renkleri seçenek olarak gösteriliyor.",
+            "en": "Cover shows FM, FG, FY, FO fluorescent colours as options."
+          },
+          "raw": "Fluorescence Optional: FM FG FY FO",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşür iki modeli kapsıyor; sayfada uygulama listesi yok.",
+        "en": "One sheet covers both models; no applications list is printed."
+      },
+      "openQuestions": [
+        "Spec rows for print size, technology, ink, thickness, colour control, RIP, environment, power and dimensions span both columns and are copied to both models; only head type, head number and maximum resolution differ per column.",
+        "Speed tables are headed by head type ('5pcs Ricoh Gen5 Heads(2+1+2)' and 'Epson T3200-U3 x (5/6)') not by model; the Gen5 table is assigned to AJ-1800H and the T3200 table to AJ-1800HT.",
+        "AJ-1800HT head number reads '3/4pcs optional' while its speed table is headed 'Epson T3200-U3 x (5/6)'; the bracketed numbers in CMYK(6) / CMYK+W(3) / CMYK+W+CMYK(5) are not explained.",
+        "Cover shows '50%(T3200)' next to a speed gauge with no explanation; not used.",
+        "HT resolution prints '726X900dpi , 726X1200dpi' (726, not 720); kept as printed.",
+        "The cover lists T3200 as 'Optional'; the spec table makes it the AJ-1800HT head.",
+        "No machine weight is printed; packing weight 1.4T is inside the packing field."
+      ],
+      "slug": "aj-1800h",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1800h.webp",
+        "width": 1600,
+        "height": 827,
+        "transparent": false,
+        "original": "images/originals/aj-1800h/AJ-1800H_1800HT_1_1_1_2__p1_obj17.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "aj-1800ht"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1800H — Hibrit UV (rulo ve tabla)",
+          "en": "AJ-1800H — Hybrid UV (roll and board)"
+        }
+      }
+    },
+    {
+      "id": "aj-1800ht",
+      "brand": "Ainkjet",
+      "model": "AJ-1800HT",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,8 m hibrit UV makine (rulo ve sert medya). Epson T3200 kafalı, 3 veya 4 kafa seçenekli; baskı alanı 1800 x 1900 mm, medya 29 mm'ye kadar.",
+        "en": "A 1.8 m hybrid UV machine for roll and rigid media. Epson T3200 heads, 3 or 4 optional; print size 1800 x 1900 mm, media up to 29 mm thick."
+      },
+      "printsOn": {
+        "tr": "Hem rulo hem sert medya: entegre bant ve düz tabla besleme sistemi her ikisine de basıyor; medya kalınlığı 29 mm'ye kadar.",
+        "en": "Both roll and rigid media: the integrated belt and flatbed feeding system prints on both; media up to 29 mm thick.",
+        "source": {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "page": 2
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1800,
+          "unit": "mm",
+          "text": {
+            "tr": "1.800 mm baskı genişliği (X)",
+            "en": "1,800 mm print width (X)"
+          },
+          "raw": "1800(X)*1900mm(Y)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "1800 x 1900",
+          "unit": "mm",
+          "text": {
+            "tr": "1800 (X) x 1900 (Y) mm baskı alanı",
+            "en": "1800 (X) x 1900 (Y) mm print size"
+          },
+          "raw": "1800(X)*1900mm(Y)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": {
+          "value": 29,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 29 mm kalınlık",
+            "en": "Up to 29 mm thick"
+          },
+          "raw": "≤29mm",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "Epson T3200; 3/4pcs optional",
+          "unit": null,
+          "text": {
+            "tr": "Epson T3200 baskı kafası; 3/4 adet seçenekli",
+            "en": "Epson T3200 print heads; 3/4 pcs optional"
+          },
+          "raw": "PRINTHEAD TYPE Epson T3200; HEAD NUMBER 3/4pcs optional",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": null,
+          "model": "Epson T3200",
+          "options": "3/4pcs optional"
+        },
+        "colors": {
+          "value": "C/M/Y/K/Lc/Lm/W/Varnish, FM/FG/FY/FO optional",
+          "unit": null,
+          "text": {
+            "tr": "C/M/Y/K/Lc/Lm/beyaz/vernik; FM/FG/FY/FO (floresan) opsiyonel",
+            "en": "C/M/Y/K/Lc/Lm/W/Varnish, FM/FG/FY/FO optional"
+          },
+          "raw": "C/M/Y/K/Lc/Lm/W/Varnish , FM/FG/FY/FO optional",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "LED UV INK",
+          "unit": null,
+          "text": {
+            "tr": "LED UV mürekkep",
+            "en": "LED UV ink"
+          },
+          "raw": "LED UV INK",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Continual Ink Supply Systems (2.5L Ink Tank)",
+          "unit": null,
+          "text": {
+            "tr": "Sürekli mürekkep besleme sistemi (2,5 L tank)",
+            "en": "Continual ink supply system (2.5 L ink tank)"
+          },
+          "raw": "Continual Ink Supply Systems(2.5L Ink Tank)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": "726X900dpi , 726X1200dpi",
+          "unit": "dpi",
+          "text": {
+            "tr": "726x900 dpi ve 726x1200 dpi (sayfada '726' yazıyor)",
+            "en": "726x900 dpi and 726x1200 dpi (printed '726')"
+          },
+          "raw": "726X900dpi , 726X1200dpi",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Cold light LED curing",
+          "unit": null,
+          "text": {
+            "tr": "Soğuk ışık LED kurutma",
+            "en": "Cold light LED curing"
+          },
+          "raw": "Cold light LED curing with tiny temperature variation ensures high printing quality.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": null,
+        "rip": {
+          "value": "PhotoPrint",
+          "unit": null,
+          "text": {
+            "tr": "PhotoPrint",
+            "en": "PhotoPrint"
+          },
+          "raw": "PhotoPrint",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": {
+          "value": "Printing mode: 5000 W; sleep mode: 600 W",
+          "unit": null,
+          "text": {
+            "tr": "Baskı modunda 5000 W, uyku modunda 600 W",
+            "en": "Printing mode: 5000 W; sleep mode: 600 W"
+          },
+          "raw": "Printing mode:5000W Sleep mode:600W",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "18-26 °C, 30%-75% RH",
+          "unit": null,
+          "text": {
+            "tr": "18-26 °C, %30-75 bağıl nem",
+            "en": "18-26 °C, 30%-75% RH"
+          },
+          "raw": "Temperature: 18 ℃-26 ℃, Humidity: 30%-75% (RH)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3704 x 1604 x 1588 mm (L x W x H)",
+          "unit": "mm",
+          "text": {
+            "tr": "3.704 (U) x 1.604 (G) x 1.588 (Y) mm",
+            "en": "3,704 (L) x 1,604 (W) x 1,588 (H) mm"
+          },
+          "raw": "3,704(L) x1,604(W) x 1,588H(Unit : mm)",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": null,
+        "packing": {
+          "value": "3850 x 1150 x 1800 mm; 1.4 t",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 3.850 (U) x 1.150 (G) x 1.800 (Y) mm; 1,4 ton",
+            "en": "Packing 3,850 (L) x 1,150 (W) x 1,800 (H) mm; 1.4 t"
+          },
+          "raw": "Packing dimension 3,850(L) x1,150(W) x 1,800H(Unit : mm); Packing weight 1.4T",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "3 geçiş, CMYK(6), Epson T3200-U3 x (5/6)",
+            "en": "3 pass, CMYK(6), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "CMYK",
+          "passes": 3,
+          "resolution": null,
+          "value": 60,
+          "unit": "m2/h",
+          "raw": "3 PASS CMYK(6) 60 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "3 geçiş, CMYK+W(3), Epson T3200-U3 x (5/6)",
+            "en": "3 pass, CMYK+W(3), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "W+CMYK",
+          "passes": 3,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "3 PASS CMYK+W(3) 20 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "3 geçiş, CMYK+W+CMYK(5), Epson T3200-U3 x (5/6)",
+            "en": "3 pass, CMYK+W+CMYK(5), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "W+CMYK",
+          "passes": 3,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "3 PASS CMYK+W+CMYK(5) 20 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK(6), Epson T3200-U3 x (5/6)",
+            "en": "4 pass, CMYK(6), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 45,
+          "unit": "m2/h",
+          "raw": "4 PASS CMYK(6) 45 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK+W(3), Epson T3200-U3 x (5/6)",
+            "en": "4 pass, CMYK+W(3), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "4 PASS CMYK+W(3) 16 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK+W+CMYK(5), Epson T3200-U3 x (5/6)",
+            "en": "4 pass, CMYK+W+CMYK(5), Epson T3200-U3 x (5/6)"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "4 PASS CMYK+W+CMYK(5) 16 sqm/h",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "led-cure",
+          "label": {
+            "tr": "Soğuk ışık LED kurutma",
+            "en": "Cold light LED curing"
+          },
+          "text": {
+            "tr": "Küçük sıcaklık değişimiyle yüksek baskı kalitesi.",
+            "en": "Tiny temperature variation ensures high printing quality."
+          },
+          "raw": "Cold light LED curing with tiny temperature variation ensures high printing quality.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "head-height",
+          "label": {
+            "tr": "Ayarlanabilir kafa yüksekliği, lazer konumlandırma, hareketli baskı platformu",
+            "en": "Adjustable head height, laser positioning, movable printing platform"
+          },
+          "text": {
+            "tr": "Verimli baskı için.",
+            "en": "For high-efficiency printing jobs."
+          },
+          "raw": "Adjustable head height, laser positioning system and movable printing platform result in high-efficiency printing jobs",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "air-shaft",
+          "label": {
+            "tr": "Hava milli sarma sistemi",
+            "en": "Air-shaft take-up system"
+          },
+          "text": {
+            "tr": "Daha düzgün sarım sağlıyor.",
+            "en": "Gives more stable paper collecting."
+          },
+          "raw": "Air-shaft take up system makes more stable paper collecting",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "belt-flatbed",
+          "label": {
+            "tr": "Entegre bant ve düz tabla besleme",
+            "en": "Integrated belt & flatbed feeding"
+          },
+          "text": {
+            "tr": "Hem rulo hem sert medyaya baskı yapabiliyor.",
+            "en": "Prints on both roll and rigid media."
+          },
+          "raw": "Integrated belt & flatbed media feeding system is competent to print both roll and rigid media.",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rails",
+          "label": {
+            "tr": "Çift sessiz THK kılavuz ray, otomatik yükseklik ölçümü",
+            "en": "Dual mute THK guide rails, automatic height measurement"
+          },
+          "text": {
+            "tr": "Kafa tabanı ile medya arası mesafe otomatik ayarlanıyor.",
+            "en": "The distance between the baseplate and the media is adjusted automatically."
+          },
+          "raw": "Dual mute THK guide rails ensure stability of printing... Automatic height measurement system, adjust the distance between the baseplate and the media automatically",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "vacuum-zones",
+          "label": {
+            "tr": "Bölgeli vakum platformu",
+            "en": "Zoned vacuum platform"
+          },
+          "text": {
+            "tr": "Vakum platformu birkaç bölgeye ayrılıp ayarlanabiliyor.",
+            "en": "The vacuum platform is divided into several areas with adjustable vacuum power."
+          },
+          "raw": "vacuum platform is divided into several areas to control accordingly with adjustable vacuum power",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fluorescence",
+          "label": {
+            "tr": "Floresan renk (opsiyonel)",
+            "en": "Fluorescence colours (optional)"
+          },
+          "text": {
+            "tr": "Kapakta FM, FG, FY, FO floresan renkleri seçenek olarak gösteriliyor.",
+            "en": "Cover shows FM, FG, FY, FO fluorescent colours as options."
+          },
+          "raw": "Fluorescence Optional: FM FG FY FO",
+          "source": {
+            "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşür iki modeli kapsıyor; sayfada uygulama listesi yok.",
+        "en": "One sheet covers both models; no applications list is printed."
+      },
+      "openQuestions": [
+        "Spec rows for print size, technology, ink, thickness, colour control, RIP, environment, power and dimensions span both columns and are copied to both models; only head type, head number and maximum resolution differ per column.",
+        "Speed tables are headed by head type ('5pcs Ricoh Gen5 Heads(2+1+2)' and 'Epson T3200-U3 x (5/6)') not by model; the Gen5 table is assigned to AJ-1800H and the T3200 table to AJ-1800HT.",
+        "AJ-1800HT head number reads '3/4pcs optional' while its speed table is headed 'Epson T3200-U3 x (5/6)'; the bracketed numbers in CMYK(6) / CMYK+W(3) / CMYK+W+CMYK(5) are not explained.",
+        "Cover shows '50%(T3200)' next to a speed gauge with no explanation; not used.",
+        "HT resolution prints '726X900dpi , 726X1200dpi' (726, not 720); kept as printed.",
+        "The cover lists T3200 as 'Optional'; the spec table makes it the AJ-1800HT head.",
+        "No machine weight is printed; packing weight 1.4T is inside the packing field."
+      ],
+      "slug": "aj-1800ht",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1800ht.webp",
+        "width": 1600,
+        "height": 827,
+        "transparent": false,
+        "original": "images/originals/aj-1800h/AJ-1800H_1800HT_1_1_1_2__p1_obj17.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1800H 1800HT (1)(1)(1)(2).pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "aj-1800h"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1800HT — Hibrit UV (rulo ve tabla)",
+          "en": "AJ-1800HT — Hybrid UV (roll and board)"
+        }
+      }
+    },
+    {
+      "id": "aj-3200hs",
+      "brand": "Ainkjet",
+      "model": "AJ-3200HS",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m hibrit UV makine (rulo ve levha). KM1024A kafalı, standart 4 kafa, 4-20 kafa seçenekli; 35 mm kalınlığa kadar malzemeye basar, CMYK ve beyaz mürekkep kullanır.",
+        "en": "A 3.2 m hybrid UV printer for roll and sheet media. It uses KM1024A heads (4 as standard, 4 to 20 optional), prints on material up to 35 mm thick, with CMYK and white ink."
+      },
+      "printsOn": {
+        "tr": "Rulo: ışık levhası, şeffaf film, araç sticker'ı, etiket sticker, PET ve PVC, karton, altın/gümüş kağıt, deri, dokunmamış kumaş, duvar kağıdı, duvar bezi. Levha: kumanda paneli, polietilen ambalaj kutusu, PVC levha, KT levha, snowboard, cam, fayans.",
+        "en": "Roll: light sheet, transparent film, car sticker, label sticker, PET and PVC, cardstock, gold and silver paper, leather, non-woven fabric, wallpaper, wall cloth. Plate: operation panel, polyethylene packaging box, PVC board, KT board, snow board, glass, tile.",
+        "source": {
+          "file": "AJ-3200HS.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Rulo: ışık levhası, şeffaf film, araç sticker'ı, tek yönlü şeffaf, etiket sticker, PET ve PVC, her tür karton, altın ve gümüş kağıt, deri, dokunmamış kumaş, duvar kağıdı, duvar bezi",
+          "Levha: kumanda paneli, polietilen ambalaj kutusu, PVC levha, KT levha, snowboard, cam, fayans ve diğer reklam/dekorasyon malzemeleri"
+        ],
+        "en": [
+          "Coil: light sheet, transparent film, car sticker, single transparent, label sticker, PET&PVC, all kinds of cardstock, gold and silver paper, leather, non-woven fabric, wallpaper, wall cloth, etc.",
+          "Plate: operation panel, polyethylene packaging box, PVC board, KT board, snow board, glass, tile and other advertising decorative materials."
+        ],
+        "source": {
+          "file": "AJ-3200HS.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 3.200 mm baskı genişliği",
+            "en": "Up to 3,200 mm print width"
+          },
+          "raw": "≤ 3200mm",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": {
+          "value": 35,
+          "unit": "mm",
+          "text": {
+            "tr": "35 mm baskı kalınlığı",
+            "en": "35 mm printing thickness"
+          },
+          "raw": "35 mm",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 200,
+          "unit": "kg",
+          "text": {
+            "tr": "Ön ve arka hava genleşmeli milli 200 kg'lık sarma tamburu standart",
+            "en": "200 kg paper receiving drum with front and rear air expansion shaft as standard"
+          },
+          "raw": "200kg paper receiving drum with front and rear air expansion shaft as standard",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "KM1024A (Gray scale piezoelectric inkjet technology, Ricoh 5PL)",
+          "unit": null,
+          "text": {
+            "tr": "KM1024A (gri tonlamalı piezoelektrik inkjet, Ricoh 5PL); 4 kafa (4-20 kafa opsiyonel)",
+            "en": "KM1024A (gray scale piezoelectric inkjet, Ricoh 5PL); 4 heads (4-20 optional)"
+          },
+          "raw": "KM1024A (Gray scale piezoelectric inkjet technology, Ricoh 5PL); 4 heads (4-20 heads optional)",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "KM1024A",
+          "options": "4-20 heads optional"
+        },
+        "colors": {
+          "value": "CMYK / W",
+          "unit": null,
+          "text": {
+            "tr": "CMYK / W (beyaz)",
+            "en": "CMYK / W"
+          },
+          "raw": "CMYK /  W",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV INK",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "UV INK",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": {
+          "value": "720 dpi, 1080 dpi, 1440 dpi",
+          "unit": "dpi",
+          "text": {
+            "tr": "720, 1080, 1440 dpi",
+            "en": "720, 1080, 1440 dpi"
+          },
+          "raw": "720dpi  1080dpi  1440dpi",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "LED cold light source curing",
+          "unit": null,
+          "text": {
+            "tr": "LED soğuk ışık kaynağıyla kurutma",
+            "en": "LED cold light source curing"
+          },
+          "raw": "LED cold light source curing, the surface temperature becomes smaller, to ensure high quality printing",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0",
+            "en": "USB 3.0"
+          },
+          "raw": "USB 3.0",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "PhotoPrint (ONYX optional)",
+          "unit": null,
+          "text": {
+            "tr": "PhotoPrint (ONYX opsiyonel)",
+            "en": "PhotoPrint (ONYX optional)"
+          },
+          "raw": "PhotoPrint （ONYX optional）",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V (±10%), 50/60 Hz; working state 10 kW",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V (±%10), 50/60 Hz; çalışırken 10 kW",
+            "en": "AC 220V (±10%), 50/60 Hz; working state 10 kW"
+          },
+          "raw": "VOLTAGE AC220V(±10%), 50/60Hz; POWER CONSUMPTION Working state: 10KW",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "25 °C, 40%-65% humidity",
+          "unit": null,
+          "text": {
+            "tr": "25 °C, %40-65 nem",
+            "en": "25 °C, 40%-65% humidity"
+          },
+          "raw": "Temperature 25℃ Humidity 40%-65%",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "Bare metal body 5596 x 1614 x 1600 mm; with extension platform 5596 x 3460 x 1600 mm",
+          "unit": "mm",
+          "text": {
+            "tr": "Çıplak gövde 5596 x 1614 x 1600 mm; uzatma platformuyla 5596 x 3460 x 1600 mm (U x G x Y)",
+            "en": "Bare metal body 5596 x 1614 x 1600 mm; with extension platform 5596 x 3460 x 1600 mm (L x W x H)"
+          },
+          "raw": "Bare metal: Body 5596x1614x1600 mm; Dimensions with extension platform 5596x3460x1600 mm",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 1200,
+          "unit": "kg",
+          "text": {
+            "tr": "1.200 kg",
+            "en": "1,200 kg"
+          },
+          "raw": "1200kg",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, 4 x KM1024A, CMYK",
+            "en": "4 pass, 4 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 31,
+          "unit": "m2/h",
+          "raw": "4 x KM1024A CMYK 4pass 31 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 4 x KM1024A, CMYK",
+            "en": "6 pass, 4 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "4 x KM1024A CMYK 6pass 20 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, 8 x KM1024A, W+CMYK",
+            "en": "4 pass, 8 x KM1024A, W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 31,
+          "unit": "m2/h",
+          "raw": "8 x KM1024A W+CMYK 4pass 31 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 8 x KM1024A, W+CMYK",
+            "en": "6 pass, 8 x KM1024A, W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "8 x KM1024A W+CMYK 6pass 20 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, 8 x KM1024A, CMYK",
+            "en": "4 pass, 8 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 68,
+          "unit": "m2/h",
+          "raw": "8 x KM1024A CMYK 4pass 68 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 8 x KM1024A, CMYK",
+            "en": "6 pass, 8 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 38,
+          "unit": "m2/h",
+          "raw": "8 x KM1024A CMYK 6pass 38 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, 12 x KM1024A, CMYK+W+CMYK",
+            "en": "4 pass, 12 x KM1024A, CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 31,
+          "unit": "m2/h",
+          "raw": "12 x KM1024A CMYK+W+CMYK 4pass 31 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 12 x KM1024A, CMYK+W+CMYK",
+            "en": "6 pass, 12 x KM1024A, CMYK+W+CMYK"
+          },
+          "colors": "W+CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "12 x KM1024A CMYK+W+CMYK 6pass 20 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, 12 x KM1024A, CMYK",
+            "en": "4 pass, 12 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 101,
+          "unit": "m2/h",
+          "raw": "12 x KM1024A CMYK 4pass 101 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 12 x KM1024A, CMYK",
+            "en": "6 pass, 12 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 52,
+          "unit": "m2/h",
+          "raw": "12 x KM1024A CMYK 6pass 52 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 geçiş, 16 x KM1024A, CMYK",
+            "en": "4 pass, 16 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": null,
+          "value": 134,
+          "unit": "m2/h",
+          "raw": "16 x KM1024A CMYK 4pass 134 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş, 16 x KM1024A, CMYK",
+            "en": "6 pass, 16 x KM1024A, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": null,
+          "value": 65,
+          "unit": "m2/h",
+          "raw": "16 x KM1024A CMYK 6pass 65 m²/h",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "ink-brand",
+          "label": {
+            "tr": "KEUNDO UV mürekkep",
+            "en": "KEUNDO UV ink"
+          },
+          "text": {
+            "tr": "Kapakta mürekkep 'KEUNDO UV Ink, CMYK (W)' olarak geçiyor.",
+            "en": "The cover names the ink 'KEUNDO UV Ink, CMYK (W)'."
+          },
+          "raw": "KEUNDO UV Ink CMYK (W)",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "altimetry",
+          "label": {
+            "tr": "Malzeme yükseklik algılama",
+            "en": "Material altimetry system"
+          },
+          "text": {
+            "tr": "Malzeme kalınlığını otomatik algılayıp baskı yüksekliğini ayarlıyor.",
+            "en": "Detects material thickness automatically and adjusts the printing height."
+          },
+          "raw": "Automatically detect the thickness of the material, adjust the printing height",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "inflatable-shaft",
+          "label": {
+            "tr": "Ön ve arka hava genleşmeli mil",
+            "en": "Front and rear inflatable shaft"
+          },
+          "text": {
+            "tr": "Farklı kalınlıktaki malzemeler için kolay sarma ve boşaltma.",
+            "en": "Easier retracting and unloading for materials of different thickness."
+          },
+          "raw": "Front and rear inflatable Shaft retract and discharge system",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK sessiz çift kılavuz ray + metal raster",
+            "en": "THK silent double guide rail + metal raster"
+          },
+          "text": {
+            "tr": "Çalışma gürültüsünü azaltıyor, konumlandırmayı hassaslaştırıyor.",
+            "en": "Reduces working noise and makes positioning more accurate."
+          },
+          "raw": "THK high-precision silent double guide rail + Metal raster",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "conveyor-belt",
+          "label": {
+            "tr": "Yüksek mukavemetli taşıma bandı",
+            "en": "High-strength conveyor belt + limit slot"
+          },
+          "text": {
+            "tr": "Limit yuvalı, düşük uzamalı bant; kaymaz ve şekil bozmaz.",
+            "en": "Low-stretch belt with limit slots; does not deviate or deform."
+          },
+          "raw": "High-strength conveyor belt + limit slot",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-alarm",
+          "label": {
+            "tr": "Mürekkep şişesi alarm sistemi",
+            "en": "Ink bottle alarm system"
+          },
+          "text": {
+            "tr": "2 L mürekkep haznesi, otomatik mürekkep azlığı alarmı.",
+            "en": "2 L ink bucket with automatic ink shortage alarm."
+          },
+          "raw": "Ink bottle alarm system: 2L large ink bucket, automatic ink shortage alarm",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "white-pressure",
+          "label": {
+            "tr": "Çift negatif basınç sistemi",
+            "en": "Dual negative pressure system"
+          },
+          "text": {
+            "tr": "Beyaz mürekkep için bağımsız negatif basınç; damlama sorununu önlüyor.",
+            "en": "Independent negative pressure for white ink; avoids dripping."
+          },
+          "raw": "Dual Negative Pressure System: independent white ink negative pressure system",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "vacuum",
+          "label": {
+            "tr": "Bölgeli vakum platformu",
+            "en": "Zoned vacuum platform"
+          },
+          "text": {
+            "tr": "Malzeme boyutuna göre emiş bölgeleri ayarlanıyor.",
+            "en": "Suction zones adjust to the size of the material."
+          },
+          "raw": "Vacuum Suction Platform Control System: Zoned vacuum platform",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "anti-collision",
+          "label": {
+            "tr": "Kafa çarpma önleme sistemi",
+            "en": "Printhead anti-collision system"
+          },
+          "text": {
+            "tr": "Malzeme yüksekliği düzensizliğinde kafa taşıyıcısı duruyor.",
+            "en": "The carriage stops when it meets material height irregularities."
+          },
+          "raw": "All-round Printhead Anti-collision System",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "backlit",
+          "label": {
+            "tr": "Arkadan aydınlatmalı LED",
+            "en": "Backlit LED light"
+          },
+          "text": {
+            "tr": "İçten aydınlatmalı panelde baskı sonucu önceden izlenebiliyor.",
+            "en": "Lets you view the print on a lit screen in advance."
+          },
+          "raw": "Backlit LED light",
+          "source": {
+            "file": "AJ-3200HS.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-3200HS.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Hız tablosu 'SQ-3200HS' başlığıyla veriliyor; kafa sayısına göre (4/8/12/16 x KM1024A) hız değişiyor.",
+        "en": "The speed table is headed 'SQ-3200HS'; speed depends on head count (4/8/12/16 x KM1024A)."
+      },
+      "openQuestions": [
+        "Speed table header reads 'SQ-3200HS', not AJ-3200HS; assumed the same machine.",
+        "Printer head line says 'KM1024A ... Ricoh 5PL' while KM1024A is the only head name; the brand behind KM1024A is not stated on the sheet, so none is given.",
+        "Altimetry caption says it meets a 40 mm medium; the spec table gives 35 mm printing thickness. 35 mm is used.",
+        "Cover shows a '1440 dpi Max Resolution' icon; the spec table lists 720 / 1080 / 1440 dpi.",
+        "Weight spec row 'MEDIA WEIGHT' actually describes a 200 kg take-up drum, not a media weight limit.",
+        "No packing size or weight is printed.",
+        "Speed table does not state resolution; 4pass/6pass only."
+      ],
+      "slug": "aj-3200hs",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3200hs.webp",
+        "width": 1600,
+        "height": 551,
+        "transparent": false,
+        "original": "images/originals/aj-3200hs/AJ-3200HS_p1_obj28.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-3200HS.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-3200HS — Hibrit UV (rulo ve tabla)",
+          "en": "AJ-3200HS — Hybrid UV (roll and board)"
+        }
+      }
+    },
+    {
+      "id": "em1800",
+      "brand": "LANQI",
+      "model": "EM1800",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "en": "LANQI EM1800 is an industrial hybrid UV printer with an 1800 mm print width and a roll-to-roll feeding and take-up system. It takes Ricoh G5/G6, Konica 9888H or Epson T3200-U3 / I3200-U1 heads and cures with a LED-UV lamp.",
+        "tr": "LANQI EM1800, 1800 mm baskı genişliğine ve rulodan ruloya besleme-sarım sistemine sahip endüstriyel bir hibrit UV yazıcıdır. Ricoh G5/G6, Konica 9888H veya Epson T3200-U3 / I3200-U1 kafalarla çalışır, LED-UV lamba ile kurutur."
+      },
+      "printsOn": {
+        "en": "Ultra-transparent film vinyl, transparent vinyl, car sticker, soft film, backlit film, canvas, PET, PVC, etc.",
+        "tr": "Ultra şeffaf film vinil, şeffaf vinil, araç etiketi, yumuşak film, backlit film, kanvas, PET, PVC vb.",
+        "source": {
+          "file": "LANQI EM1800.pdf",
+          "page": 1
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1800,
+          "unit": "mm",
+          "text": {
+            "tr": "Baskı genişliği 1800 mm",
+            "en": "Printing width 1800 mm"
+          },
+          "raw": "1800mm",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "Ricoh G5/G6 (3 rows); Konica Minolta 9888H (3 rows); Epson T3200-U3 (3 rows); Epson I3200-U1 (6 rows)",
+          "unit": null,
+          "text": {
+            "tr": "Baskı kafası seçenekleri: Ricoh G5/G6 (3 sıra), Konica 9888H (3 sıra), Epson T3200-U3 (3 sıra), Epson I3200-U1 (6 sıra)",
+            "en": "Printhead options: Ricoh G5/G6 (3 rows), Konica 9888H (3 rows), Epson T3200-U3 (3 rows), Epson I3200-U1 (6 rows)"
+          },
+          "raw": "Ricoh G5/G6 (3 rows) | Konica 9888H (3 rows) | Epson T3200 - U3 (3 rows) | Epson I3200 - U1 (6 rows)",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": null,
+          "model": "Ricoh G5/G6; Konica 9888H; Epson T3200-U3; Epson I3200-U1",
+          "options": "Sheet lists all four as optional industrial printheads (Konica Minolta / Ricoh / Epson)"
+        },
+        "colors": {
+          "value": "C, M, Y, K, Lc, Lm, W, Lk",
+          "unit": null,
+          "text": {
+            "tr": "Renkler: C, M, Y, K, Lc, Lm, W, Lk (8 kanal)",
+            "en": "Colors: C, M, Y, K, Lc, Lm, W, Lk (8 channels listed)"
+          },
+          "raw": "C、M、Y、K、Lc、Lm、W、Lk",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": 8
+        },
+        "inkType": {
+          "value": "Environmentally friendly UV curable ink (excluding VOC)",
+          "unit": null,
+          "text": {
+            "tr": "Çevre dostu UV ile kürlenen mürekkep (VOC içermez)",
+            "en": "Environmentally friendly UV-curable ink, excluding VOC"
+          },
+          "raw": "Environmental friendly UV curable ink(excluding VOC)",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": {
+          "value": "720x2880",
+          "unit": "dpi",
+          "text": {
+            "tr": "Baskı çözünürlüğü 720 x 2880 dpi",
+            "en": "Printing resolution 720 x 2880 dpi"
+          },
+          "raw": "720*2880dpi",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "LED-UV cold light curing lamp",
+          "unit": null,
+          "text": {
+            "tr": "LED-UV soğuk ışık kurutma lambası",
+            "en": "LED-UV cold light curing lamp"
+          },
+          "raw": "High-quality LED-UV cold light curing lamp",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB3.0",
+          "unit": null,
+          "text": {
+            "tr": "Yüksek hızlı veri aktarım arayüzü, USB3.0",
+            "en": "High-speed transmission interface, USB3.0"
+          },
+          "raw": "High speed transmission interface USB3.0",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "PrintFactory",
+          "unit": null,
+          "text": {
+            "tr": "Hollanda menşeli PrintFactory renk yönetimi RIP yazılımı",
+            "en": "PrintFactory color management RIP, imported from Holland"
+          },
+          "raw": "PrintFactory color management software imported from Holland",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "fileFormats": {
+          "value": "BMP, TIF, JPG, PDF, EPS",
+          "unit": null,
+          "text": {
+            "tr": "Dosya biçimleri: BMP, TIF, JPG, PDF, EPS",
+            "en": "File formats: BMP, TIF, JPG, PDF, EPS"
+          },
+          "raw": "BMP、TIF、JPG、PDF、EPS",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "AC220V(±10%) / 50-60 Hz / 4000 W",
+          "unit": null,
+          "text": {
+            "tr": "Güç kaynağı AC220V(±10%) / 50-60 Hz / 4000 W",
+            "en": "Power supply AC220V(±10%) / 50-60 Hz / 4000 W"
+          },
+          "raw": "AC220V(±10%) /50-60HZ/4000W",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "20-30 C, 30-65 % humidity",
+          "unit": null,
+          "text": {
+            "tr": "Çalışma ortamı: sıcaklık 20-30 °C, nem %30-65",
+            "en": "Working temperature 20-30 C, humidity 30-65 %"
+          },
+          "raw": "Temperature 20℃-30℃/Humidity 30%-65%",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "L3710 x W1330 x H1520",
+          "unit": "mm",
+          "text": {
+            "tr": "Makine ölçüleri L3710 x W1330 x H1520 mm",
+            "en": "Machine size L3710 x W1330 x H1520 mm"
+          },
+          "raw": "Actual size：L3710*W1330*H1520mm",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": "N.W 700 kg / G.W 900 kg",
+          "unit": "kg",
+          "text": {
+            "tr": "Net ağırlık 700 kg, brüt ağırlık 900 kg",
+            "en": "Net weight 700 kg, gross weight 900 kg"
+          },
+          "raw": "N.W 700kg/G.W 900kg",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "L3950 x W1500 x H1700",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj ölçüleri L3950 x W1500 x H1700 mm",
+            "en": "Packing size L3950 x W1500 x H1700 mm"
+          },
+          "raw": "Packing size：L3950*W1500*H1700mm",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "Ricoh G5, Dış ışık modu",
+            "en": "Ricoh G5, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 24,
+          "unit": "m2/h",
+          "raw": "24㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Dış ışık modu",
+            "en": "Ricoh G6, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "32㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 4 pass, Dış ışık modu",
+            "en": "Konica 9888H, 4 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 75,
+          "unit": "m2/h",
+          "raw": "75㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 6 pass, Dış ışık modu",
+            "en": "Konica 9888H, 6 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "32㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 4 pass, Dış ışık modu",
+            "en": "Epson T3200-U3, 4 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 44,
+          "unit": "m2/h",
+          "raw": "44㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 6 pass, Dış ışık modu",
+            "en": "Epson T3200-U3, 6 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 30,
+          "unit": "m2/h",
+          "raw": "30㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 4 pass, Dış ışık modu",
+            "en": "Epson I3200-U1, 4 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 48,
+          "unit": "m2/h",
+          "raw": "48㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 6 pass, Dış ışık modu",
+            "en": "Epson I3200-U1, 6 pass, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 40,
+          "unit": "m2/h",
+          "raw": "40㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, İç ışık modu",
+            "en": "Ricoh G5, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 12,
+          "unit": "m2/h",
+          "raw": "12㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, İç ışık modu",
+            "en": "Ricoh G6, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "16㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 4 pass, İç ışık modu",
+            "en": "Konica 9888H, 4 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 70,
+          "unit": "m2/h",
+          "raw": "70㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 6 pass, İç ışık modu",
+            "en": "Konica 9888H, 6 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 24,
+          "unit": "m2/h",
+          "raw": "24㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 4 pass, İç ışık modu",
+            "en": "Epson T3200-U3, 4 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 29,
+          "unit": "m2/h",
+          "raw": "29㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 6 pass, İç ışık modu",
+            "en": "Epson T3200-U3, 6 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 15,
+          "unit": "m2/h",
+          "raw": "15㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 4 pass, İç ışık modu",
+            "en": "Epson I3200-U1, 4 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 4,
+          "resolution": null,
+          "value": 32,
+          "unit": "m2/h",
+          "raw": "32㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 6 pass, İç ışık modu",
+            "en": "Epson I3200-U1, 6 pass, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": 6,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "20㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, Renkli + beyaz baskı modu",
+            "en": "Ricoh G5, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 12,
+          "unit": "m2/h",
+          "raw": "12㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Renkli + beyaz baskı modu",
+            "en": "Ricoh G6, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "16㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 4 pass, Renkli + beyaz baskı modu",
+            "en": "Konica 9888H, 4 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 4,
+          "resolution": null,
+          "value": 24,
+          "unit": "m2/h",
+          "raw": "24㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, 6 pass, Renkli + beyaz baskı modu",
+            "en": "Konica 9888H, 6 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 6,
+          "resolution": null,
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "16㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 4 pass, Renkli + beyaz baskı modu",
+            "en": "Epson T3200-U3, 4 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 4,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "20㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, 6 pass, Renkli + beyaz baskı modu",
+            "en": "Epson T3200-U3, 6 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 6,
+          "resolution": null,
+          "value": 15,
+          "unit": "m2/h",
+          "raw": "15㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 4 pass, Renkli + beyaz baskı modu",
+            "en": "Epson I3200-U1, 4 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 4,
+          "resolution": null,
+          "value": 28,
+          "unit": "m2/h",
+          "raw": "28㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson I3200-U1, 6 pass, Renkli + beyaz baskı modu",
+            "en": "Epson I3200-U1, 6 pass, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": 6,
+          "resolution": null,
+          "value": 20,
+          "unit": "m2/h",
+          "raw": "20㎡/h",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "media-handling",
+          "label": {
+            "tr": "Medya besleme ve sarım",
+            "en": "Media storage and retrieval"
+          },
+          "text": {
+            "tr": "Rulodan ruloya, otomatik besleme ve sarım sistemi; çift motorlu ön ve arka sarım/açım sistemi",
+            "en": "Roll to roll, automatic receiving and feeding system; dual-motor front and rear winding/unwinding system"
+          },
+          "raw": "Roll to roll, automatic receiving and feeding system / Dual-Motor Front & Rear Winding/Unwinding System",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "print-height",
+          "label": {
+            "tr": "Baskı yüksekliği",
+            "en": "Print height"
+          },
+          "text": {
+            "tr": "Baskı yüksekliği 48 mm",
+            "en": "The printing height is 48 mm"
+          },
+          "raw": "The printing height is 48mm",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "purge",
+          "label": {
+            "tr": "Temizleme sistemi",
+            "en": "Purge system"
+          },
+          "text": {
+            "tr": "Renkli ve beyaz için ayrı temizleme, tıkanma önleyici flaş püskürtme",
+            "en": "Separate color and white cleaning, anti-block flash spray"
+          },
+          "raw": "Separate Color & White Cleaning, Anti-block Flash Spray",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "color-control",
+          "label": {
+            "tr": "Renk kontrolü",
+            "en": "Color control"
+          },
+          "text": {
+            "tr": "Uluslararası ICC renk kontrolü, eğri ve yoğunluk ayarlanabilir",
+            "en": "International standard ICC color control, curve and density adjustable"
+          },
+          "raw": "International standard ICC color control,curve and density adjustable",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "os",
+          "label": {
+            "tr": "İşletim sistemi",
+            "en": "Operating system"
+          },
+          "text": {
+            "tr": "Microsoft Windows 10 (resmi orijinal imaj)",
+            "en": "Microsoft Windows 10 (official original image)"
+          },
+          "raw": "Microsoft Windows10 system (official original image)",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol sistemi",
+            "en": "Control system"
+          },
+          "text": {
+            "tr": "Yüksek kararlılıklı kontrol kartı",
+            "en": "Highly stable control board card"
+          },
+          "raw": "Highly stable control board card",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rails",
+          "label": {
+            "tr": "Kızaklar",
+            "en": "Guide rails"
+          },
+          "text": {
+            "tr": "Japon SMG yüksek hızlı sessiz kızaklar",
+            "en": "Japanese SMG high-speed silent guide rails"
+          },
+          "raw": "Japanese SMG high-speed silent guide rails",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "belt",
+          "label": {
+            "tr": "Taşıma bandı",
+            "en": "Conveying belt"
+          },
+          "text": {
+            "tr": "Yüksek hassasiyetli senkron taşıma bandı",
+            "en": "High-precision synchronous conducting band"
+          },
+          "raw": "High-precision synchronous conducting band",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "air-suction",
+          "label": {
+            "tr": "Hava emiş kontrolü",
+            "en": "Air suction control"
+          },
+          "text": {
+            "tr": "Frekans kontrollü hava emiş sistemi",
+            "en": "Variable frequency absorption (air suction) control system"
+          },
+          "raw": "Variable frequency absorption risk control system",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-path",
+          "label": {
+            "tr": "Mürekkep hattı",
+            "en": "Ink path"
+          },
+          "text": {
+            "tr": "Tam otomatik mürekkep hattı; büyük ana mürekkep tankı; bağımsız sabit sıcaklıklı mürekkep kontrol sistemi",
+            "en": "Fully automatic ink path system; large main ink tank; fully auto independent constant-temperature ink control system"
+          },
+          "raw": "Fully automatic ink path system / Large Main Ink Tank / Fully Auto Independent ConstantTemp Ink Control System",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "head-protection",
+          "label": {
+            "tr": "Kafa koruma",
+            "en": "Printhead protection"
+          },
+          "text": {
+            "tr": "Baskı kafası çarpma koruma düzeneği",
+            "en": "Spray head impact protection device"
+          },
+          "raw": "Spray head impact protection device",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "frame",
+          "label": {
+            "tr": "Gövde",
+            "en": "Frame"
+          },
+          "text": {
+            "tr": "Endüstriyel tam çelik gövde, yüksek mukavemetli tek parça kiriş, acil durdurma düğmesi",
+            "en": "Industrial all-steel frame, high-strength integrated beam, emergency stop button"
+          },
+          "raw": "Industrial all steel frame structure / High-strength Integrated Beam / Emergency stop button",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "head-config",
+          "label": {
+            "tr": "Baskı kafası konfigürasyonları",
+            "en": "Printhead configurations"
+          },
+          "text": {
+            "tr": "Ricoh G5/G6, Konica 9888H ve Epson T3200-U3: 3 sıra, 5 renk; Epson I3200-U1: 6 sıra, 5 renk. Dizilimler: Full Color / W+C / C+W / C+W+C",
+            "en": "Ricoh G5/G6, Konica 9888H and Epson T3200-U3: 3 rows and 5 colors; Epson I3200-U1: 6 rows and 5 colors. Layouts: Full Color / W+C / C+W / C+W+C"
+          },
+          "raw": "3 Rows and 5 Colors (Full Color / W+C / C+W / C+W+C C+W+C) | 6 Rows and 5 Colors (Epson I3200-U1)",
+          "source": {
+            "file": "LANQI EM1800.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "LANQI EM1800.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "notes": {
+        "en": "The sheet calls the machine a Hybrid Series industrial hybrid UV printer, so it is filed under uv-hybrid. Speeds are keyed by printhead and, for Konica and Epson, by pass count; the Ricoh columns are keyed G5 / G6 with no pass count printed. Mode labels (External light / Internal light / Color white color pattern) are kept as printed.",
+        "tr": "Sayfa makineyi Hybrid Series endüstriyel hibrit UV yazıcı olarak adlandırıyor, bu yüzden uv-hybrid altında. Hızlar baskı kafasına ve Konica ile Epson için pas sayısına göre verilmiş; Ricoh sütunları G5 / G6 olarak verilmiş, pas sayısı yazmıyor. Mod adları (External light / Internal light / Color white color pattern) basılı haliyle korundu."
+      },
+      "openQuestions": [
+        "Konica 9888H External light mode: 4 pass = 75 m2/h but 6 pass = 32 m2/h (ratio about 2.3x, far larger than in every other column), and 4 pass = 24 m2/h in the colour-white row. Recorded as printed (page 1); please confirm with LANQI.",
+        "The meaning of \"External light mode\" vs \"Internal light mode\" (presumably outside-light vs inside-light curing mode) is not explained on the sheet; labels kept as printed.",
+        "Print height 48 mm is given; the sheet does not say whether it is the maximum media thickness, so mediaThickness is null.",
+        "Media width is not stated (only the 1800 mm printing width), so mediaWidth is null.",
+        "The head-configuration caption reads \"(Full Color / W+C / C+W / C+W+C C+W+C)\" with the last item repeated; kept verbatim."
+      ],
+      "slug": "em1800",
+      "variant": null,
+      "image": {
+        "web": "images/em1800.webp",
+        "width": 1600,
+        "height": 646,
+        "transparent": false,
+        "original": "images/originals/em1800/LANQI_EM1800_p1_obj102.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "LANQI EM1800.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "EM1800 — Hibrit UV (rulo ve tabla)",
+          "en": "EM1800 — Hybrid UV (roll and board)"
+        }
+      }
+    },
+    {
+      "id": "rm3200max",
+      "brand": "LANQI",
+      "model": "RM3200MAX",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "en": "LANQI RM3200MAX is a heavy-duty hybrid UV printer with a 3200 mm print width and roll-to-roll feeding and take-up. It takes Ricoh G5/G6, Konica 1024A/I, 1024I, 9888H or Epson T3200-U3 heads and cures with LED-UV.",
+        "tr": "LANQI RM3200MAX, 3200 mm baskı genişliğine ve rulodan ruloya besleme-sarım sistemine sahip ağır hizmet tipi bir hibrit UV yazıcıdır. Ricoh G5/G6, Konica 1024A/I, 1024I, 9888H veya Epson T3200-U3 kafalarla çalışır ve LED-UV ile kurutur."
+      },
+      "printsOn": {
+        "en": "Ultra-transparent film vinyl, transparent vinyl, car sticker, soft film, backlit film, canvas, PET, PVC, etc.",
+        "tr": "Ultra şeffaf film vinil, şeffaf vinil, araç etiketi, yumuşak film, backlit film, kanvas, PET, PVC vb.",
+        "source": {
+          "file": "LANQI RM3200MAX.pdf",
+          "page": 1
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "Baskı genişliği 3200 mm",
+            "en": "Printing width 3200 mm"
+          },
+          "raw": "3200mm",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "Ricoh G5/G6 (6 rows); Konica 1024A/I (6 rows); Konica 9888H (6 rows); Epson T3200-U3 (6 rows)",
+          "unit": null,
+          "text": {
+            "tr": "Baskı kafası seçenekleri: Ricoh G5/G6, Konica 1024A/I (6PL), Konica 1024I (13PL), Konica 9888H ve Epson T3200-U3; hepsi 6 sıra",
+            "en": "Printhead options: Ricoh G5/G6, Konica 1024A/I (6PL), Konica 1024I (13PL), Konica 9888H and Epson T3200-U3, each with 6 rows"
+          },
+          "raw": "Ricoh G5/G6 (6 rows) | Konica 1024A/I (6 rows) Konica 9888H (6 rows) | Epson T3200-U3 (6 rows)",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": null,
+          "model": "Ricoh G5/G6; Konica 1024A/I (6PL); Konica 1024I (13PL); Konica 9888H; Epson T3200-U3",
+          "options": "Sheet title: Konica 1024i/1024A/9888H from Japan OR Ricoh G5/G6 OR Epson T3200-U3 nozzle configuration scheme"
+        },
+        "colors": {
+          "value": "C, M, Y, K, Lc, Lm, W, Lk",
+          "unit": null,
+          "text": {
+            "tr": "Renkler: C, M, Y, K, Lc, Lm, W, Lk (8 kanal)",
+            "en": "Colors: C, M, Y, K, Lc, Lm, W, Lk (8 channels listed)"
+          },
+          "raw": "C、M、Y、K、Lc、Lm、W、Lk",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": 8
+        },
+        "inkType": {
+          "value": "Environmentally friendly UV curable ink (excluding VOC)",
+          "unit": null,
+          "text": {
+            "tr": "Çevre dostu UV ile kürlenen mürekkep (VOC içermez)",
+            "en": "Environmentally friendly UV-curable ink, excluding VOC"
+          },
+          "raw": "Environmental friendly UV curable ink(excluding VOC)",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": {
+          "value": "720x2880",
+          "unit": "dpi",
+          "text": {
+            "tr": "Baskı çözünürlüğü 720 x 2880 dpi",
+            "en": "Printing resolution 720 x 2880 dpi"
+          },
+          "raw": "720*2880dpi",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "LED-UV cold light curing lamp",
+          "unit": null,
+          "text": {
+            "tr": "LED-UV soğuk ışık kurutma lambası",
+            "en": "LED-UV cold light curing lamp"
+          },
+          "raw": "High-quality LED-UV cold light curing lamp",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB3.0",
+          "unit": null,
+          "text": {
+            "tr": "Yüksek hızlı veri aktarım arayüzü, USB3.0",
+            "en": "High-speed transmission interface, USB3.0"
+          },
+          "raw": "High speed transmission interface USB3.0",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "PrintFactory",
+          "unit": null,
+          "text": {
+            "tr": "Hollanda menşeli PrintFactory renk yönetimi RIP yazılımı",
+            "en": "PrintFactory color management RIP, imported from Holland"
+          },
+          "raw": "PrintFactory color management software imported from Holland",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "fileFormats": {
+          "value": "BMP, TIF, JPG, PDF, EPS",
+          "unit": null,
+          "text": {
+            "tr": "Dosya biçimleri: BMP, TIF, JPG, PDF, EPS",
+            "en": "File formats: BMP, TIF, JPG, PDF, EPS"
+          },
+          "raw": "BMP、TIF、JPG、PDF、EPS",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "AC220V(±10%) / 50-60 Hz / 6500 W",
+          "unit": null,
+          "text": {
+            "tr": "Güç kaynağı AC220V(±10%) / 50-60 Hz / 6500 W",
+            "en": "Power supply AC220V(±10%) / 50-60 Hz / 6500 W"
+          },
+          "raw": "AC220V(±10%)/50-60HZ/6500W",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "20-30 C, 30-65 % humidity",
+          "unit": null,
+          "text": {
+            "tr": "Çalışma ortamı: sıcaklık 20-30 °C, nem %30-65",
+            "en": "Working temperature 20-30 C, humidity 30-65 %"
+          },
+          "raw": "Temperature 20℃-30℃/Humidity 30%-65%",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "Machine dimensions L5700 x W1650 x H1600; with lifting beam installed L5700 x W1800 x H1600",
+          "unit": "mm",
+          "text": {
+            "tr": "Makine ölçüleri Machine dimensions L5700 x W1650 x H1600; with lifting beam installed L5700 x W1800 x H1600 mm",
+            "en": "Machine size Machine dimensions L5700 x W1650 x H1600; with lifting beam installed L5700 x W1800 x H1600 mm"
+          },
+          "raw": "Machine Dimensions：L5700*W1650*H1600mm / Dimensions (Lifting Beam Installed)：L5700*W1800*H1600mm",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": "N.W 2200 kg / G.W 3050 kg",
+          "unit": "kg",
+          "text": {
+            "tr": "Net ağırlık 2200 kg, brüt ağırlık 3050 kg",
+            "en": "Net weight 2200 kg, gross weight 3050 kg"
+          },
+          "raw": "N.W 2200kg/G.W 3050kg",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "L5840 x W1980 x H1970",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj ölçüleri L5840 x W1980 x H1970 mm",
+            "en": "Packing size L5840 x W1980 x H1970 mm"
+          },
+          "raw": "Packing size:L5840*W1980*H1970mm",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "Ricoh G5, Dış ışık modu",
+            "en": "Ricoh G5, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 70,
+          "unit": "m2/h",
+          "raw": "70㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Dış ışık modu",
+            "en": "Ricoh G6, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 85,
+          "unit": "m2/h",
+          "raw": "85㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), Dış ışık modu",
+            "en": "Konica 1024A/I (6PL), External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 168,
+          "unit": "m2/h",
+          "raw": "168㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), Dış ışık modu",
+            "en": "Konica 1024I (13PL), External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 192,
+          "unit": "m2/h",
+          "raw": "192㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, Dış ışık modu",
+            "en": "Konica 9888H, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 204,
+          "unit": "m2/h",
+          "raw": "204㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, Dış ışık modu",
+            "en": "Epson T3200-U3, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 108,
+          "unit": "m2/h",
+          "raw": "108㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, İç ışık modu",
+            "en": "Ricoh G5, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 34,
+          "unit": "m2/h",
+          "raw": "34㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, İç ışık modu",
+            "en": "Ricoh G6, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 48,
+          "unit": "m2/h",
+          "raw": "48㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), İç ışık modu",
+            "en": "Konica 1024A/I (6PL), Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 112,
+          "unit": "m2/h",
+          "raw": "112㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), İç ışık modu",
+            "en": "Konica 1024I (13PL), Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 128,
+          "unit": "m2/h",
+          "raw": "128㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, İç ışık modu",
+            "en": "Konica 9888H, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 136,
+          "unit": "m2/h",
+          "raw": "136㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, İç ışık modu",
+            "en": "Epson T3200-U3, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 72,
+          "unit": "m2/h",
+          "raw": "72㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, Renkli + beyaz baskı modu",
+            "en": "Ricoh G5, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 35,
+          "unit": "m2/h",
+          "raw": "35㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Renkli + beyaz baskı modu",
+            "en": "Ricoh G6, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 42,
+          "unit": "m2/h",
+          "raw": "42㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), Renkli + beyaz baskı modu",
+            "en": "Konica 1024A/I (6PL), Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 54,
+          "unit": "m2/h",
+          "raw": "54㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), Renkli + beyaz baskı modu",
+            "en": "Konica 1024I (13PL), Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 64,
+          "unit": "m2/h",
+          "raw": "64㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, Renkli + beyaz baskı modu",
+            "en": "Konica 9888H, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 64,
+          "unit": "m2/h",
+          "raw": "64㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, Renkli + beyaz baskı modu",
+            "en": "Epson T3200-U3, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 56,
+          "unit": "m2/h",
+          "raw": "56㎡/h",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "media-handling",
+          "label": {
+            "tr": "Medya besleme ve sarım",
+            "en": "Media storage and retrieval"
+          },
+          "text": {
+            "tr": "Rulodan ruloya, otomatik besleme ve sarım sistemi",
+            "en": "Roll to roll, automatic receiving and feeding system"
+          },
+          "raw": "Roll to roll, automatic receiving and feeding system",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "print-height",
+          "label": {
+            "tr": "Baskı yüksekliği",
+            "en": "Print height"
+          },
+          "text": {
+            "tr": "Baskı yüksekliği 48 mm",
+            "en": "The printing height is 48 mm"
+          },
+          "raw": "The printing height is 48mm",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "purge",
+          "label": {
+            "tr": "Temizleme sistemi",
+            "en": "Purge system"
+          },
+          "text": {
+            "tr": "Tek renk pozitif basınçlı temizleme, tıkanma önleyici ve flaş püskürtme",
+            "en": "Single color positive pressure purging, anti-clogging and flash spray"
+          },
+          "raw": "Single color positive pressure purging,anti-clogging and flash spray",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "color-control",
+          "label": {
+            "tr": "Renk kontrolü",
+            "en": "Color control"
+          },
+          "text": {
+            "tr": "Uluslararası ICC renk kontrolü, eğri ve yoğunluk ayarlanabilir",
+            "en": "International standard ICC color control, curve and density adjustable"
+          },
+          "raw": "International standard ICC color control,curve and density adjustable",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "os",
+          "label": {
+            "tr": "İşletim sistemi",
+            "en": "Operating system"
+          },
+          "text": {
+            "tr": "Microsoft Windows 10 (resmi orijinal imaj)",
+            "en": "Microsoft Windows 10 (official original image)"
+          },
+          "raw": "Microsoft Windows10 system (official original image)",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol sistemi",
+            "en": "Control system"
+          },
+          "text": {
+            "tr": "Yüksek kararlılıklı kontrol kartı",
+            "en": "Highly stable control board card"
+          },
+          "raw": "Highly stable control board card",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "y-axis-motor",
+          "label": {
+            "tr": "Y ekseni motoru",
+            "en": "Y-axis motor"
+          },
+          "text": {
+            "tr": "Y ekseni yüksek güçlü servo motor",
+            "en": "Y-axis high power servo motor"
+          },
+          "raw": "Y-axis high power servo motor",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "linear-motor",
+          "label": {
+            "tr": "Lineer motor",
+            "en": "Linear motor"
+          },
+          "text": {
+            "tr": "Lineer motor (opsiyonel senkron kızak)",
+            "en": "Linear motor (optional synchronous guide)"
+          },
+          "raw": "Linear motor (optional synchronous guide)",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "Kızak",
+            "en": "Guide rail"
+          },
+          "text": {
+            "tr": "Japon THK çift lineer sessiz kızak",
+            "en": "Japan THK double linear silent guide rail"
+          },
+          "raw": "Japan THK double linear silent guide rail",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "rollers",
+          "label": {
+            "tr": "Silindirler",
+            "en": "Rollers"
+          },
+          "text": {
+            "tr": "Ön 150 mm kauçuk silindir, arka 150 mm çelik silindir",
+            "en": "Front 150 mm rubber roll, back 150 mm steel roll"
+          },
+          "raw": "Front 150mm rubber roll, back 150mm steel roll",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "collision",
+          "label": {
+            "tr": "Çarpma koruma",
+            "en": "Collision protection"
+          },
+          "text": {
+            "tr": "Evrensel çarpma önleme koruma düzeneği",
+            "en": "Universal anti-collision protection device"
+          },
+          "raw": "Universal anti-collision protection device",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-alarm",
+          "label": {
+            "tr": "Mürekkep alarmı",
+            "en": "Ink alarm"
+          },
+          "text": {
+            "tr": "Mürekkep bitiş otomatik alarm sistemi; tam otomatik mürekkep hattı",
+            "en": "Ink shortage automatic alarm system; fully automatic ink path system"
+          },
+          "raw": "Ink shortage automatic alarm system / Fully automatic ink path system",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "platform-frame",
+          "label": {
+            "tr": "Tabla ve gövde",
+            "en": "Platform and frame"
+          },
+          "text": {
+            "tr": "Yüksek hassasiyetli alaşım tabla; endüstriyel duvar panel yapısı; güçlendirilmiş ve kalınlaştırılmış tek parça çelik kiriş",
+            "en": "High-precision alloy platform; industrial grade wall panel structure; strengthened and thickened integral steel beam"
+          },
+          "raw": "High-precision alloy platform / Industrial grade wall panel structure / Strengthened and thickened integral steel beam",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "air-suction",
+          "label": {
+            "tr": "Hava emiş kontrolü",
+            "en": "Air suction control"
+          },
+          "text": {
+            "tr": "Frekans kontrollü hava emiş sistemi",
+            "en": "Variable frequency absorption risk control system"
+          },
+          "raw": "Variable frequency absorption risk control system",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "media-retract",
+          "label": {
+            "tr": "Medya toplama",
+            "en": "Retracting"
+          },
+          "text": {
+            "tr": "Aktif geri sarım standart",
+            "en": "Active retracting and retracting are standard"
+          },
+          "raw": "Active retracting and retracting are standard",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "head-config",
+          "label": {
+            "tr": "Baskı kafası konfigürasyonları",
+            "en": "Printhead configurations"
+          },
+          "text": {
+            "tr": "Konica 1024I/A, Konica 9888H ve Ricoh G5/G6: 6 sıra, 5 renk (Full Color / W+C / C+W / CWC / C W Black(Gray) W C); Epson T3200-U3: 6 sıra, 6 renk (Full Color / W+C / C+W / C+W+C / C+W+C+Matte Varnish)",
+            "en": "Konica 1024I/A, Konica 9888H and Ricoh G5/G6: 6 rows and 5 colors (Full Color / W+C / C+W / CWC / C W Black(Gray) W C); Epson T3200-U3: 6 rows and 6 colors (Full Color / W+C / C+W / C+W+C / C+W+C+Matte Varnish)"
+          },
+          "raw": "6 Rows and 5 Colors (Full Color / W+C / C+W / CWC / C W Black(Gray) W C) | 6 Rows and 6 Colors (Full Color / W+C / C+W / C+W+C C+W+C+Matte Varnish)",
+          "source": {
+            "file": "LANQI RM3200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "LANQI RM3200MAX.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Sheet title: RM3200MAX Heavy-Duty Industrial Hybrid UV Printer (RM Hybrid Series). In this sheet the speed rows are ordered External / Internal / Color white color pattern. Machine size is given three ways (machine, with lifting beam installed, packing).",
+        "tr": "Sayfa başlığı: RM3200MAX Heavy-Duty Industrial Hybrid UV Printer (RM Hybrid Series). Bu sayfada hız satırları External / Internal / Color white color pattern sırasında. Makine ölçüsü üç şekilde verilmiş (makine, kaldırma kirişi takılı, ambalaj)."
+      },
+      "openQuestions": [
+        "The sheet calls the RM series a \"Hybrid Series\" \"Hybrid UV Printer\" and also describes roll-to-roll feeding and take-up; filed as uv-hybrid following the sheet wording (it could also be read as uv-roll). The sheet does not state in text whether rigid boards can be printed (a \"plate support installation position\" is listed as a feature), so printsOn lists only the roll media printed in the spec table.",
+        "Print height 48 mm is given; the sheet does not say whether it is the maximum media thickness, so mediaThickness is null.",
+        "Konica 1024I (13PL) vs 1024A/I (6PL) are listed as separate sprinkler types; the sheet does not explain \"PL\".",
+        "No pass count is printed for any column of the speed table; passes = null for all entries.",
+        "The meaning of \"External light mode\" vs \"Internal light mode\" is not explained on the sheet; labels kept as printed.",
+        "External light mode figures (70 to 204 m2/h) are higher than Internal light mode (34 to 136 m2/h) here, but on the RM5200MAX sheet the first row is labelled Internal and is the faster one; the two sheets may use the labels in opposite senses. Recorded as printed (page 1)."
+      ],
+      "slug": "rm3200max",
+      "variant": null,
+      "image": {
+        "web": "images/rm3200max.webp",
+        "width": 1600,
+        "height": 567,
+        "transparent": true,
+        "original": "images/originals/rm3200max/LANQI_RM3200MAX_p1_obj61.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "LANQI RM3200MAX.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "RM3200MAX — Hibrit UV (rulo ve tabla)",
+          "en": "RM3200MAX — Hybrid UV (roll and board)"
+        }
+      }
+    },
+    {
+      "id": "rm5200max",
+      "brand": "LANQI",
+      "model": "RM5200MAX",
+      "family": "uv-hybrid",
+      "scope": "primary",
+      "summary": {
+        "en": "LANQI RM5200MAX is an ultra-wide hybrid UV printer with a 5200 mm print width and roll-to-roll feeding and take-up. Its control board drives up to 60 printheads (Ricoh G5/G6, Konica 1024A/I, 1024I, 9888H or Epson T3200-U3) and it runs on 380 V.",
+        "tr": "LANQI RM5200MAX, 5200 mm baskı genişliğine ve rulodan ruloya besleme-sarım sistemine sahip ultra geniş bir hibrit UV yazıcıdır. Kontrol kartı 60 baskı kafasına kadar sürer (Ricoh G5/G6, Konica 1024A/I, 1024I, 9888H veya Epson T3200-U3); 380 V ile çalışır."
+      },
+      "printsOn": {
+        "en": "Ultra-transparent film vinyl, transparent vinyl, car sticker, soft film, backlit film, canvas, PET, PVC, etc.",
+        "tr": "Ultra şeffaf film vinil, şeffaf vinil, araç etiketi, yumuşak film, backlit film, kanvas, PET, PVC vb.",
+        "source": {
+          "file": "LANQI RM5200MAX.pdf",
+          "page": 1
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 5200,
+          "unit": "mm",
+          "text": {
+            "tr": "Baskı genişliği 5200 mm",
+            "en": "Printing width 5200 mm"
+          },
+          "raw": "5200mm",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "Ricoh G5/G6 (6 rows); Konica 1024A/I (6 rows); Konica 9888H (6 rows); Epson T3200-U3 (6 rows)",
+          "unit": null,
+          "text": {
+            "tr": "Baskı kafası seçenekleri: Ricoh G5/G6, Konica 1024A/I (6PL), Konica 1024I (13PL), Konica 9888H ve Epson T3200-U3; hepsi 6 sıra",
+            "en": "Printhead options: Ricoh G5/G6, Konica 1024A/I (6PL), Konica 1024I (13PL), Konica 9888H and Epson T3200-U3, each with 6 rows"
+          },
+          "raw": "Ricoh G5/G6 (6 rows) | Konica 1024A/I (6 rows) Konica 9888H (6 rows) | Epson T3200-U3 (6 rows)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": null,
+          "model": "Ricoh G5/G6; Konica 1024A/I (6PL); Konica 1024I (13PL); Konica 9888H; Epson T3200-U3",
+          "options": "Sheet title: Konica 1024i/1024A/9888H from Japan OR Ricoh G5/G6 OR Epson T3200-U3 nozzle configuration scheme"
+        },
+        "colors": {
+          "value": "C, M, Y, K, Lc, Lm, W, Lk",
+          "unit": null,
+          "text": {
+            "tr": "Renkler: C, M, Y, K, Lc, Lm, W, Lk (8 kanal)",
+            "en": "Colors: C, M, Y, K, Lc, Lm, W, Lk (8 channels listed)"
+          },
+          "raw": "C、M、Y、K、Lc、Lm、W、Lk",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": 8
+        },
+        "inkType": {
+          "value": "Environmentally friendly UV curable ink (excluding VOC)",
+          "unit": null,
+          "text": {
+            "tr": "Çevre dostu UV ile kürlenen mürekkep (VOC içermez)",
+            "en": "Environmentally friendly UV-curable ink, excluding VOC"
+          },
+          "raw": "Environmental friendly UV curable ink(excluding VOC)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": {
+          "value": "720x2880",
+          "unit": "dpi",
+          "text": {
+            "tr": "Baskı çözünürlüğü 720 x 2880 dpi",
+            "en": "Printing resolution 720 x 2880 dpi"
+          },
+          "raw": "720*2880dpi",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "LED-UV cold light curing lamp",
+          "unit": null,
+          "text": {
+            "tr": "LED-UV soğuk ışık kurutma lambası",
+            "en": "LED-UV cold light curing lamp"
+          },
+          "raw": "High-quality LED-UV cold light curing lamp",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB3.0",
+          "unit": null,
+          "text": {
+            "tr": "Yüksek hızlı veri aktarım arayüzü, USB3.0",
+            "en": "High-speed transmission interface, USB3.0"
+          },
+          "raw": "High speed transmission interface USB3.0",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "PrintFactory",
+          "unit": null,
+          "text": {
+            "tr": "Hollanda menşeli PrintFactory renk yönetimi RIP yazılımı",
+            "en": "PrintFactory color management RIP, imported from Holland"
+          },
+          "raw": "PrintFactory color management software imported from Holland",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "fileFormats": {
+          "value": "BMP, TIF, JPG, PDF, EPS",
+          "unit": null,
+          "text": {
+            "tr": "Dosya biçimleri: BMP, TIF, JPG, PDF, EPS",
+            "en": "File formats: BMP, TIF, JPG, PDF, EPS"
+          },
+          "raw": "BMP、TIF、JPG、PDF、EPS",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "AC380V(±10%) / 50-60 Hz / 7000 W",
+          "unit": null,
+          "text": {
+            "tr": "Güç kaynağı AC380V(±10%) / 50-60 Hz / 7000 W",
+            "en": "Power supply AC380V(±10%) / 50-60 Hz / 7000 W"
+          },
+          "raw": "AC380V(±10%)/50-60HZ/7000W",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "20-30 C, 30-65 % humidity",
+          "unit": null,
+          "text": {
+            "tr": "Çalışma ortamı: sıcaklık 20-30 °C, nem %30-65",
+            "en": "Working temperature 20-30 C, humidity 30-65 %"
+          },
+          "raw": "Temperature 20℃-30℃/Humidity 30%-65%",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "L7800 x W1850 x H1820",
+          "unit": "mm",
+          "text": {
+            "tr": "Makine ölçüleri L7800 x W1850 x H1820 mm",
+            "en": "Machine size L7800 x W1850 x H1820 mm"
+          },
+          "raw": "Actual size：L7800*W1850*H1820mm",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": "N.W 4900 kg / G.W 5100 kg",
+          "unit": "kg",
+          "text": {
+            "tr": "Net ağırlık 4900 kg, brüt ağırlık 5100 kg",
+            "en": "Net weight 4900 kg, gross weight 5100 kg"
+          },
+          "raw": "N.W 4900kg/G.W 5100kg",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "L8100 x W2050 x H2100",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj ölçüleri L8100 x W2050 x H2100 mm",
+            "en": "Packing size L8100 x W2050 x H2100 mm"
+          },
+          "raw": "Packing size：L8100*W2050*H2100mm",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "Ricoh G5, İç ışık modu",
+            "en": "Ricoh G5, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 84,
+          "unit": "m2/h",
+          "raw": "84㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, İç ışık modu",
+            "en": "Ricoh G6, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 100,
+          "unit": "m2/h",
+          "raw": "100㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), İç ışık modu",
+            "en": "Konica 1024A/I (6PL), Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 210,
+          "unit": "m2/h",
+          "raw": "210㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), İç ışık modu",
+            "en": "Konica 1024I (13PL), Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 228,
+          "unit": "m2/h",
+          "raw": "228㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, İç ışık modu",
+            "en": "Konica 9888H, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 270,
+          "unit": "m2/h",
+          "raw": "270㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, İç ışık modu",
+            "en": "Epson T3200-U3, Internal light mode"
+          },
+          "colors": "Internal light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 132,
+          "unit": "m2/h",
+          "raw": "132㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, Dış ışık modu",
+            "en": "Ricoh G5, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 42,
+          "unit": "m2/h",
+          "raw": "42㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Dış ışık modu",
+            "en": "Ricoh G6, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 50,
+          "unit": "m2/h",
+          "raw": "50㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), Dış ışık modu",
+            "en": "Konica 1024A/I (6PL), External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 140,
+          "unit": "m2/h",
+          "raw": "140㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), Dış ışık modu",
+            "en": "Konica 1024I (13PL), External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 152,
+          "unit": "m2/h",
+          "raw": "152㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, Dış ışık modu",
+            "en": "Konica 9888H, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 180,
+          "unit": "m2/h",
+          "raw": "180㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, Dış ışık modu",
+            "en": "Epson T3200-U3, External light mode"
+          },
+          "colors": "External light mode",
+          "passes": null,
+          "resolution": null,
+          "value": 88,
+          "unit": "m2/h",
+          "raw": "88㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G5, Renkli + beyaz baskı modu",
+            "en": "Ricoh G5, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 42,
+          "unit": "m2/h",
+          "raw": "42㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Ricoh G6, Renkli + beyaz baskı modu",
+            "en": "Ricoh G6, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 50,
+          "unit": "m2/h",
+          "raw": "50㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024A/I (6PL), Renkli + beyaz baskı modu",
+            "en": "Konica 1024A/I (6PL), Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 66,
+          "unit": "m2/h",
+          "raw": "66㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 1024I (13PL), Renkli + beyaz baskı modu",
+            "en": "Konica 1024I (13PL), Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 84,
+          "unit": "m2/h",
+          "raw": "84㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Konica 9888H, Renkli + beyaz baskı modu",
+            "en": "Konica 9888H, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 90,
+          "unit": "m2/h",
+          "raw": "90㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Epson T3200-U3, Renkli + beyaz baskı modu",
+            "en": "Epson T3200-U3, Color white color pattern"
+          },
+          "colors": "Color white color pattern",
+          "passes": null,
+          "resolution": null,
+          "value": 72,
+          "unit": "m2/h",
+          "raw": "72㎡/h",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "media-handling",
+          "label": {
+            "tr": "Medya besleme ve sarım",
+            "en": "Media storage and retrieval"
+          },
+          "text": {
+            "tr": "Rulodan ruloya, otomatik besleme ve sarım sistemi",
+            "en": "Roll to roll, automatic receiving and feeding system"
+          },
+          "raw": "Roll to roll, automatic receiving and feeding system",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "print-height",
+          "label": {
+            "tr": "Baskı yüksekliği",
+            "en": "Print height"
+          },
+          "text": {
+            "tr": "Baskı yüksekliği 48 mm",
+            "en": "The printing height is 48 mm"
+          },
+          "raw": "The printing height is 48mm",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "purge",
+          "label": {
+            "tr": "Temizleme sistemi",
+            "en": "Purge system"
+          },
+          "text": {
+            "tr": "Tek renk pozitif basınçlı temizleme, tıkanma önleyici ve flaş püskürtme",
+            "en": "Single color positive pressure purging, anti-clogging and flash spray"
+          },
+          "raw": "Single color positive pressure purging,anti-clogging and flash spray",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "color-control",
+          "label": {
+            "tr": "Renk kontrolü",
+            "en": "Color control"
+          },
+          "text": {
+            "tr": "Uluslararası ICC renk kontrolü, eğri ve yoğunluk ayarlanabilir",
+            "en": "International standard ICC color control, curve and density adjustable"
+          },
+          "raw": "International standard ICC color control,curve and density adjustable",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "os",
+          "label": {
+            "tr": "İşletim sistemi",
+            "en": "Operating system"
+          },
+          "text": {
+            "tr": "Microsoft Windows 10 (resmi orijinal imaj)",
+            "en": "Microsoft Windows 10 (official original image)"
+          },
+          "raw": "Microsoft Windows10 system (official original image)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol sistemi",
+            "en": "Control system"
+          },
+          "text": {
+            "tr": "Yüksek kararlılıklı kontrol kartı; 16 baskı kafası sürücü kartı arayüzü sağlayabilir, 60 baskı kafasına kadar destekler",
+            "en": "Highly stable control board card; can provide 16 printhead driver card interfaces, capable of supporting up to 60 printheads"
+          },
+          "raw": "Highly stable control board card (Can provide 16 printhead driver card interfaces capable of supporting up to 60 printheads)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "y-axis-motor",
+          "label": {
+            "tr": "Y ekseni motoru",
+            "en": "Y-axis motor"
+          },
+          "text": {
+            "tr": "Inwitten 1500 W AC servo motor (Y ekseni)",
+            "en": "Inwitten 1500W AC servo machine (Y axis)"
+          },
+          "raw": "Inwitten 1500W AC servo machine (Y axis)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "linear-motor",
+          "label": {
+            "tr": "Lineer motor",
+            "en": "Linear motor"
+          },
+          "text": {
+            "tr": "Yüksek performanslı lineer motor (X ekseni)",
+            "en": "High performance linear motor (X axis)"
+          },
+          "raw": "High performance linear motor (X axis)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "Kızak",
+            "en": "Guide rail"
+          },
+          "text": {
+            "tr": "Japon THK çift lineer sessiz kızak",
+            "en": "Japan THK double linear silent guide rail"
+          },
+          "raw": "Japan THK double linear silent guide rail",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "suction-zones",
+          "label": {
+            "tr": "Emiş bölgeleri",
+            "en": "Suction zones"
+          },
+          "text": {
+            "tr": "8 bölgeli bağımsız emiş kontrolü",
+            "en": "8 zones independent adsorption control"
+          },
+          "raw": "8 zones independent adsorption control",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "rollers",
+          "label": {
+            "tr": "Silindirler",
+            "en": "Rollers"
+          },
+          "text": {
+            "tr": "Ön ve arka çift silindirle malzeme bastırma; ön-arka çelik silindirli sarım ve açım sistemi",
+            "en": "Front and rear double roller press material; front-rear steel roller rewind and unwind system"
+          },
+          "raw": "Front and rear double roller press material / Front-Rear Steel Roller Rewind & Unwind System",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "auto-media",
+          "label": {
+            "tr": "Otomatik besleme/sarım",
+            "en": "Automatic discharging/receiving"
+          },
+          "text": {
+            "tr": "Otomatik boşaltma ve sarım düzeneği",
+            "en": "Automatic discharging and receiving device"
+          },
+          "raw": "Automatic discharging and receiving device",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "collision",
+          "label": {
+            "tr": "Çarpma koruma",
+            "en": "Collision protection"
+          },
+          "text": {
+            "tr": "Ön çarpma önleme düzeneği",
+            "en": "Front anti-collision device"
+          },
+          "raw": "Front anti-collision device",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-alarm",
+          "label": {
+            "tr": "Mürekkep alarmı",
+            "en": "Ink alarm"
+          },
+          "text": {
+            "tr": "Mürekkep seviye göstergesi / mürekkep bitti alarm sistemi",
+            "en": "Ink level indicator / out of ink alarm system"
+          },
+          "raw": "Ink level indicator/out of ink alarm system",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "frame",
+          "label": {
+            "tr": "Gövde",
+            "en": "Frame"
+          },
+          "text": {
+            "tr": "Yüksek mukavemetli tek parça çelik kiriş; 20 mm çift yüzü işlenmiş ana yan panel",
+            "en": "High strength integrated steel beam; 20 mm double-sided finishing main wall panel"
+          },
+          "raw": "High strength integrated steel beam / 20mm double-sided finishing main wall panel",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "air-suction",
+          "label": {
+            "tr": "Hava emiş kontrolü",
+            "en": "Air suction control"
+          },
+          "text": {
+            "tr": "Frekans kontrollü hava emiş sistemi",
+            "en": "Variable frequency absorption risk control system"
+          },
+          "raw": "Variable frequency absorption risk control system",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "head-cleaning",
+          "label": {
+            "tr": "Kafa temizleme",
+            "en": "Head cleaning"
+          },
+          "text": {
+            "tr": "Tek renk pozitif basınçlı temizleme",
+            "en": "Monochrome positive pressure cleaning nozzle"
+          },
+          "raw": "Monochrome positive pressure cleaning nozzle",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "head-config",
+          "label": {
+            "tr": "Baskı kafası konfigürasyonları",
+            "en": "Printhead configurations"
+          },
+          "text": {
+            "tr": "Konica 1024I/A, Konica 9888H ve Ricoh G5/G6: 6 sıra, 5 renk (Full Color / W+C / C+W / CWC / C W Black(Gray) W C); Epson T3200-U3: 6 sıra, 6 renk (Full Color / W+C / C+W / C+W+C / C+W+C+Matte Varnish)",
+            "en": "Konica 1024I/A, Konica 9888H and Ricoh G5/G6: 6 rows and 5 colors (Full Color / W+C / C+W / CWC / C W Black(Gray) W C); Epson T3200-U3: 6 rows and 6 colors (Full Color / W+C / C+W / C+W+C / C+W+C+Matte Varnish)"
+          },
+          "raw": "6 Rows and 5 Colors (Full Color / W+C / C+W / CWC / C W Black(Gray) W C) | 6 Rows and 6 Colors (Full Color / W+C / C+W / C+W+C C+W+C+Matte Varnish)",
+          "source": {
+            "file": "LANQI RM5200MAX.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "LANQI RM5200MAX.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Cover title: RM5200MAX Ultra Wide Heavy Duty Hybrid UV Printer. In this sheet the speed rows are ordered Internal / External / Color white color pattern (opposite order to the RM3200MAX sheet). Power is 380 V, unlike the 220 V of the other LANQI sheets.",
+        "tr": "Kapak başlığı: RM5200MAX Ultra Wide Heavy Duty Hybrid UV Printer. Bu sayfada hız satırları Internal / External / Color white color pattern sırasında (RM3200MAX sayfasının tersi). Güç 380 V; diğer LANQI sayfalarında 220 V."
+      },
+      "openQuestions": [
+        "The sheet calls the RM series a \"Hybrid Series\" \"Hybrid UV Printer\" and also describes roll-to-roll feeding and take-up; filed as uv-hybrid following the sheet wording (it could also be read as uv-roll). The sheet does not state in text whether rigid boards can be printed (a \"plate support installation position\" is listed as a feature), so printsOn lists only the roll media printed in the spec table.",
+        "Print height 48 mm is given; the sheet does not say whether it is the maximum media thickness, so mediaThickness is null.",
+        "Konica 1024I (13PL) vs 1024A/I (6PL) are listed as separate sprinkler types; the sheet does not explain \"PL\".",
+        "No pass count is printed for any column of the speed table; passes = null for all entries.",
+        "The meaning of \"External light mode\" vs \"Internal light mode\" is not explained on the sheet; labels kept as printed.",
+        "The inner page header reads \"RM5300MAX Ultra Wide Heavy Duty Hybrid UV Printer\" while the cover and the spec table say RM5200MAX; model taken from the spec table (page 1), probable typo on the sheet.",
+        "Row order and labels: here the faster row is labelled Internal light mode (84 to 270 m2/h) and the slower External (42 to 180 m2/h); on the RM3200MAX sheet the faster row is labelled External. The labels may be swapped on one of the sheets; recorded as printed (page 1)."
+      ],
+      "slug": "rm5200max",
+      "variant": null,
+      "image": {
+        "web": "images/rm5200max.webp",
+        "width": 1600,
+        "height": 404,
+        "transparent": true,
+        "original": "images/originals/rm5200max/LANQI_RM5200MAX_p1_obj65.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "LANQI RM5200MAX.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "RM5200MAX — Hibrit UV (rulo ve tabla)",
+          "en": "RM5200MAX — Hybrid UV (roll and board)"
+        }
+      }
+    }
+  ]
+}

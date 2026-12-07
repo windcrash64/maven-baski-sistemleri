@@ -1,0 +1,5 @@
+{
+  "name": "Baskı Sistemleri",
+  "url": null,
+  "_note": "The brand name and domain are still open (Nalba's decision). Change them here only: build.mjs writes the name into every page, the title, the manifest and the OG tags; `node scripts/brand-assets.mjs` redraws the OG images and icons from this file. url: the production origin, e.g. \"https://example.com\". While it is null, Vercel builds use the deployment URL (VERCEL_URL) for absolute OG/hreflang links."
+}

@@ -1,0 +1,630 @@
+{
+  "family": {
+    "id": "uv-dtf",
+    "label": {
+      "tr": "UV DTF",
+      "en": "UV DTF"
+    }
+  },
+  "products": [
+    {
+      "id": "a-600-pro",
+      "brand": "Ainkjet",
+      "model": "A-600 Pro",
+      "family": "uv-dtf",
+      "scope": "primary",
+      "summary": {
+        "tr": "AB film kullanan, 600 mm genişliğe kadar rulodan ruloya hibrit UV DTF (kristal etiket) yazıcı. Üç Epson I1600 kafalı (dördüncü opsiyonel); CMYK, beyaz ve vernik basar, baskı sırasında laminasyon yapar.",
+        "en": "Roll-to-roll hybrid UV DTF (crystal label) printer on AB film, up to 600 mm wide. Three Epson I1600 heads (a fourth is optional); prints CMYK, white and varnish and laminates while printing."
+      },
+      "printsOn": {
+        "tr": "Etiket filmi (AB film) üzerine basılır, sonra plastik, cam, seramik, metal, deri, ahşap, cam sticker, ambalaj kutusu gibi sert veya yumuşak yüzeylere aktarılır.",
+        "en": "Prints on AB film, then transfers to plastic, glass, ceramics, metal, leather, wood, glass stickers, packing boxes and other soft or hard surfaces.",
+        "source": {
+          "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+          "page": 6
+        }
+      },
+      "applications": {
+        "tr": [
+          "Plastik",
+          "Cam",
+          "Seramik",
+          "Metal",
+          "Deri",
+          "Cam sticker",
+          "Ahşap",
+          "Ambalaj kutusu",
+          "Diğer yumuşak veya sert malzemeler",
+          "Kristal etiket ve tabela (sert, düz veya eğri yüzeylere)"
+        ],
+        "en": [
+          "Plastic",
+          "Glass",
+          "Ceramics",
+          "Metal",
+          "Leather",
+          "Glass stickers",
+          "Wood",
+          "Packing box",
+          "Other soft or hard materials",
+          "Crystal labels and signage (hard, flat or curved surfaces)"
+        ],
+        "source": {
+          "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+          "page": 6
+        }
+      },
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": {
+          "value": 600,
+          "unit": "mm",
+          "text": {
+            "tr": "Malzeme genişliği en fazla 600 mm",
+            "en": "Media width up to 600 mm"
+          },
+          "raw": "≤600(mm)",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "Malzeme kalınlığı en fazla 1,5 mm",
+            "en": "Media thickness up to 1.5 mm"
+          },
+          "raw": "≤1.5(mm)",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "Three I1600 Print Heads (Four Heads Optional)",
+          "unit": null,
+          "text": {
+            "tr": "Üç I1600 baskı kafası (dört kafa opsiyonel)",
+            "en": "Three I1600 print heads (four heads optional)"
+          },
+          "raw": "Three I1600 Print Heads (Four Heads Optional)",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson I1600",
+          "options": "four heads optional"
+        },
+        "colors": {
+          "value": "CMYK + W + Varnish",
+          "unit": null,
+          "text": {
+            "tr": "CMYK + beyaz + vernik",
+            "en": "CMYK + white + varnish"
+          },
+          "raw": "CMYK + W + Varnish",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV DTF ink",
+          "unit": null,
+          "text": {
+            "tr": "UV DTF mürekkep",
+            "en": "UV DTF ink"
+          },
+          "raw": "AINKJET UV DTF INKS",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Color siphon + white ink auto stirring",
+          "unit": null,
+          "text": {
+            "tr": "Renkler sifonlu, beyaz mürekkep otomatik karıştırmalı",
+            "en": "Colours siphon-fed, white ink auto-stirring"
+          },
+          "raw": "Color siphon + white ink auto stirring",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Dual UV LED Lights",
+          "unit": null,
+          "text": {
+            "tr": "Çift UV LED lamba",
+            "en": "Dual UV LED lights"
+          },
+          "raw": "Dual UV LED Lights",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Gigabit Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Gigabit Ethernet",
+            "en": "Gigabit Ethernet"
+          },
+          "raw": "Gigabit Ethernet",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "3500 W; AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "Güç 3500 W; AC 220V ± %10, 50/60 Hz",
+            "en": "Power 3500 W; AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "Power 3500W; Power Supply AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken 15-32 °C, %35-80 nem; kapalıyken 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on 15-32 C, 35-80% RH; power off 5-40 C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "1650 x 960 x 1570",
+          "unit": "mm",
+          "text": {
+            "tr": "Ölçüler (ayaklı) 1650 x 960 x 1570 mm",
+            "en": "Dimensions (with stand) 1650 x 960 x 1570 mm"
+          },
+          "raw": "1650(W)x960(D)x1570(H) mm",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 200,
+          "unit": "kg",
+          "text": {
+            "tr": "Ağırlık (ayaklı) 441 lb (200 kg)",
+            "en": "Weight (with stand) 441 lb (200 kg)"
+          },
+          "raw": "441 lb. (200 kg)",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "2360 x 880 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj ölçüleri 2360 x 880 x 760 mm",
+            "en": "Packing dimensions 2360 x 880 x 760 mm"
+          },
+          "raw": "2360(W)x880(D)x760(H) mm",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "8 pas (720x1200 dpi)",
+            "en": "8 passes (720x1200 dpi)"
+          },
+          "colors": null,
+          "passes": 8,
+          "resolution": "720x1200 dpi",
+          "value": 7,
+          "unit": "m2/h",
+          "raw": "8pass (720x1200dpi) 7m2/h",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "laminating",
+          "label": {
+            "tr": "Laminasyon ünitesi",
+            "en": "Laminating device"
+          },
+          "text": {
+            "tr": "Baskı sırasında laminasyon yapar; yapışkanlı A filmin tüm rulosu basılabilir.",
+            "en": "Laminates while printing; can print a whole roll of A film with glue."
+          },
+          "raw": "Comes with a laminating system, realizes the function of laminating while printing ... can print a whole roll of A film with glue .",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "spray-head",
+          "label": {
+            "tr": "Ek püskürtme kafası",
+            "en": "Additional spray head"
+          },
+          "text": {
+            "tr": "Yaldız vernik ve doğrudan yapıştırıcı uygulaması için ek püskürtme kafası eklenebilir.",
+            "en": "An additional spray head can be added for bronzing varnish and direct glue."
+          },
+          "raw": "An additional spray print head can be added to realize the application of bronzing varnish and direct glue",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "varnish-3d",
+          "label": {
+            "tr": "Vernik ve 3D kabartma",
+            "en": "Varnish and 3D relief"
+          },
+          "text": {
+            "tr": "Beyaz ve vernik kafaları aynı anda basar; kabartma ve çok katmanlı şeffaf efekt.",
+            "en": "White and varnish heads jet at the same time; relief and multi-layer transparent effects."
+          },
+          "raw": "The heads of white color varnish ink jet at the same time, which can produce D relief and multi-layer transparent bump effect",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-tanks",
+          "label": {
+            "tr": "6 mürekkep tankı",
+            "en": "6 ink tanks"
+          },
+          "text": {
+            "tr": "6 mürekkep tankı; 4 renk takılabilir.",
+            "en": "Six ink tanks; 4 colours can be installed."
+          },
+          "raw": "Equipped with 6 ink tanks, 4 colors of ink can be installed.",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "printhead-note",
+          "label": {
+            "tr": "Baskı kafası notu",
+            "en": "Printhead note"
+          },
+          "text": {
+            "tr": "Sayfa 5 başlığı \"Epson i1600-U1 / i3200-U1 Print Head\" diyor; teknik tablo yalnızca I1600 kafa veriyor.",
+            "en": "Page 5 heading reads \"Epson i1600-U1 / i3200-U1 Print Head\"; the spec table lists I1600 only."
+          },
+          "raw": "Epson i1600-U1 / i3200-U1 Print Head",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "safety-cover",
+          "label": {
+            "tr": "Kapalı gövde",
+            "en": "Closed cover"
+          },
+          "text": {
+            "tr": "Gövde kapağı çalışma güvenliğini artırır, toz yapışmasını azaltır.",
+            "en": "The printer cover improves operation safety and reduces dust adhesion."
+          },
+          "raw": "The overall printer cover can improve the operation safety, reduce the adhesion of dust in the printing process",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "film-process",
+          "label": {
+            "tr": "AB film süreci",
+            "en": "AB film process"
+          },
+          "text": {
+            "tr": "Baskıyı makasla kes, A ve B filmi ayır, görüntüyü yüzeye yapıştırıp hava kabarcıklarını al, B filmi çek.",
+            "en": "Cut the printed image, separate film A and B, stick the image on the surface and press out air bubbles, tear off film B."
+          },
+          "raw": "Use scissors to cut the printed image; Separate the magic film-A and B; Stick the image part onto the desired surface; Quickly tear magic film-B off",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "uv-dtf-claims",
+          "label": {
+            "tr": "UV DTF avantajları",
+            "en": "UV DTF benefits"
+          },
+          "text": {
+            "tr": "Isıtma ve kurutma gerekmez, eğri ve pürüzlü yüzeylere iyi yapışır.",
+            "en": "No heating or drying needed; good adhesion on curved or rugged surfaces."
+          },
+          "raw": "No Heating Process Required / No Drying Process Required / Good Adhesion on Curved, or Rugged Surface",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        {
+          "key": "brand-oric",
+          "label": {
+            "tr": "Marka ve lisans",
+            "en": "Brand and licence"
+          },
+          "text": {
+            "tr": "Broşürde AINKJET logosu, \"ORIC Manufactory\" ve oricsystems.com yazıyor; arka kapakta \"Authorization Licensing Powered by ORIC\".",
+            "en": "Brochure shows the AINKJET logo, \"ORIC Manufactory\" and oricsystems.com; back page reads \"Authorization Licensing Powered by ORIC\"."
+          },
+          "raw": "Authorization Licensing Powered by ORIC",
+          "source": {
+            "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Doküman kendini \"Hybrid UV DTF\" ve \"UV Crystal Label Printer\" diye adlandırıyor, AB film rulodan ruloya; bu yüzden uv-dtf. Teknik tablodaki model A-600 Pro; genel katalogdaki AJ-600E Pro ile eşleşmesi bu belgeden doğrulanamaz.",
+        "en": "The sheet calls itself \"Hybrid UV DTF\" and \"UV Crystal Label Printer\", AB film roll to roll, hence uv-dtf. The spec table model is A-600 Pro; a match with AJ-600E Pro in the series catalogue cannot be confirmed from this file."
+      },
+      "openQuestions": [
+        "Model in the spec table is A-600 Pro; p5 text says \"A-600 Super\"; file name says 600 Pro; archive says AJ-600E Pro. Table value used.",
+        "Brand: the logo reads AINKJET with \"ORIC Manufactory\" / oricsystems.com and \"Authorization Licensing Powered by ORIC\" on the back page, not AIN / ainkjet.com. Brand kept as Ainkjet; confirm.",
+        "In the spec table the row labels look swapped: \"Printing Technology\" holds the head list and \"Print Head\" holds \"Piezoelectric Inkjet\". Values recorded by content.",
+        "No print width is printed, only acceptable media width (<=600 mm). printWidth left null.",
+        "Page 5 heading says i1600-U1 / i3200-U1 heads; the table gives only I1600 (three, four optional)."
+      ],
+      "slug": "a-600-pro",
+      "variant": null,
+      "image": {
+        "web": "images/a-600-pro.webp",
+        "width": 712,
+        "height": 646,
+        "transparent": true,
+        "original": "images/originals/a-600-pro/Ainkjet-600_Pro_1__p2_obj4.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "Ainkjet-600 Pro 灰绿色新外观 (1).pdf",
+          "page": 2
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-600 Pro — UV DTF",
+          "en": "A-600 Pro — UV DTF"
+        }
+      }
+    },
+    {
+      "id": "a3-uv-dtf",
+      "brand": "Ainkjet",
+      "model": "A3 UV DTF",
+      "family": "uv-dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A UV DTF printer with a 300 mm printing width and two F1080 or i1600-U1 heads. Colours: CMYKW plus V, on UV ink.",
+        "tr": "300 mm baskı genişlikli UV DTF yazıcı; iki adet F1080 veya i1600-U1 kafa. Renkler CMYKW artı V, UV mürekkep."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 300,
+          "unit": "mm",
+          "text": {
+            "tr": "300 mm",
+            "en": "300 mm"
+          },
+          "raw": "Max Printing Width : 300mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2 × F1080 / i1600-U1",
+          "unit": null,
+          "text": {
+            "tr": "2 adet F1080 veya i1600-U1 baskı kafası",
+            "en": "2 × F1080 or i1600-U1 print heads"
+          },
+          "raw": "Print Head: 2*F1080/i1600-U1 Print Head",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson F1080 / I1600-U1",
+          "options": "F1080 or i1600-U1"
+        },
+        "colors": {
+          "value": "CMYKW + V",
+          "unit": null,
+          "text": {
+            "tr": "CMYK, W ve V (katalogdaki gibi vernik kanalı)",
+            "en": "CMYK, W and V (varnish channel as printed)"
+          },
+          "raw": "Colors : CMYKW + V",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep",
+            "en": "UV ink"
+          },
+          "raw": "Printing Ink : UV Ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": {
+        "en": "The catalogue does not spell out what \"V\" stands for; the sibling UV pages use V as a varnish channel.",
+        "tr": "Katalog \"V\"nin ne olduğunu yazmıyor; diğer UV sayfalarında V vernik kanalı olarak kullanılıyor."
+      },
+      "openQuestions": [
+        "\"V\" is not defined on this page. Treated as the catalogue prints it.",
+        "No speed printed."
+      ],
+      "slug": "a3-uv-dtf",
+      "variant": null,
+      "image": {
+        "web": "images/a3-uv-dtf.webp",
+        "width": 299,
+        "height": 213,
+        "transparent": true,
+        "original": "images/originals/a3-uv-dtf/AIN_SERIES_PRINTER_p7_obj176.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A3 UV DTF — UV DTF",
+          "en": "A3 UV DTF — UV DTF"
+        }
+      }
+    }
+  ]
+}

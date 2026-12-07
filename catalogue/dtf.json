@@ -1,0 +1,1299 @@
+{
+  "family": {
+    "id": "dtf",
+    "label": {
+      "tr": "DTF (Film Transfer)",
+      "en": "DTF (Film Transfer)"
+    }
+  },
+  "products": [
+    {
+      "id": "dtf-super-6202-6203-6204",
+      "brand": "Ainkjet",
+      "model": "A-6202/6203/6204",
+      "family": "dtf",
+      "scope": "primary",
+      "summary": {
+        "tr": "Transfer filmine basan, 600 mm baskı genişlikli DTF yazıcı; beyaz mürekkepli, 2, 3 veya 4 adet i3200-A1 kafa seçeneğiyle geliyor. Toz serpme ve sabitleme makinesiyle tek hat çalışıyor.",
+        "en": "A 600 mm DTF printer that prints on transfer film, with white ink and a choice of 2, 3 or 4 i3200-A1 heads. It runs as one line with the powder shaker and fixing machine."
+      },
+      "printsOn": {
+        "tr": "Transfer filmi (tabloda \"Applicable Medium\"); sonra tişört, denim, hoodie, kanvas, sırt çantası, ayakkabı gibi ürünlere transfer ediliyor.",
+        "en": "Transfer film (spec table, \"Applicable Medium\"), which is then transferred onto T-shirts, denim, hoodies, canvas, backpacks, shoes and similar items.",
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 3
+        }
+      },
+      "applications": {
+        "tr": [
+          "tişört",
+          "denim / kot",
+          "kanvas",
+          "hoodie",
+          "sırt çantası",
+          "askılı kordon (lanyard)",
+          "ayakkabı",
+          "hediye çantası",
+          "beysbol şapkası",
+          "kumaş hediye kutusu",
+          "kazak ve benzeri"
+        ],
+        "en": [
+          "T-shirt",
+          "Denim/Jeans",
+          "Canvas",
+          "Hoodies",
+          "Backpacks",
+          "Lanyards",
+          "Shoes",
+          "Gift Bags",
+          "Baseball Caps",
+          "Fabric Gift Boxes",
+          "Sweaters and more"
+        ],
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 11
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 600,
+          "unit": "mm",
+          "text": {
+            "tr": "600 mm",
+            "en": "600 mm"
+          },
+          "raw": "600 mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 620,
+          "unit": "mm",
+          "text": {
+            "tr": "620 mm",
+            "en": "620 mm"
+          },
+          "raw": "620 mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm (39 mil)",
+            "en": "Maximum 1 mm (39 mil)"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2/3/4 print heads optional (i3200-A1)",
+          "unit": null,
+          "text": {
+            "tr": "2/3/4 adet baskı kafası seçeneği (i3200-A1)",
+            "en": "2/3/4 print heads optional (i3200-A1)"
+          },
+          "raw": "2/3/4  Print Heads Optional (i3200-A1)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false,
+          "count": null,
+          "model": "i3200-A1",
+          "options": "2 / 3 / 4 heads optional"
+        },
+        "colors": {
+          "value": "CMYK+W / CMYKFyFm+W(3H)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK+W veya CMYKFyFm+W (3H)",
+            "en": "CMYK+W or CMYKFyFm+W (3H)"
+          },
+          "raw": "CMYK+W   / CMYKFyFm + W(3H)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Transfer Pigment Ink",
+          "unit": null,
+          "text": {
+            "tr": "Transfer pigment mürekkep",
+            "en": "Transfer pigment ink"
+          },
+          "raw": "Transfer Pigment Ink",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "Continual Ink Supply System (220ML)",
+          "unit": null,
+          "text": {
+            "tr": "Sürekli mürekkep besleme sistemi (220 ml)",
+            "en": "Continual ink supply system (220 ml)"
+          },
+          "raw": "Continual Ink Supply System ( 220ML )",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "resolution": null,
+        "curing": {
+          "value": "Powder & color fixing machine",
+          "unit": null,
+          "text": {
+            "tr": "Toz ve renk sabitleme makinesi",
+            "en": "Powder & color fixing machine"
+          },
+          "raw": "Powder & color fixing machine",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "RJ-45/LAN",
+          "unit": null,
+          "text": {
+            "tr": "RJ-45 / LAN",
+            "en": "RJ-45 / LAN"
+          },
+          "raw": "RJ-45/LAN",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "Main top",
+          "unit": null,
+          "text": {
+            "tr": "Main top (tabloda basıldığı gibi)",
+            "en": "Main top (as printed)"
+          },
+          "raw": "Main top",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "fileFormats": null,
+        "power": {
+          "value": "50Hz/60Hz, 220V/110V, 10A",
+          "unit": null,
+          "text": {
+            "tr": "50/60 Hz, 220 V / 110 V, 10 A",
+            "en": "50/60 Hz, 220V / 110V, 10A"
+          },
+          "raw": "50HZ/60HZ,220V/110V/10A",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Temperature 10-38 C, humidity 40-70%",
+          "unit": null,
+          "text": {
+            "tr": "Sıcaklık 10-38 °C, nem %40-70",
+            "en": "Temperature 10-38 C, humidity 40-70%"
+          },
+          "raw": "Temperature 10 C to 38 C; Humidity 40% to 70%",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "1620 x 620 x 1590",
+          "unit": "mm",
+          "text": {
+            "tr": "1620 (U) x 620 (G) x 1590 (Y) mm, ayaklı",
+            "en": "L1620 x W620 x H1590 mm with stand"
+          },
+          "raw": "L1620mm*W620mm*H1590mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 180,
+          "unit": "kg",
+          "text": {
+            "tr": "Net 180 kg, brüt 230 kg",
+            "en": "Net 180 kg, gross 230 kg"
+          },
+          "raw": "G.W : 230kg  N.W :180kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "1700 x 750 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "1700 (U) x 750 (G) x 760 (Y) mm",
+            "en": "L1700 x W750 x H760 mm"
+          },
+          "raw": "L1700mm*W750MM*H760mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "applicable-medium",
+          "label": {
+            "tr": "Baskı ortamı",
+            "en": "Applicable medium"
+          },
+          "text": {
+            "tr": "Transfer filmi",
+            "en": "Transfer film"
+          },
+          "raw": "Transfer film",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "color-management",
+          "label": {
+            "tr": "Renk yönetimi",
+            "en": "Color management"
+          },
+          "text": {
+            "tr": "ICC veya yoğunluk eğrisi",
+            "en": "ICC or density curve"
+          },
+          "raw": "ICC or density curve",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Film sarma",
+            "en": "Tension take-up"
+          },
+          "text": {
+            "tr": "Gerilimli sarma; film beslemesi daha stabil",
+            "en": "Tension take-up for more stable film feeding"
+          },
+          "raw": "Tension take-up, ensure more stable film feeding",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "white-ink-shaking",
+          "label": {
+            "tr": "Beyaz mürekkep çalkalama",
+            "en": "White ink shaking device"
+          },
+          "text": {
+            "tr": "Beyaz mürekkep çalkalama düzeneği; mürekkep akışkanlığını iyileştirir",
+            "en": "White ink shaking device improves ink fluidity"
+          },
+          "raw": "White ink shaking device, improve the fluidity of ink",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "white-ink-circulation",
+          "label": {
+            "tr": "Beyaz mürekkep sirkülasyonu",
+            "en": "White ink circulation"
+          },
+          "text": {
+            "tr": "Beyaz mürekkep sirkülasyonu mürekkep akışkanlığını iyileştirir",
+            "en": "White ink circulation improves ink fluidity"
+          },
+          "raw": "White ink circulation improves the fluidity of ink",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "rail",
+          "label": {
+            "tr": "Ray",
+            "en": "THK rail"
+          },
+          "text": {
+            "tr": "THK yüksek hassasiyetli sessiz ray",
+            "en": "THK high-precision mute rail"
+          },
+          "raw": "THK high-precision mute rail",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "bulk-ink",
+          "label": {
+            "tr": "Toplu mürekkep sistemi",
+            "en": "Bulk ink system"
+          },
+          "text": {
+            "tr": "Stabil toplu mürekkep sistemi",
+            "en": "Stable bulk ink system"
+          },
+          "raw": "Stable bulk system ensures amazing printing speed",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing",
+          "label": {
+            "tr": "Nemlendirme",
+            "en": "Automatic moisturizing"
+          },
+          "text": {
+            "tr": "Otomatik nemlendirme; kafa ömrünü uzatır",
+            "en": "Automatic moisturizing extends head life"
+          },
+          "raw": "Automatic moisturizing function to extend the life of the heads",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 3
+          },
+          "translated": false
+        },
+        {
+          "key": "screen",
+          "label": {
+            "tr": "Kontrol ekranı",
+            "en": "Color screen control interface"
+          },
+          "text": {
+            "tr": "Renkli akıllı ekran; açılış animasyonu ve arayüz özelleştirilebilir, uzaktan yazılım güncellemesi destekleniyor",
+            "en": "Smart color screen; startup animation and interface can be customised, remote software upgrade supported"
+          },
+          "raw": "Upgrade to smart color screen ... Support control interface customization.Remote software upgrade is supported.",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "packaging",
+          "label": {
+            "tr": "Konteyner",
+            "en": "Container loading"
+          },
+          "text": {
+            "tr": "40 ft konteynere 28 set, 20 ft konteynere 12 set sığıyor (yeni ambalaj)",
+            "en": "40 ft container holds 28 sets, 20 ft holds 12 sets (new packaging)"
+          },
+          "raw": "40 feet cabinet can hold 28 sets, 20 feet cabinet can hold 12 sets",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "color-sets",
+          "label": {
+            "tr": "Renk setleri",
+            "en": "Ink sets"
+          },
+          "text": {
+            "tr": "Normal, geçişli (transition) ve floresan renk setleri",
+            "en": "Regular, transition and fluorescent color sets"
+          },
+          "raw": "Regular color / Transition color / Fluorescent color",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 6
+          },
+          "translated": false
+        },
+        {
+          "key": "shaker-tunnel",
+          "label": {
+            "tr": "Kurutma tüneli",
+            "en": "Drying tunnel (shaker unit)"
+          },
+          "text": {
+            "tr": "Tünel uzunluğu 700 mm (eski 650 mm), lamba sayısı 5 (eski 4)",
+            "en": "Tunnel length 700 mm (old 650 mm), 5 lamps (old 4)"
+          },
+          "raw": "increases the tunnel length to 700mm(old one is 650MM) and increases the number of lamps to 5 (old one is 4)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek tablo üç modeli kapsıyor (\"A- 6202/6203/6204\"); modele özel değer yalnızca kafa sayısı seçeneği (\"2/3/4\"). Bu yüzden tek kayıt tutuldu. Hız değeri broşürde yok. Sayfaların üstünde \"@ORIC Manufactory www.oricsystems.com\" ve \"Authorization Licensing Powered by ORIC\" yazıyor; yazıcının önünde \"INKJET\" logosu var. Tabloda \"Color Manage: ICC or density curve\", RIP \"Main top\".",
+        "en": "One table covers all three models (\"A- 6202/6203/6204\"); the only per-model item is the head count option (\"2/3/4\"), so a single record is kept. No speed is printed in the brochure. The page headers read \"@ORIC Manufactory www.oricsystems.com\" and \"Authorization Licensing Powered by ORIC\"; the machine front carries an \"INKJET\" logo."
+      },
+      "openQuestions": [
+        "Sheet does not say which of 6202 / 6203 / 6204 has 2, 3 or 4 heads (only \"2/3/4 Print Heads Optional\"); head count left null. Ask the supplier for the mapping.",
+        "Brochure prints no print speed and no resolution for the DTF printers.",
+        "Model printed as \"A-6202/6203/6204\"; archive and series catalogue use \"AJ-\" prefix.",
+        "RIP printed as \"Main top\" (possibly Maintop; not confirmed by the sheet).",
+        "Page headers show ORIC branding (oricsystems.com) alongside the AIN logo; check which brand name is to be used publicly."
+      ],
+      "slug": "dtf-super-6202-6203-6204",
+      "variant": null,
+      "image": {
+        "web": "images/dtf-super-6202-6203-6204.webp",
+        "width": 803,
+        "height": 740,
+        "transparent": false,
+        "original": "images/originals/dtf-super-6202-6203-6204/AIN_DTF_SUPER__p3_obj215.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 3
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "A-6202/6203/6204 — DTF (Film Transfer)",
+          "en": "A-6202/6203/6204 — DTF (Film Transfer)"
+        }
+      }
+    },
+    {
+      "id": "808-dtf-max",
+      "brand": "Ainkjet",
+      "model": "808 DTF MAX",
+      "family": "dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A DTF printer with 8 Epson i3200-A1 heads and a printing width of 800 mm, CMYK plus white on pigment transfer ink.",
+        "tr": "8 adet Epson i3200-A1 kafalı, 800 mm baskı genişlikli DTF yazıcı. CMYK artı beyaz, pigment transfer mürekkebi."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 800,
+          "unit": "mm",
+          "text": {
+            "tr": "800 mm",
+            "en": "800 mm"
+          },
+          "raw": "Max Printing Width : 800mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "≤ 800 mm",
+          "unit": "mm",
+          "text": {
+            "tr": "Azami baskı boyutu 800 mm'ye kadar",
+            "en": "Max print size up to 800 mm"
+          },
+          "raw": "Max Print Size: ≤ 800mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "8 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "8 adet Epson I3200-A1 baskı kafası",
+            "en": "8 × Epson I3200-A1 print heads"
+          },
+          "raw": "Print Head: 8*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK + W",
+          "unit": null,
+          "text": {
+            "tr": "CMYK + W",
+            "en": "CMYK + W"
+          },
+          "raw": "Colors : CMYK + W",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Pigment Transfer Ink",
+          "unit": null,
+          "text": {
+            "tr": "Pigment transfer mürekkebi",
+            "en": "Pigment transfer ink"
+          },
+          "raw": "Printing Ink : Pigment Transfer Ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No speed or resolution printed."
+      ],
+      "slug": "808-dtf-max",
+      "variant": null,
+      "image": {
+        "web": "images/808-dtf-max.webp",
+        "width": 280,
+        "height": 181,
+        "transparent": false,
+        "original": "images/originals/808-dtf-max/AIN_SERIES_PRINTER_p7_obj172.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "808 DTF MAX — DTF (Film Transfer)",
+          "en": "808 DTF MAX — DTF (Film Transfer)"
+        }
+      }
+    },
+    {
+      "id": "a2-dtf-max",
+      "brand": "Ainkjet",
+      "model": "A2 (42cm) DTF MAX",
+      "family": "dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A DTF printer with a 420 mm printing width, pigment transfer ink and a choice of CMYK+W, CMYK+Lc+Lm+W or a fluorescent-colour set. Head options range from 2 × F1080 to 2 × i3200-A1.",
+        "tr": "420 mm baskı genişlikli DTF yazıcı; pigment transfer mürekkebi. CMYK+W, CMYK+Lc+Lm+W veya floresan renk seti seçilebilir. Kafa seçenekleri 2 × F1080'den 2 × i3200-A1'e kadar."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 420,
+          "unit": "mm",
+          "text": {
+            "tr": "420 mm",
+            "en": "420 mm"
+          },
+          "raw": "Max Printing Width : 420mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "≤ 430 mm",
+          "unit": "mm",
+          "text": {
+            "tr": "Azami baskı boyutu 430 mm'ye kadar",
+            "en": "Max print size up to 430 mm"
+          },
+          "raw": "Max Print Size: ≤ 430 mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2*F1080 / 2*i1600-A1 / 2*i3200-A1 / i3200(8)-A1HD + i1600-A1",
+          "unit": null,
+          "text": {
+            "tr": "Basılı dört kafa konfigürasyonu: 2 × F1080, 2 × i1600-A1, 2 × i3200-A1 veya i3200(8)-A1HD + i1600-A1",
+            "en": "Four head configurations as printed: 2 × F1080, 2 × i1600-A1, 2 × i3200-A1, or i3200(8)-A1HD + i1600-A1"
+          },
+          "raw": "Print Head: 2*F1080 / 2*i1600-A1 / 2*i3200-A1 / i3200(8)-A1HD + i1600-A1",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": null,
+          "model": "Epson",
+          "options": "2*F1080 / 2*i1600-A1 / 2*i3200-A1 / i3200(8)-A1HD + i1600-A1"
+        },
+        "colors": {
+          "value": "CMYKLcLm+W / CMYK + W / CMYK Fm Fy Fo Fg +W",
+          "unit": null,
+          "text": {
+            "tr": "CMYK+Lc+Lm+W, CMYK+W veya CMYK+Fm+Fy+Fo+Fg+W",
+            "en": "CMYK+Lc+Lm+W, CMYK+W, or CMYK+Fm+Fy+Fo+Fg+W"
+          },
+          "raw": "Colors : CMYKLcLm+W / CMYK + W / CMYK Fm Fy Fo Fg +W",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Pigment Transfer Ink",
+          "unit": null,
+          "text": {
+            "tr": "Pigment transfer mürekkebi",
+            "en": "Pigment transfer ink"
+          },
+          "raw": "Printing Ink : Pigment Transfer Ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "Max print size (≤ 430 mm) and max printing width (420 mm) differ on the sheet; both recorded.",
+        "No speed or resolution printed."
+      ],
+      "slug": "a2-dtf-max",
+      "variant": null,
+      "image": {
+        "web": "images/a2-dtf-max.webp",
+        "width": 247,
+        "height": 147,
+        "transparent": true,
+        "original": "images/originals/a2-dtf-max/AIN_SERIES_PRINTER_p7_obj174.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A2 (42cm) DTF MAX — DTF (Film Transfer)",
+          "en": "A2 (42cm) DTF MAX — DTF (Film Transfer)"
+        }
+      }
+    },
+    {
+      "id": "a3-dtf-max",
+      "brand": "Ainkjet",
+      "model": "A3 (30cm) DTF MAX",
+      "family": "dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A DTF printer with a 300 mm printing width, 2 × F1080 heads as standard (i1600 or i3200 optional), CMYK+W or CMYK+Lc+Lm+W on pigment transfer ink.",
+        "tr": "300 mm baskı genişlikli DTF yazıcı; standart 2 × F1080 kafa (i1600 veya i3200 opsiyonel). Pigment transfer mürekkebiyle CMYK+W veya CMYK+Lc+Lm+W."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 300,
+          "unit": "mm",
+          "text": {
+            "tr": "300 mm",
+            "en": "300 mm"
+          },
+          "raw": "Max Printing Width : 300mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "≤ 300 mm",
+          "unit": "mm",
+          "text": {
+            "tr": "Azami baskı boyutu 300 mm'ye kadar",
+            "en": "Max print size up to 300 mm"
+          },
+          "raw": "Max Print Size: ≤ 300 mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2 × F1080 (i1600 / i3200 optional)",
+          "unit": null,
+          "text": {
+            "tr": "2 adet F1080 baskı kafası; i1600 veya i3200 opsiyonel",
+            "en": "2 × F1080 print heads; i1600 or i3200 optional"
+          },
+          "raw": "Print Head: 2*F1080/i1600/ i3200 Print Heads Optional",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson F1080",
+          "options": "i1600 / i3200 print heads optional"
+        },
+        "colors": {
+          "value": "CMYKLcLm+W / CMYK + W",
+          "unit": null,
+          "text": {
+            "tr": "CMYK+Lc+Lm+W veya CMYK+W",
+            "en": "CMYK+Lc+Lm+W or CMYK+W"
+          },
+          "raw": "Colors : CMYKLcLm+W / CMYK + W",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Pigment Transfer Ink",
+          "unit": null,
+          "text": {
+            "tr": "Pigment transfer mürekkebi",
+            "en": "Pigment transfer ink"
+          },
+          "raw": "Printing Ink : Pigment Transfer Ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No speed or resolution printed."
+      ],
+      "slug": "a3-dtf-max",
+      "variant": null,
+      "image": {
+        "web": "images/a3-dtf-max.webp",
+        "width": 301,
+        "height": 233,
+        "transparent": false,
+        "original": "images/originals/a3-dtf-max/AIN_SERIES_PRINTER_p7_obj182.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "A3 (30cm) DTF MAX — DTF (Film Transfer)",
+          "en": "A3 (30cm) DTF MAX — DTF (Film Transfer)"
+        }
+      }
+    },
+    {
+      "id": "a301dtf",
+      "brand": "Ainkjet",
+      "model": "A301DTF",
+      "family": "dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A compact DTF printer with one F1080 head, 300 mm printing width, CMYK plus white on water-based ink.",
+        "tr": "Tek F1080 kafalı, 300 mm baskı genişlikli kompakt DTF yazıcı. CMYK artı beyaz, su bazlı mürekkep."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 300,
+          "unit": "mm",
+          "text": {
+            "tr": "300 mm",
+            "en": "300 mm"
+          },
+          "raw": "Max Printing Width : 300mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": {
+          "value": "≤ 300 mm",
+          "unit": "mm",
+          "text": {
+            "tr": "Azami baskı boyutu 300 mm'ye kadar",
+            "en": "Max print size up to 300 mm"
+          },
+          "raw": "Max Print Size: ≤ 300 mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "1 × Epson F1080",
+          "unit": null,
+          "text": {
+            "tr": "1 adet Epson F1080 baskı kafası",
+            "en": "1 × Epson F1080 print heads"
+          },
+          "raw": "Print Head: 1*F1080 Print Head",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": 1,
+          "model": "Epson F1080",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK + W",
+          "unit": null,
+          "text": {
+            "tr": "CMYK + W",
+            "en": "CMYK + W"
+          },
+          "raw": "Colors : CMYK + W",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Water-based ink",
+          "unit": null,
+          "text": {
+            "tr": "Su bazlı mürekkep",
+            "en": "Water-based ink"
+          },
+          "raw": "Printing Ink : Water-based ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": {
+        "en": "The machine front in the photo reads \"A3-301DTF\"; the heading reads \"A301DTF\".",
+        "tr": "Fotoğraftaki makinenin önünde \"A3-301DTF\" yazıyor, başlıkta \"A301DTF\"."
+      },
+      "openQuestions": [
+        "Model name differs between heading (A301DTF) and the machine front in the photo (A3-301DTF). Heading used.",
+        "No speed or resolution printed."
+      ],
+      "slug": "a301dtf",
+      "variant": null,
+      "image": {
+        "web": "images/a301dtf.webp",
+        "width": 394,
+        "height": 192,
+        "transparent": false,
+        "original": "images/originals/a301dtf/AIN_SERIES_PRINTER_p7_obj178.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "A301DTF — DTF (Film Transfer)",
+          "en": "A301DTF — DTF (Film Transfer)"
+        }
+      }
+    },
+    {
+      "id": "aj-606-max",
+      "brand": "Ainkjet",
+      "model": "AJ-606 MAX",
+      "family": "dtf",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A T-shirt digital heat-transfer (DTF) system with a 600 mm maximum print width, available with 2 to 6 Epson i3200-A1 heads. Pigment transfer ink; the catalogue advertises 8 colours plus white.",
+        "tr": "Azami baskı genişliği 600 mm olan tişört ısı transfer (DTF) sistemi; 2 ile 6 arası Epson i3200-A1 kafayla sunuluyor. Pigment transfer mürekkebi kullanır; katalog 8 renk artı beyaz belirtiyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 600,
+          "unit": "mm",
+          "text": {
+            "tr": "600 mm",
+            "en": "600 mm"
+          },
+          "raw": "Max Printing Width : 600mm",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2/3/4/5/6 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "2, 3, 4, 5 veya 6 adet Epson I3200-A1 kafa; I3200(8)-A1HD + I3200-A1 kombinasyonu da yazıyor",
+            "en": "2, 3, 4, 5 or 6 Epson I3200-A1 heads; also lists I3200(8)-A1HD + I3200-A1"
+          },
+          "raw": "T-shirt Digital Heat Transfer System (2/3/4/5/6 i3200-A1); EPSON i3200(8)-A1HD + I3200-A1",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false,
+          "count": null,
+          "model": "Epson I3200-A1",
+          "options": "2/3/4/5/6 heads; I3200(8)-A1HD + I3200-A1"
+        },
+        "colors": {
+          "value": "NEW 8 Colors Printing + W (13 colors optional)",
+          "unit": null,
+          "text": {
+            "tr": "İki adet 8 renk + beyaz set: CMYK Fy Fm Fo Fg W ve CMYK Lc Lm Fy Fm W; 13 renk opsiyonel, daha fazla özel renk mümkün",
+            "en": "Two 8-colour + white sets: CMYK Fy Fm Fo Fg W, and CMYK Lc Lm Fy Fm W; 13 colours optional, more spot colours available"
+          },
+          "raw": "NEW 8 Colors Printing + W; 13 Colors Optional. More Spot Colors Available",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Pigment Transfer Ink",
+          "unit": null,
+          "text": {
+            "tr": "Pigment transfer mürekkebi",
+            "en": "Pigment transfer ink"
+          },
+          "raw": "Printing Ink : Pigment Transfer Ink",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "control-board",
+          "label": {
+            "tr": "Kontrol kartı",
+            "en": "Control board"
+          },
+          "text": {
+            "tr": "Kontrol kartı: Hoson",
+            "en": "Control board: Hoson"
+          },
+          "raw": "Board : Hoson Board",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 7
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            7
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Head count is a range (2 to 6), not a fixed value.",
+        "tr": "Kafa sayısı sabit değil, 2 ile 6 arası bir aralık."
+      },
+      "openQuestions": [
+        "No speed or resolution printed for AJ-606 MAX.",
+        "Subtitle lists \"i3200-A1\" 2/3/4/5/6 heads, while the colour line lists \"EPSON i3200(8)-A1HD + I3200-A1\"; the catalogue does not say which head set goes with which colour set."
+      ],
+      "slug": "aj-606-max",
+      "variant": null,
+      "image": {
+        "web": "images/aj-606-max.webp",
+        "width": 698,
+        "height": 427,
+        "transparent": false,
+        "original": "images/originals/aj-606-max/AIN_SERIES_PRINTER_p7_obj180.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 7
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-606 MAX — DTF (Film Transfer)",
+          "en": "AJ-606 MAX — DTF (Film Transfer)"
+        }
+      }
+    }
+  ]
+}

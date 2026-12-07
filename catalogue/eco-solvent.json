@@ -1,0 +1,1986 @@
+{
+  "family": {
+    "id": "eco-solvent",
+    "label": {
+      "tr": "Eko Solvent",
+      "en": "Eco-Solvent"
+    }
+  },
+  "products": [
+    {
+      "id": "a-3202s",
+      "brand": "Ainkjet",
+      "model": "A-3202S",
+      "family": "eco-solvent",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m eko solvent baskı makinesi, 2 Epson I3200-E1 kafalı. CMYK basar; 3.250 mm genişliğe ve 1,5 mm kalınlığa kadar medya alır.",
+        "en": "A 3.2 m eco-solvent printer with 2 Epson I3200-E1 heads. It prints CMYK on media up to 3,250 mm wide and 1.5 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, özel araç sticker'ları, arka plan duvar bezi, etiket, reklam tabelaları, metro ve AVM reklam panoları (broşürdeki uygulama listesi).",
+        "en": "Light box posters, customized car stickers, background wall cloth, labels, advertising signs, subway and shopping mall advertising signs (the sheet's applications list).",
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Özel araç sticker'ları",
+          "Arka plan duvar bezi",
+          "Etiket baskısı",
+          "Reklam tabelaları",
+          "Metro reklamları",
+          "AVM reklam tabelaları"
+        ],
+        "en": [
+          "Light box posters",
+          "Customized car stickers",
+          "Background wall cloth",
+          "Label printing",
+          "Advertising sign",
+          "Subway advertising",
+          "Shopping mall advertising signs"
+        ],
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3.200 mm baskı genişliği",
+            "en": "3,200 mm print width"
+          },
+          "raw": "126 in.(3200 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 3250,
+          "unit": "mm",
+          "text": {
+            "tr": "3.250 mm medya genişliği",
+            "en": "3,250 mm media width"
+          },
+          "raw": "128 in.(3250 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "2/4*I3200-E1 Print Heads",
+          "unit": null,
+          "text": {
+            "tr": "2 adet Epson I3200-E1 kafa (tabloda '2/4' olarak model sırasıyla verilmiş)",
+            "en": "2 Epson I3200-E1 heads (the table lists '2/4' in model order)"
+          },
+          "raw": "2/4*I3200-E1 Print Heads",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-E1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Eco Solvent Ink",
+          "unit": null,
+          "text": {
+            "tr": "Eko solvent mürekkep",
+            "en": "Eco solvent ink"
+          },
+          "raw": "Eco Solvent Ink",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş, 1,5 L tank)",
+            "en": "4*4 CISS (220 ml ink cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater & infrared dryer & fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0 / LAN",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0 / LAN",
+            "en": "USB 3.0 / LAN"
+          },
+          "raw": "USB 3.0 / LAN",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "4580 x 970 x 1580 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "4580 (G) x 970 (D) x 1580 (Y) mm (ayaklı)",
+            "en": "4580 (W) x 970 (D) x 1580 (H) mm (with stand)"
+          },
+          "raw": "180(W)x38(D)x62(H) in. ( 4580(W)x970(D)x1580(H) mm )",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 1000,
+          "unit": "kg",
+          "text": {
+            "tr": "1.000 kg (ayaklı)",
+            "en": "1,000 kg (with stand)"
+          },
+          "raw": "2204 lb. (1000 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "4940 x 1130 x 1810 mm; 1150 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 4940 x 1130 x 1810 mm; 1.150 kg",
+            "en": "Package 4940 x 1130 x 1810 mm; 1,150 kg"
+          },
+          "raw": "194(W)x44(D)x71(H) in. ( 4940(W)x1130(D)x1810(H) mm ); 2535 lb. (1150 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "servo-motor",
+          "label": {
+            "tr": "Yüksek hızlı DC servo motor",
+            "en": "High speed DC servo motor"
+          },
+          "text": {
+            "tr": "Yüksek hızlı DC servo motor kullanılıyor.",
+            "en": "Uses a high speed DC servo motor."
+          },
+          "raw": "High speed DC servo motor",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK sessiz hassas ray",
+            "en": "THK high-precision mute rail"
+          },
+          "text": {
+            "tr": "THK hassas sessiz ray.",
+            "en": "THK high-precision mute rail."
+          },
+          "raw": "THK high precision mute rail",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drag-chain",
+          "label": {
+            "tr": "Sessiz enerji zinciri",
+            "en": "Mute drag chain"
+          },
+          "text": {
+            "tr": "Sessiz çalışma için sessiz enerji zinciri.",
+            "en": "Mute drag chain for a quiet working environment."
+          },
+          "raw": "Mute drag chain, quite working environment guaranteed",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "capping-station",
+          "label": {
+            "tr": "Otomatik inip kalkan kapatma istasyonu",
+            "en": "Automatic up-and-down capping station"
+          },
+          "text": {
+            "tr": "Baskı kafalarını koruyan otomatik yukarı-aşağı hareketli kapatma istasyonu.",
+            "en": "Automatic up-and-down capping station protects the print heads."
+          },
+          "raw": "Automatic up-and-down capping station, protects the print head more effectively",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drying",
+          "label": {
+            "tr": "Çift entegre IR ve soğutma fanı",
+            "en": "Dual integrated IR & cooling fan"
+          },
+          "text": {
+            "tr": "Yüksek hızlı baskının kurutma ihtiyacı için çift entegre kızılötesi ve soğutma fanı.",
+            "en": "Dual integrated IR and cooling fan system for the drying needs of high-speed printing."
+          },
+          "raw": "Dual integrated IR & cooling fan system,meet the drying needs of high-speed printing.",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "carriage-heating",
+          "label": {
+            "tr": "Taşıyıcı alt ısıtması",
+            "en": "Carriage bottom heating"
+          },
+          "text": {
+            "tr": "Taşıyıcının alt ısıtması artırılmış.",
+            "en": "Bottom heating of the carriage is increased."
+          },
+          "raw": "Increase the bottom heating of the carriage which can improve printing stability",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üç kademeli ayarlanabilir baskı silindiri",
+            "en": "Three-stage adjustable pinch roller"
+          },
+          "text": {
+            "tr": "Bağımsız ayarlanabilir üç kademeli baskı silindiri.",
+            "en": "Independently adjustable three-stage pinch roller."
+          },
+          "raw": "New independently adjustable three-stage pinch roller brings more stable feeding precision.",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Broşür yalnızca A-3202S ve A-3204S'i gösteriyor; dosya adındaki 3203 için sayfada karşılık yok.",
+        "en": "The sheet shows only A-3202S and A-3204S; the 3203 in the file name has no counterpart on the pages."
+      },
+      "openQuestions": [
+        "File name says 3202 / 3203 / 3204S but the sheet covers A-3202S/3204S only; there is no A-3203S record.",
+        "Dimensions, weight and packing are printed once for both models and copied to each.",
+        "Speeds (100 / 85 / 70 m2/h) are printed under 'A-3204S (CMYK)' and the cover says 'Four I3200-E1 Print Heads Speed'; none is printed for the two-head A-3202S, so none is given.",
+        "p2 bullets under 'Epson Authorized i3200-E1 Heads' mention 'high-quality UV ink' and 'replacing some high-end eco solvent', which looks pasted from the UV sheet; not used."
+      ],
+      "slug": "a-3202s",
+      "variant": null,
+      "image": {
+        "web": "images/a-3202s.webp",
+        "width": 1600,
+        "height": 639,
+        "transparent": true,
+        "original": "images/originals/a-3202s/AIN-3202_3203_3204S__p1_obj102.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "a-3204s"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-3202S — Eko Solvent",
+          "en": "A-3202S — Eco-Solvent"
+        }
+      }
+    },
+    {
+      "id": "a-3204s",
+      "brand": "Ainkjet",
+      "model": "A-3204S",
+      "family": "eco-solvent",
+      "scope": "primary",
+      "summary": {
+        "tr": "3,2 m eko solvent baskı makinesi, 4 Epson I3200-E1 kafalı. CMYK basar; 3.250 mm genişliğe ve 1,5 mm kalınlığa kadar medya alır.",
+        "en": "A 3.2 m eco-solvent printer with 4 Epson I3200-E1 heads. It prints CMYK on media up to 3,250 mm wide and 1.5 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, özel araç sticker'ları, arka plan duvar bezi, etiket, reklam tabelaları, metro ve AVM reklam panoları (broşürdeki uygulama listesi).",
+        "en": "Light box posters, customized car stickers, background wall cloth, labels, advertising signs, subway and shopping mall advertising signs (the sheet's applications list).",
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Özel araç sticker'ları",
+          "Arka plan duvar bezi",
+          "Etiket baskısı",
+          "Reklam tabelaları",
+          "Metro reklamları",
+          "AVM reklam tabelaları"
+        ],
+        "en": [
+          "Light box posters",
+          "Customized car stickers",
+          "Background wall cloth",
+          "Label printing",
+          "Advertising sign",
+          "Subway advertising",
+          "Shopping mall advertising signs"
+        ],
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3.200 mm baskı genişliği",
+            "en": "3,200 mm print width"
+          },
+          "raw": "126 in.(3200 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 3250,
+          "unit": "mm",
+          "text": {
+            "tr": "3.250 mm medya genişliği",
+            "en": "3,250 mm media width"
+          },
+          "raw": "128 in.(3250 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "2/4*I3200-E1 Print Heads",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-E1 kafa (tabloda '2/4' olarak model sırasıyla verilmiş)",
+            "en": "4 Epson I3200-E1 heads (the table lists '2/4' in model order)"
+          },
+          "raw": "2/4*I3200-E1 Print Heads",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-E1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Eco Solvent Ink",
+          "unit": null,
+          "text": {
+            "tr": "Eko solvent mürekkep",
+            "en": "Eco solvent ink"
+          },
+          "raw": "Eco Solvent Ink",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş, 1,5 L tank)",
+            "en": "4*4 CISS (220 ml ink cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater & infrared dryer & fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0 / LAN",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0 / LAN",
+            "en": "USB 3.0 / LAN"
+          },
+          "raw": "USB 3.0 / LAN",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "4580 x 970 x 1580 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "4580 (G) x 970 (D) x 1580 (Y) mm (ayaklı)",
+            "en": "4580 (W) x 970 (D) x 1580 (H) mm (with stand)"
+          },
+          "raw": "180(W)x38(D)x62(H) in. ( 4580(W)x970(D)x1580(H) mm )",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 1000,
+          "unit": "kg",
+          "text": {
+            "tr": "1.000 kg (ayaklı)",
+            "en": "1,000 kg (with stand)"
+          },
+          "raw": "2204 lb. (1000 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "4940 x 1130 x 1810 mm; 1150 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 4940 x 1130 x 1810 mm; 1.150 kg",
+            "en": "Package 4940 x 1130 x 1810 mm; 1,150 kg"
+          },
+          "raw": "194(W)x44(D)x71(H) in. ( 4940(W)x1130(D)x1810(H) mm ); 2535 lb. (1150 kg)",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "360x2400 dpi",
+          "value": 100,
+          "unit": "m2/h",
+          "raw": "4pass（360*2400dpi） 100 sqm/h",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 85,
+          "unit": "m2/h",
+          "raw": "6pass（720*1800dpi） 85 sqm/h",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş",
+            "en": "8 pass"
+          },
+          "colors": "CMYK",
+          "passes": 8,
+          "resolution": "720x2400 dpi",
+          "value": 70,
+          "unit": "m2/h",
+          "raw": "8pass 720*2400dpi 70 sqm/h",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "servo-motor",
+          "label": {
+            "tr": "Yüksek hızlı DC servo motor",
+            "en": "High speed DC servo motor"
+          },
+          "text": {
+            "tr": "Yüksek hızlı DC servo motor kullanılıyor.",
+            "en": "Uses a high speed DC servo motor."
+          },
+          "raw": "High speed DC servo motor",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK sessiz hassas ray",
+            "en": "THK high-precision mute rail"
+          },
+          "text": {
+            "tr": "THK hassas sessiz ray.",
+            "en": "THK high-precision mute rail."
+          },
+          "raw": "THK high precision mute rail",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drag-chain",
+          "label": {
+            "tr": "Sessiz enerji zinciri",
+            "en": "Mute drag chain"
+          },
+          "text": {
+            "tr": "Sessiz çalışma için sessiz enerji zinciri.",
+            "en": "Mute drag chain for a quiet working environment."
+          },
+          "raw": "Mute drag chain, quite working environment guaranteed",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "capping-station",
+          "label": {
+            "tr": "Otomatik inip kalkan kapatma istasyonu",
+            "en": "Automatic up-and-down capping station"
+          },
+          "text": {
+            "tr": "Baskı kafalarını koruyan otomatik yukarı-aşağı hareketli kapatma istasyonu.",
+            "en": "Automatic up-and-down capping station protects the print heads."
+          },
+          "raw": "Automatic up-and-down capping station, protects the print head more effectively",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drying",
+          "label": {
+            "tr": "Çift entegre IR ve soğutma fanı",
+            "en": "Dual integrated IR & cooling fan"
+          },
+          "text": {
+            "tr": "Yüksek hızlı baskının kurutma ihtiyacı için çift entegre kızılötesi ve soğutma fanı.",
+            "en": "Dual integrated IR and cooling fan system for the drying needs of high-speed printing."
+          },
+          "raw": "Dual integrated IR & cooling fan system,meet the drying needs of high-speed printing.",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "carriage-heating",
+          "label": {
+            "tr": "Taşıyıcı alt ısıtması",
+            "en": "Carriage bottom heating"
+          },
+          "text": {
+            "tr": "Taşıyıcının alt ısıtması artırılmış.",
+            "en": "Bottom heating of the carriage is increased."
+          },
+          "raw": "Increase the bottom heating of the carriage which can improve printing stability",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üç kademeli ayarlanabilir baskı silindiri",
+            "en": "Three-stage adjustable pinch roller"
+          },
+          "text": {
+            "tr": "Bağımsız ayarlanabilir üç kademeli baskı silindiri.",
+            "en": "Independently adjustable three-stage pinch roller."
+          },
+          "raw": "New independently adjustable three-stage pinch roller brings more stable feeding precision.",
+          "source": {
+            "file": "AIN-3202 3203 3204S .pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Broşür yalnızca A-3202S ve A-3204S'i gösteriyor; dosya adındaki 3203 için sayfada karşılık yok.",
+        "en": "The sheet shows only A-3202S and A-3204S; the 3203 in the file name has no counterpart on the pages."
+      },
+      "openQuestions": [
+        "File name says 3202 / 3203 / 3204S but the sheet covers A-3202S/3204S only; there is no A-3203S record.",
+        "Dimensions, weight and packing are printed once for both models and copied to each.",
+        "Speed bars print '100m sqm/h', '85m sqm/h', '70m sqm/h' (stray 'm'); the spec table prints 100 / 85 / 70 sqm/h, which is used.",
+        "p2 bullets under 'Epson Authorized i3200-E1 Heads' mention 'high-quality UV ink' and 'replacing some high-end eco solvent', which looks pasted from the UV sheet; not used."
+      ],
+      "slug": "a-3204s",
+      "variant": null,
+      "image": {
+        "web": "images/a-3204s.webp",
+        "width": 1600,
+        "height": 639,
+        "transparent": true,
+        "original": "images/originals/a-3202s/AIN-3202_3203_3204S__p1_obj102.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN-3202 3203 3204S .pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "a-3202s"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "A-3204S — Eko Solvent",
+          "en": "A-3204S — Eco-Solvent"
+        }
+      }
+    },
+    {
+      "id": "aj-1602s",
+      "brand": "Ainkjet",
+      "model": "AJ-1602S",
+      "family": "eco-solvent",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,6 m eko solvent baskı makinesi, iki Epson I3200 kafalı. CMYK basar (8 renk seçeneği de yazılı); 1.620 mm genişliğe kadar medya alır.",
+        "en": "A 1.6 m eco-solvent printer with two Epson I3200 heads. It prints CMYK (an 8-colour set is also listed) on media up to 1,620 mm wide."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, özel araç sticker'ları, arka plan duvar bezi, etiket, reklam tabelaları, metro ve AVM reklam panoları; kapalı mekân ve uzun süreli dış mekân baskıları (broşürdeki uygulama metni).",
+        "en": "Light box posters, customized car stickers, background wall cloth, labels, advertising signs, subway and shopping mall advertising; indoor prints and long-term outdoor signs (the sheet's applications text).",
+        "source": {
+          "file": "AJ-1602S(1)(1)(1).pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Özel araç sticker'ları",
+          "Arka plan duvar bezi",
+          "Etiket baskısı",
+          "Reklam tabelaları",
+          "Metro reklamları",
+          "AVM reklam tabelaları"
+        ],
+        "en": [
+          "Light box posters",
+          "Customized car stickers",
+          "Background wall cloth",
+          "Label printing",
+          "Advertising sign",
+          "Subway advertising",
+          "Shopping mall advertising signs"
+        ],
+        "source": {
+          "file": "AJ-1602S(1)(1)(1).pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1600,
+          "unit": "mm",
+          "text": {
+            "tr": "1.600 mm baskı genişliği",
+            "en": "1,600 mm print width"
+          },
+          "raw": "63 in.(1600 mm)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1620,
+          "unit": "mm",
+          "text": {
+            "tr": "1.620 mm medya genişliği",
+            "en": "1,620 mm media width"
+          },
+          "raw": "63.8 in.(1620 mm)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1.5 mm)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Dual I3200 Print Heads",
+          "unit": null,
+          "text": {
+            "tr": "İki adet I3200 baskı kafası (kapakta 'I3200-E1' olarak geçiyor)",
+            "en": "Two I3200 print heads (the cover names them I3200-E1)"
+          },
+          "raw": "Dual I3200 Print Heads",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-E1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYKLcLmLkLLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK / CMYKLcLmLkLLK",
+            "en": "CMYK / CMYKLcLmLkLLK"
+          },
+          "raw": "CMYK / CMYKLcLmLkLLK",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Eco Solvent Ink",
+          "unit": null,
+          "text": {
+            "tr": "Eko solvent mürekkep",
+            "en": "Eco solvent ink"
+          },
+          "raw": "Eco Solvent Ink",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş, 1,5 L tank)",
+            "en": "4*4 CISS (220 ml ink cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater & infrared dryer & fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0",
+            "en": "USB 3.0"
+          },
+          "raw": "USB 3.0",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] (68 °F[20 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2800 x 750 x 1550 mm (W x D x H, with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "2800 (G) x 750 (D) x 1550 (Y) mm (ayaklı)",
+            "en": "2800 (W) x 750 (D) x 1550 (H) mm (with stand)"
+          },
+          "raw": "108(W)x 30(D)x61(H) in. (2800(W)x750(D)x1550(H) mm )",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 280,
+          "unit": "kg",
+          "text": {
+            "tr": "280 kg (ayaklı)",
+            "en": "280 kg (with stand)"
+          },
+          "raw": "280 kg",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "2900 x 760 x 760 mm; 300 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 2900 x 760 x 760 mm; 300 kg",
+            "en": "Package 2900 x 760 x 760 mm; 300 kg"
+          },
+          "raw": "114(W)x30(D)x30(H) in. 2900(W)*760(D)*760mm(H)mm; Package Weight 300 kg",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 40,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi): 40sqm/h",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 27,
+          "unit": "m2/h",
+          "raw": "6pass(720x1800dpi): 27 sqm/h",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "THK sessiz hassas ray",
+            "en": "THK high-precision mute rail"
+          },
+          "text": {
+            "tr": "THK hassas sessiz ray.",
+            "en": "THK high-precision mute rail."
+          },
+          "raw": "THK high-precision mute rail.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pinch-roller",
+          "label": {
+            "tr": "Üçlü grup baskı silindiri",
+            "en": "Three-in-group pinch roller"
+          },
+          "text": {
+            "tr": "Yeni baskı silindiri yapısı besleme hassasiyetini artırıyor.",
+            "en": "New pinch roller structure of three in group gives more stable feeding precision."
+          },
+          "raw": "New pinch roller structure of three in group brings more stable feeding precision.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "servo-motor",
+          "label": {
+            "tr": "DC servo motor",
+            "en": "DC servo motor"
+          },
+          "text": {
+            "tr": "Kararlı ve uzun ömürlü kaliteli DC servo motor.",
+            "en": "High quality DC servo motor with good stability and long life."
+          },
+          "raw": "High quality DC servo motor with good stability and long life.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "tensioning",
+          "label": {
+            "tr": "Gerdirme kasnak sistemi",
+            "en": "Tensioning pulley system"
+          },
+          "text": {
+            "tr": "Yüksek hassasiyetli, kararlı gerdirme kasnak sistemi.",
+            "en": "High-precision, high-stability tensioning pulley system."
+          },
+          "raw": "High-precision and high-stability tensioning pulley system.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "cleaning",
+          "label": {
+            "tr": "Otomatik temizleme ünitesi",
+            "en": "Automatic cleaning assembly"
+          },
+          "text": {
+            "tr": "Tek yönlü valf mürekkep beslemesinin kararlılığını artırıyor; nemlendirmeli temizleme kafa temizliğini kararlı tutuyor.",
+            "en": "A single-way valve adds ink supply stability; the moisturizing cleaning assembly keeps head cleaning stable."
+          },
+          "raw": "The automatic cleaning assembly adds a single-way valve to increase the stability of the ink supply.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "drying",
+          "label": {
+            "tr": "Kızılötesi ısıtıcı, soğutma fanı, LCD sıcaklık paneli",
+            "en": "Infrared heater, cooling fan, LCD temperature panel"
+          },
+          "text": {
+            "tr": "Kurutma sıcaklığı LCD panelden kontrol ediliyor.",
+            "en": "Drying temperature is controlled from an LCD panel."
+          },
+          "raw": "Infrared heater+cooling fan+LCD temperature control panel, more precise control of the drying temperature.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "Baskı kafaları, USB kablo, medya kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "Print heads, USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "Print Heads, USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc.",
+          "source": {
+            "file": "AJ-1602S(1)(1)(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1602S(1)(1)(1).pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kapaktaki hız notu '1.8m Dual I3200' diyor, oysa makine 1,6 m (1.600 mm baskı genişliği).",
+        "en": "The cover speed note says '1.8m Dual I3200' although the machine is 1.6 m (1,600 mm print width)."
+      },
+      "openQuestions": [
+        "Cover speed header reads '1.8m Dual I3200 Print Heads Speed' but the spec table gives 1600 mm print width; likely a copy-paste from a 1.8 m sheet.",
+        "Head model: spec table says 'Dual I3200', cover says 'With 2 i3200-E1 Heads'; E1 taken from the cover.",
+        "Colour line 'CMYKLcLmLkLLK' printed as is (8-colour option); the cover shows only CMYK dots."
+      ],
+      "slug": "aj-1602s",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1602s.webp",
+        "width": 1390,
+        "height": 858,
+        "transparent": true,
+        "original": "images/originals/aj-1602s/AJ-1602S_1_1_1__p1_obj48.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1602S(1)(1)(1).pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1602S — Eko Solvent",
+          "en": "AJ-1602S — Eco-Solvent"
+        }
+      }
+    },
+    {
+      "id": "aj-1902s",
+      "brand": "Ainkjet",
+      "model": "AJ-1902S",
+      "family": "eco-solvent",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,9 m eko solvent baskı makinesi, iki Epson I3200-E1 kafalı. Dört renk (CMYK) basar; 1.920 mm genişliğe ve 1,5 mm kalınlığa kadar medya alır.",
+        "en": "A 1.9 m eco-solvent printer with two Epson I3200-E1 heads. It prints four colours (CMYK) on media up to 1,920 mm wide and 1.5 mm thick."
+      },
+      "printsOn": {
+        "tr": "Işıklı kutu posterleri, özel araç sticker'ları, arka plan duvar bezi, etiket, reklam tabelaları, metro ve AVM reklam panoları; kapalı mekân ve uzun süreli dış mekân baskıları (broşürdeki uygulama metni).",
+        "en": "Light box posters, customized car stickers, background wall cloth, labels, advertising signs, subway and shopping mall advertising; indoor prints and long-term outdoor signs (the sheet's applications text).",
+        "source": {
+          "file": "AJ-1902S.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Işıklı kutu posterleri",
+          "Özel araç sticker'ları",
+          "Arka plan duvar bezi",
+          "Etiket baskısı",
+          "Reklam tabelaları",
+          "Metro reklamları",
+          "AVM reklam tabelaları"
+        ],
+        "en": [
+          "Light box posters",
+          "Customized car stickers",
+          "Background wall cloth",
+          "Label printing",
+          "Advertising sign",
+          "Subway advertising",
+          "Shopping mall advertising signs"
+        ],
+        "source": {
+          "file": "AJ-1902S.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1.900 mm baskı genişliği",
+            "en": "1,900 mm print width"
+          },
+          "raw": "74.8 in. (1900mm)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1920,
+          "unit": "mm",
+          "text": {
+            "tr": "1.920 mm medya genişliği",
+            "en": "1,920 mm media width"
+          },
+          "raw": "75.5 in.(1920mm)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1.5,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1,5 mm kalınlık",
+            "en": "Maximum 1.5 mm thick"
+          },
+          "raw": "Maximum 59 mil(1 .5mm)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "En fazla 80 kg medya ağırlığı",
+            "en": "80 kg media weight"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Dual I3200-E1 Print Heads",
+          "unit": null,
+          "text": {
+            "tr": "İki adet I3200-E1 baskı kafası",
+            "en": "Two I3200-E1 print heads"
+          },
+          "raw": "Dual I3200-E1 Print Heads",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-E1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "4 renk: camgöbeği, macenta, sarı, siyah",
+            "en": "4 colors (cyan, magenta, yellow, black)"
+          },
+          "raw": "4 colors (Cyan, Magenta, Yellow, Black)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Eco Solvent Ink",
+          "unit": null,
+          "text": {
+            "tr": "Eko solvent mürekkep",
+            "en": "Eco solvent ink"
+          },
+          "raw": "Eco Solvent Ink",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş, 1,5 L tank)",
+            "en": "4*4 CISS (220 ml ink cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 2400,
+          "unit": "dpi",
+          "text": {
+            "tr": "En yüksek 2400 dpi",
+            "en": "Maximum 2400 dpi"
+          },
+          "raw": "Maximum 2400 dpi",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater & infrared dryer & fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "Ethernet Interface",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet arayüzü",
+            "en": "Ethernet interface"
+          },
+          "raw": "Ethernet Interface",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "7500 W; AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "Güç 7500 W; besleme AC 220 V ± %10, 50/60 Hz",
+            "en": "Power 7500 W; supply AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "Power 7500W; Power Supply AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 °C, 35-80% RH; power off: 5-40 °C, 20-80% RH (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 °F to 90 °F [15 °C to 32 °C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 °F to 104 °F [5 °C to 40 °C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3130 x 1680 x 930 mm (with stand)",
+          "unit": "mm",
+          "text": {
+            "tr": "3130 x 1680 x 930 mm (ayaklı)",
+            "en": "3130 x 1680 x 930 mm (with stand)"
+          },
+          "raw": "3130*1680*930(mm)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 340,
+          "unit": "kg",
+          "text": {
+            "tr": "340 kg (ayaklı)",
+            "en": "340 kg (with stand)"
+          },
+          "raw": "750 lb. (340 kg)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3950 x 850 x 1100 mm; 439.5 kg",
+          "unit": "mm",
+          "text": {
+            "tr": "Ambalaj 3950 x 850 x 1100 mm; 439,5 kg",
+            "en": "Package 3950 x 850 x 1100 mm; 439.5 kg"
+          },
+          "raw": "Package Dimensions 3950*850*1100(mm); Package Weight 969 lb. (439.5 kg)",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 45,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi): 45 sqm/h",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 29,
+          "unit": "m2/h",
+          "raw": "6pass(720x1800dpi): 29 sqm/h",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "aluminium-beam",
+          "label": {
+            "tr": "Alüminyum ana kiriş",
+            "en": "Aluminium main beam"
+          },
+          "text": {
+            "tr": "Çelik yapının yerine alüminyum profil ana kiriş.",
+            "en": "An aluminium profile main beam replaces the original steel structure."
+          },
+          "raw": "The aluminum profile main beam is used to replace the original steel structure",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "xy-drive",
+          "label": {
+            "tr": "X, Y ekseni aktarma yapısı",
+            "en": "X, Y axis transmission"
+          },
+          "text": {
+            "tr": "Daha kararlı hareket için yenilenmiş X, Y ekseni aktarımı.",
+            "en": "Upgraded X, Y axis transmission for steadier movement."
+          },
+          "raw": "X, Y axis motion transmission structure upgraded to provide more stable movement",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "platform",
+          "label": {
+            "tr": "Genişletilmiş baskı platformu",
+            "en": "Widened printing platform"
+          },
+          "text": {
+            "tr": "Baskı alanı kağıt tutma yuvalarının arasında kalıyor.",
+            "en": "The printing area sits between the paper pressing slots."
+          },
+          "raw": "The printing platform is widened to ensure that the printing area is between the paper pressing slots",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "flash-spray",
+          "label": {
+            "tr": "Flash püskürtme yuvası",
+            "en": "Flash spray slot"
+          },
+          "text": {
+            "tr": "Baskı hızını ve doğruluğunu artırmak için eklenmiş.",
+            "en": "Added to improve printing speed and accuracy."
+          },
+          "raw": "Added flash spray slot structure to better improve printing speed and accuracy.",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep fıçısı alarmı",
+            "en": "Waste ink barrel alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep fıçısı için alarm sistemi var.",
+            "en": "A waste ink barrel alarm system is fitted."
+          },
+          "raw": "Added a waste ink barrel alarm system",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Taze hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltıyor.",
+            "en": "Reduces dust and ink mist in the printing chamber."
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1902S.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1902S.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "Spec table lists 'Power 7500W' on its own row besides 'Power Supply AC 220V'; kept both in the power field as printed (the 1902UV sheet has no such row).",
+        "Cover note labels the speed bars '1.9m Dual I3200 Print Heads Speed' and the 4-pass 45 / 6-pass 29 m2/h match the table."
+      ],
+      "slug": "aj-1902s",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1902s.webp",
+        "width": 1513,
+        "height": 837,
+        "transparent": true,
+        "original": "images/originals/aj-1902s/AJ-1902S_p1_obj48.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AJ-1902S.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1902S — Eko Solvent",
+          "en": "AJ-1902S — Eco-Solvent"
+        }
+      }
+    },
+    {
+      "id": "aj-1904s",
+      "brand": "Ainkjet",
+      "model": "AJ-1904S",
+      "family": "eco-solvent",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m eco-solvent printer with 4 Epson i3200-E1 heads. 89 sqm/h in CMYK at 4 passes and 720x1200 dpi; 8-colour sets are listed as options.",
+        "tr": "4 adet Epson i3200-E1 kafalı 1,9 m eko solvent yazıcı. CMYK, 4 geçiş, 720x1200 dpi modunda 89 m²/saat. 8 renk setleri opsiyon olarak yazılmış."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Eco Solvent Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Epson I3200-E1",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-E1 baskı kafası",
+            "en": "4 × Epson I3200-E1 print heads"
+          },
+          "raw": "4*Epson i3200-E1",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-E1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYKRGBO / CMYKLcLmLkLLk",
+          "unit": null,
+          "text": {
+            "tr": "CMYK, CMYK+RGBO veya CMYK+Lc+Lm+Lk+LLk",
+            "en": "CMYK, CMYK+RGBO, or CMYK+Lc+Lm+Lk+LLk"
+          },
+          "raw": "CMYK / CMYKRGBO / CMYKLcLmLkLLk",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, CMYK",
+            "en": "4-pass, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 89,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi ):89 sqm/h(CMYK)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      ],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"1.9m\" is the class label."
+      ],
+      "slug": "aj-1904s",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904s.webp",
+        "width": 405,
+        "height": 228,
+        "transparent": false,
+        "original": "images/originals/aj-1904s/AIN_SERIES_PRINTER_p9_obj315.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 9
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1904S — Eko Solvent",
+          "en": "AJ-1904S — Eco-Solvent"
+        }
+      }
+    }
+  ]
+}

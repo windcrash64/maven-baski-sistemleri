@@ -1,0 +1,101 @@
+{
+  "order": [
+    "printWidth",
+    "printArea",
+    "mediaWidth",
+    "mediaThickness",
+    "mediaWeight",
+    "printHeads",
+    "colors",
+    "inkType",
+    "inkSupply",
+    "resolution",
+    "curing",
+    "interface",
+    "rip",
+    "fileFormats",
+    "power",
+    "environment",
+    "dimensions",
+    "weight",
+    "packing"
+  ],
+  "labels": {
+    "printWidth": {
+      "tr": "Baskı genişliği",
+      "en": "Print width"
+    },
+    "printArea": {
+      "tr": "Baskı alanı",
+      "en": "Print area"
+    },
+    "mediaWidth": {
+      "tr": "Malzeme genişliği",
+      "en": "Media width"
+    },
+    "mediaThickness": {
+      "tr": "Malzeme kalınlığı",
+      "en": "Media thickness"
+    },
+    "mediaWeight": {
+      "tr": "Malzeme ağırlığı",
+      "en": "Media weight"
+    },
+    "printHeads": {
+      "tr": "Baskı kafası",
+      "en": "Print heads"
+    },
+    "colors": {
+      "tr": "Renkler",
+      "en": "Colours"
+    },
+    "inkType": {
+      "tr": "Mürekkep tipi",
+      "en": "Ink type"
+    },
+    "inkSupply": {
+      "tr": "Mürekkep besleme",
+      "en": "Ink supply"
+    },
+    "resolution": {
+      "tr": "Çözünürlük",
+      "en": "Resolution"
+    },
+    "curing": {
+      "tr": "Kurutma",
+      "en": "Curing"
+    },
+    "interface": {
+      "tr": "Bağlantı",
+      "en": "Interface"
+    },
+    "rip": {
+      "tr": "RIP yazılımı",
+      "en": "RIP software"
+    },
+    "fileFormats": {
+      "tr": "Dosya formatları",
+      "en": "File formats"
+    },
+    "power": {
+      "tr": "Güç kaynağı",
+      "en": "Power supply"
+    },
+    "environment": {
+      "tr": "Çalışma ortamı",
+      "en": "Operating environment"
+    },
+    "dimensions": {
+      "tr": "Makine ölçüleri",
+      "en": "Machine dimensions"
+    },
+    "weight": {
+      "tr": "Ağırlık",
+      "en": "Weight"
+    },
+    "packing": {
+      "tr": "Ambalaj",
+      "en": "Packing"
+    }
+  }
+}

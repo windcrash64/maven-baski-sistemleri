@@ -1,0 +1,1390 @@
+{
+  "family": {
+    "id": "dtf-accessory",
+    "label": {
+      "tr": "DTF Yan Ekipman",
+      "en": "DTF Accessories"
+    }
+  },
+  "products": [
+    {
+      "id": "6090ct",
+      "brand": "Ainkjet",
+      "model": "6090CT",
+      "family": "dtf-accessory",
+      "scope": "accessory",
+      "summary": {
+        "tr": "600 x 900 mm çalışma alanlı dijital kesim makinesi; 5 megapiksel endüstriyel kamera, çift katmanlı vakum masa ve rulo besleme ile geliyor.",
+        "en": "A digital cutting machine with a 600 x 900 mm working size, a 5-megapixel industrial camera, a double-layer vacuum table and roll feeding."
+      },
+      "printsOn": {
+        "tr": "5 mm altı esnek malzemeler: karton, ince plastik, pp altlık, kauçuk bez, conta, suni deri, yapışkanlı etiket, araç stickerı, reflektif ve manyetik sticker vb.",
+        "en": "Flexible materials under 5 mm: cardboard, thin plastic, pp backing, rubber cloth, gaskets, imitation leather, adhesive stickers, car stickers, reflective stickers, magnetic stickers, etc.",
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 10
+        }
+      },
+      "applications": {
+        "tr": [
+          "karton",
+          "ince plastik",
+          "pp altlık",
+          "kauçuk bez",
+          "conta",
+          "suni deri",
+          "yapışkanlı etiket",
+          "araç stickerı",
+          "reflektif sticker",
+          "manyetik sticker"
+        ],
+        "en": [
+          "cardboard",
+          "thin plastic",
+          "pp backing",
+          "rubber cloth",
+          "gaskets",
+          "imitation leather",
+          "adhesive stickers",
+          "car stickers",
+          "reflective stickers",
+          "magnetic stickers"
+        ],
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 10
+        }
+      },
+      "specs": {
+        "printWidth": null,
+        "printArea": {
+          "value": "600 x 900",
+          "unit": "mm",
+          "text": {
+            "tr": "Çalışma alanı 600 x 900 mm (5 mm kalınlık)",
+            "en": "Working size 600 x 900 mm (5 mm thickness)"
+          },
+          "raw": "600X900X5mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": {
+          "value": "Ethernet",
+          "unit": null,
+          "text": {
+            "tr": "Ethernet (veri aktarımı)",
+            "en": "Ethernet (data transmission)"
+          },
+          "raw": "Ethernet",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": {
+          "value": "JPG, DXF, PDF etc. (software); instruction format HPGL or standard G-code",
+          "unit": null,
+          "text": {
+            "tr": "JPG, DXF, PDF vb. (yazılım); komut formatı HPGL veya standart G-code",
+            "en": "JPG, DXF, PDF etc. (software); instruction format HPGL or standard G-code"
+          },
+          "raw": "JPG, DXF, PDF, etc. | HPGL or standard G-code",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "220V/50-60Hz; vacuum pump 1.5 kW air cooling",
+          "unit": null,
+          "text": {
+            "tr": "220 V / 50-60 Hz; vakum pompası 1,5 kW hava soğutmalı",
+            "en": "220V/50-60Hz; vacuum pump 1.5 kW air cooling"
+          },
+          "raw": "220V/50-60HZ | 1.5KW air cooling",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "environment": null,
+        "dimensions": {
+          "value": "2100 x 1450 x 1350",
+          "unit": "mm",
+          "text": {
+            "tr": "2100 x 1450 x 1350 mm (besleme ünitesi dahil)",
+            "en": "2100 x 1450 x 1350 mm (including material feed device)"
+          },
+          "raw": "2100*1450*1350mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 500,
+          "unit": "kg",
+          "text": {
+            "tr": "Net 500 kg, brüt 800 kg",
+            "en": "Net 500 kg, gross 800 kg"
+          },
+          "raw": "500/800KG (N/G weight)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "feed-height",
+          "label": {
+            "tr": "Besleme yüksekliği",
+            "en": "Feed height"
+          },
+          "text": {
+            "tr": "10 mm",
+            "en": "10 mm"
+          },
+          "raw": "10mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "tools",
+          "label": {
+            "tr": "Takımlar",
+            "en": "Tools"
+          },
+          "text": {
+            "tr": "Sürükleme bıçağı, plotter bıçağı, kırım (creasing) tekerleği",
+            "en": "Drag knife, plotter knife, creasing wheel"
+          },
+          "raw": "Drag kinfe,Plotter kinfe, Creasing wheel",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "driver",
+          "label": {
+            "tr": "Sürücü",
+            "en": "Driver"
+          },
+          "text": {
+            "tr": "AC servo",
+            "en": "AC servo"
+          },
+          "raw": "AC Servo",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "control",
+          "label": {
+            "tr": "Kontrol sistemi",
+            "en": "Control system"
+          },
+          "text": {
+            "tr": "SIGNKEY",
+            "en": "SIGNKEY"
+          },
+          "raw": "SIGNKEY",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "camera",
+          "label": {
+            "tr": "Kamera",
+            "en": "Camera"
+          },
+          "text": {
+            "tr": "5 megapiksel endüstriyel kamera",
+            "en": "5 million pixels industrial camera"
+          },
+          "raw": "5 million pixels industrial camera",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "structure",
+          "label": {
+            "tr": "Gövde",
+            "en": "Machine structure"
+          },
+          "text": {
+            "tr": "Endüstriyel çelik boru kutu yapı",
+            "en": "Industrial steel pipe box structure"
+          },
+          "raw": "Industrial steel pipe box structure",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "transmission",
+          "label": {
+            "tr": "Aktarım",
+            "en": "Transmission"
+          },
+          "text": {
+            "tr": "Z bilyalı vida, XY kayış",
+            "en": "Z ball screw, XY belt"
+          },
+          "raw": "Z ball screw，XY belt",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "rail",
+          "label": {
+            "tr": "Ray",
+            "en": "XYZ rail"
+          },
+          "text": {
+            "tr": "Doğrusal ray",
+            "en": "Linear rail"
+          },
+          "raw": "linear rail",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "accuracy",
+          "label": {
+            "tr": "Tekrar hassasiyeti",
+            "en": "Repetitive accuracy"
+          },
+          "text": {
+            "tr": "<0,05 mm / 300 mm",
+            "en": "<0.05 mm / 300 mm"
+          },
+          "raw": "<0.05mm/300mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "no-load-speed",
+          "label": {
+            "tr": "Boşta hız",
+            "en": "Maximum no-load speed"
+          },
+          "text": {
+            "tr": "150 m/dk",
+            "en": "150 m/min"
+          },
+          "raw": "150m/min",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "process-speed",
+          "label": {
+            "tr": "İşleme hızı",
+            "en": "Max. processing speed"
+          },
+          "text": {
+            "tr": "10~100 m/dk",
+            "en": "10~100 m/min"
+          },
+          "raw": "10~100m/min",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "table",
+          "label": {
+            "tr": "Masa",
+            "en": "Working table"
+          },
+          "text": {
+            "tr": "Çift katmanlı emişli vakum masa + rulo besleme",
+            "en": "Double layer adsorption vacuum table + rolling feeding"
+          },
+          "raw": "Double layer adsorption vacuum table+rolling feeding",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-feed",
+          "label": {
+            "tr": "Rulo besleme",
+            "en": "Roll material feed device"
+          },
+          "text": {
+            "tr": "Var",
+            "en": "Yes"
+          },
+          "raw": "Yes",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "deviation",
+          "label": {
+            "tr": "Rulo sapma düzeltme",
+            "en": "Roll material automatic deviation device"
+          },
+          "text": {
+            "tr": "Opsiyonel",
+            "en": "Optional"
+          },
+          "raw": "Optional",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        },
+        {
+          "key": "optional-table",
+          "label": {
+            "tr": "Opsiyonel masa",
+            "en": "Optional table size"
+          },
+          "text": {
+            "tr": "1600 x 2500 mm",
+            "en": "1600 x 2500 mm"
+          },
+          "raw": "1600*2500mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 10
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Broşürde \"6090CT Didital cutting machine\" yazıyor; DTF hattının yanında sunulan bir kesim makinesi. Brief gereği dtf-accessory ailesine konuldu, ama aslında bağımsız bir kesim masası (cutting-table). Sayfada ORIC logosu var.",
+        "en": "Printed as \"6090CT Didital cutting machine\"; a cutting machine offered next to the DTF line. Filed as dtf-accessory per the brief, though it is really a stand-alone cutting table (cutting-table). The machine body carries an ORIC logo."
+      },
+      "openQuestions": [
+        "Family: dtf-accessory per brief, but the machine is a general digital cutter (cutting-table fits better).",
+        "Spec table gives \"Working size 600X900X5mm\" and \"Feed height 10mm\"; read as 5 mm max cutting thickness and 10 mm feed height."
+      ],
+      "slug": "6090ct",
+      "variant": null,
+      "image": {
+        "web": "images/6090ct.webp",
+        "width": 607,
+        "height": 392,
+        "transparent": false,
+        "original": "images/originals/6090ct/AIN_DTF_SUPER__p10_obj988.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 10
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "6090CT — DTF Yan Ekipman",
+          "en": "6090CT — DTF Accessories"
+        }
+      }
+    },
+    {
+      "id": "as50",
+      "brand": "Ainkjet",
+      "model": "AS50",
+      "family": "dtf-accessory",
+      "scope": "accessory",
+      "summary": {
+        "tr": "Küçük ve orta boy toz serpme makineleri (60 cm veya A3) için yağ dumanı filtresi; hava debisi 240 m³/sa, 220 V, 0,13 kW.",
+        "en": "An oil-fume filter for small and medium powder shakers (60 cm or A3); 240 m³/h air volume, 220 V, 0.13 kW."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "220V, 0.13 kW",
+          "unit": null,
+          "text": {
+            "tr": "220 V, 0.13 kW",
+            "en": "220V, 0.13 kW"
+          },
+          "raw": "Voltage 220V; Power 0.13KW",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "environment": null,
+        "dimensions": {
+          "value": "500 x 596 x 953",
+          "unit": "mm",
+          "text": {
+            "tr": "500 x 596 x 953 mm, 68 kg",
+            "en": "500 x 596 x 953 mm, 68 kg"
+          },
+          "raw": "500*596*953mm / 68kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 68,
+          "unit": "kg",
+          "text": {
+            "tr": "68 kg",
+            "en": "68 kg"
+          },
+          "raw": "500*596*953mm / 68kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "680 x 630 x 1060",
+          "unit": "mm",
+          "text": {
+            "tr": "680 x 630 x 1060 mm, 85.5 kg",
+            "en": "680 x 630 x 1060 mm, 85.5 kg"
+          },
+          "raw": "680*630*1060mm / 85.5kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "air-volume",
+          "label": {
+            "tr": "Hava debisi",
+            "en": "Air volume"
+          },
+          "text": {
+            "tr": "240 m³/sa",
+            "en": "240 m³/h"
+          },
+          "raw": "240m³/h",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        {
+          "key": "use",
+          "label": {
+            "tr": "Kullanım",
+            "en": "Application"
+          },
+          "text": {
+            "tr": "Çeşitli küçük ve orta boy toz serpme makineleri (60 cm veya A3) için; kompakt yapı",
+            "en": "For small and medium powder shaking machines (such as 60 cm or A3); compact structure"
+          },
+          "raw": "Application: Various small and medium-sized powder shaking machines",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        {
+          "key": "tag",
+          "label": {
+            "tr": "Etiket",
+            "en": "Tag"
+          },
+          "text": {
+            "tr": "Dedicated · General · Cost performance",
+            "en": "Dedicated · General · Cost performance"
+          },
+          "raw": "Dedicated· General · Cost performance",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Başlık ve tablo \"AS50\", açıklama paragrafı \"JS50\" diyor.",
+        "en": "Title and table read \"AS50\"; the description paragraph says \"JS50\"."
+      },
+      "openQuestions": [
+        "Title and table say AS50 but the paragraph says \"JS50\"; confirm the model code."
+      ],
+      "slug": "as50",
+      "variant": null,
+      "image": {
+        "web": "images/as50.webp",
+        "width": 521,
+        "height": 275,
+        "transparent": true,
+        "original": "images/originals/as100/AIN_DTF_SUPER__p8_obj757.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "as100"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AS50 — DTF Yan Ekipman",
+          "en": "AS50 — DTF Accessories"
+        }
+      }
+    },
+    {
+      "id": "as100",
+      "brand": "Ainkjet",
+      "model": "AS100",
+      "family": "dtf-accessory",
+      "scope": "accessory",
+      "summary": {
+        "tr": "DTF toz serpme ve renk sabitleme makinelerinin yağ dumanını çeken bağımsız filtre; hava debisi 660 m³/sa, 220 V, 0,44 kW.",
+        "en": "A standalone oil-fume filter for powder shakers and color fixing machines; 660 m³/h air volume, 220 V, 0.44 kW."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "220V, 0.44 kW",
+          "unit": null,
+          "text": {
+            "tr": "220 V, 0.44 kW",
+            "en": "220V, 0.44 kW"
+          },
+          "raw": "Voltage 220V; Power 0.44KW",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "environment": null,
+        "dimensions": {
+          "value": "530 x 571 x 1366",
+          "unit": "mm",
+          "text": {
+            "tr": "530 x 571 x 1366 mm, 95 kg",
+            "en": "530 x 571 x 1366 mm, 95 kg"
+          },
+          "raw": "530*571*1366mm / 95kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 95,
+          "unit": "kg",
+          "text": {
+            "tr": "95 kg",
+            "en": "95 kg"
+          },
+          "raw": "530*571*1366mm / 95kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "690 x 630 x 1540",
+          "unit": "mm",
+          "text": {
+            "tr": "690 x 630 x 1540 mm, 118.5 kg",
+            "en": "690 x 630 x 1540 mm, 118.5 kg"
+          },
+          "raw": "690*630*1540mm / 118.5kg",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "air-volume",
+          "label": {
+            "tr": "Hava debisi",
+            "en": "Air volume"
+          },
+          "text": {
+            "tr": "660 m³/sa",
+            "en": "660 m³/h"
+          },
+          "raw": "660m³/h",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        {
+          "key": "use",
+          "label": {
+            "tr": "Kullanım",
+            "en": "Use"
+          },
+          "text": {
+            "tr": "Toz serpme ve renk sabitleme makinesi gibi cihazların kurutma sırasında çıkan yağ dumanını çekip filtreliyor; hortum bağlanarak kullanılıyor",
+            "en": "Extracts and filters oil smoke from equipment such as powder shaking and color fixing machines; connects with a hose"
+          },
+          "raw": "It is suitable for coping with the smoke exhaust requirements of the equipment such as powder shaking machine and color fixing machine",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        {
+          "key": "tag",
+          "label": {
+            "tr": "Etiket",
+            "en": "Tag"
+          },
+          "text": {
+            "tr": "Independent · General · Medium",
+            "en": "Independent · General · Medium"
+          },
+          "raw": "Independent · General · Medium",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Sayfada \"Independent · General · Medium\" etiketi var. Hortumla bağlanıyor, ayrıca montaj gerekmediği yazıyor.",
+        "en": "Tagged \"Independent · General · Medium\". The text says it connects by hose with no extra installation."
+      },
+      "openQuestions": [],
+      "slug": "as100",
+      "variant": null,
+      "image": {
+        "web": "images/as100.webp",
+        "width": 521,
+        "height": 275,
+        "transparent": true,
+        "original": "images/originals/as100/AIN_DTF_SUPER__p8_obj757.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "as50"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AS100 — DTF Yan Ekipman",
+          "en": "AS100 — DTF Accessories"
+        }
+      }
+    },
+    {
+      "id": "double-station-heat-press",
+      "brand": "Ainkjet",
+      "model": "Double-station Electric Heat Press Machine",
+      "family": "dtf-accessory",
+      "scope": "accessory",
+      "summary": {
+        "tr": "Çift istasyonlu, tam elektrikli ısı transfer presi; hava kompresörü gerekmiyor, en fazla 50x60 cm transfer alanı, 0-200 °C.",
+        "en": "A double-station electric heat press that needs no air compressor, with a 50x60 cm maximum transfer size and 0-200 C heating range."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": {
+          "value": "500 x 600",
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 50 x 60 cm transfer alanı",
+            "en": "Maximum transfer size 50 x 60 cm"
+          },
+          "raw": "50*60cm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "4000 W; 110V/220V optional, 16A",
+          "unit": null,
+          "text": {
+            "tr": "Çalışma gücü 4000 W; 110 V / 220 V (opsiyonel), 16 A",
+            "en": "Working power 4000 W; 110V/220V optional, 16A"
+          },
+          "raw": "Working Power 4000W; Power 110V/220V optional, 16A",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "environment": null,
+        "dimensions": {
+          "value": "1010 x 740 x 800",
+          "unit": "mm",
+          "text": {
+            "tr": "1010 (U) x 740 (G) x 800 (Y) mm",
+            "en": "L1010 x W740 x H800 mm"
+          },
+          "raw": "L1010*W740*H800mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 148,
+          "unit": "kg",
+          "text": {
+            "tr": "Net 148 kg, brüt 185 kg",
+            "en": "Net 148 kg, gross 185 kg"
+          },
+          "raw": "Net Weight 148KG; Gross Weight 185KG",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "1100 x 840 x 980",
+          "unit": "mm",
+          "text": {
+            "tr": "1100 (U) x 840 (G) x 980 (Y) mm",
+            "en": "L1100 x W840 x H980 mm"
+          },
+          "raw": "L1100*W840*H980mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "heating-temp",
+          "label": {
+            "tr": "Isıtma sıcaklığı",
+            "en": "Heating temperature"
+          },
+          "text": {
+            "tr": "0-200 °C",
+            "en": "0-200 C"
+          },
+          "raw": "0-200 C",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "print-method",
+          "label": {
+            "tr": "Yöntem",
+            "en": "Printing method"
+          },
+          "text": {
+            "tr": "Isı transfer baskı",
+            "en": "Heat transfer printing"
+          },
+          "raw": "Heat Transfer Printing",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "motion",
+          "label": {
+            "tr": "Hareket",
+            "en": "Motion method"
+          },
+          "text": {
+            "tr": "Tam elektrikli otomatik; hava kompresörü gerekmiyor",
+            "en": "Fully electric automatic; no air compressor needed"
+          },
+          "raw": "Full electirc automatic(No air compressor needed)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "transfer-width",
+          "label": {
+            "tr": "Transfer genişliği",
+            "en": "Mix transfer width"
+          },
+          "text": {
+            "tr": "Sayfada \"Mix Transfer Width: Unlimited\" yazıyor",
+            "en": "The sheet reads \"Mix Transfer Width: Unlimited\""
+          },
+          "raw": "Mix Transfer Width Unlimited",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "plc",
+          "label": {
+            "tr": "PLC kontrol",
+            "en": "PLC control system"
+          },
+          "text": {
+            "tr": "Kendi geliştirdikleri PLC kontrol sistemi; tüm presleme fonksiyonları ve parametre ayarları",
+            "en": "Independently developed PLC control system covering all pressing functions and parameter settings"
+          },
+          "raw": "An Independently Developed PLC Control System system / Covers all pressing functions and parameter settings",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "handles",
+          "label": {
+            "tr": "Tutamaklar",
+            "en": "Four handling handles"
+          },
+          "text": {
+            "tr": "Her yanda iki olmak üzere dört tutamak",
+            "en": "Four handles, two on each side"
+          },
+          "raw": "Four handling handles: Two on each side for easy handling.",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "motion-axes",
+          "label": {
+            "tr": "Hareket yönleri",
+            "en": "Fully automatic"
+          },
+          "text": {
+            "tr": "Yukarı, aşağı, sola, sağa dört yöne otomatik hareket",
+            "en": "Moves automatically in four directions: up, down, left, right"
+          },
+          "raw": "Fully automatic: Move in all four directions, including up, down, left, and right",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "servo",
+          "label": {
+            "tr": "Servo motor",
+            "en": "Full servo motor"
+          },
+          "text": {
+            "tr": "Z ekseni servo motoru sıcaklığı, presleme süresini ve kaldırma yüksekliğini kontrol ediyor",
+            "en": "Z-axis servo motor controls temperature, pressing time and lifting height"
+          },
+          "raw": "Full servo motor: Z-axis motor precisely controls temperature, pressing time, and lifting height.",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rail",
+          "label": {
+            "tr": "Doğrusal ray",
+            "en": "Linear double guide rail"
+          },
+          "text": {
+            "tr": "İçeride çift kılavuz ray; ısıtma plakası hareketi daha stabil",
+            "en": "Internal double guide rails make heating plate movement more stable"
+          },
+          "raw": "Linear double guide rail: The machine is equipped with double guide rails internally",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "laser",
+          "label": {
+            "tr": "Lazer konumlandırma",
+            "en": "Infrared laser dual positioning"
+          },
+          "text": {
+            "tr": "Opsiyonel kızılötesi konumlandırıcı; güç verilince açılıyor",
+            "en": "Optional infrared locator, turns on when powered on"
+          },
+          "raw": "Infrared laser dual positioning device: Optional infrared locator, turns on when powered on",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        },
+        {
+          "key": "plate",
+          "label": {
+            "tr": "Isıtma plakası",
+            "en": "Integrated cast aluminum heating plate"
+          },
+          "text": {
+            "tr": "Isıtma telleri plakanın içine dökülmüş; daha homojen ısıtma",
+            "en": "Heating wires are cast inside the plate for more uniform heating"
+          },
+          "raw": "All heating wires are cast inside the heating plate, providing more uniform temperature heating and safer heating process.",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 9
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            9
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "\"Mix Transfer Width: Unlimited\" ifadesi sayfada böyle basılmış (\"Min\" olabilir); olduğu gibi aktarıldı. Sayfadaki şemada ayaklı bir versiyon görünüyor (1000 / 700 / 700 mm ölçüleri), ama tabloda bu ölçülerin ne olduğu yazmıyor.",
+        "en": "\"Mix Transfer Width: Unlimited\" is printed as such (may be a typo for \"Min\"). A second diagram shows a version on a stand (1000 / 700 / 700 mm callouts) that the spec table does not explain."
+      },
+      "openQuestions": [
+        "\"Mix Transfer Width: Unlimited\" is probably a typo; left as printed.",
+        "Stand dimensions (1000 / 700 / 700 mm) shown in the diagram are not explained in the table."
+      ],
+      "slug": "double-station-heat-press",
+      "variant": null,
+      "image": {
+        "web": "images/double-station-heat-press.webp",
+        "width": 530,
+        "height": 355,
+        "transparent": false,
+        "original": "images/originals/double-station-heat-press/AIN_DTF_SUPER__p9_obj857.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 9
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "Double-station Electric Heat Press Machine — DTF Yan Ekipman",
+          "en": "Double-station Electric Heat Press Machine — DTF Accessories"
+        }
+      }
+    },
+    {
+      "id": "dtf-powder-shaker",
+      "brand": "Ainkjet",
+      "model": "New DTF Powder Shaker",
+      "family": "dtf-accessory",
+      "scope": "accessory",
+      "summary": {
+        "tr": "DTF filmine toz serpen, ısıtıp kurutan ve soğutan 600 mm genişlikli toz serpme makinesi; mesh bant ve otomatik sarma ile geliyor.",
+        "en": "A powder shaker for DTF film, 0-600 mm media width, with a mesh belt conveyor, heating, drying, cold-air cooling and automatic winding."
+      },
+      "printsOn": {
+        "tr": "Naylon, kimyasal elyaf, pamuk, deri, mayo, wetsuit, PVC, EVA vb. (tabloda \"Applicable Medium\").",
+        "en": "Nylon, chemical fiber, cotton, leather, swimwear, wetsuit, PVC, EVA, etc. (spec table, \"Applicable Medium\").",
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 4
+        }
+      },
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": {
+          "value": "0-600",
+          "unit": "mm",
+          "text": {
+            "tr": "0-600 mm",
+            "en": "0-600 mm"
+          },
+          "raw": "0-600mm",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": {
+          "value": "Front guide plate heated, upper drying and curing, single-row cold air cooling",
+          "unit": null,
+          "text": {
+            "tr": "Ön kılavuz plaka ısıtmalı, üstten kurutma ve kürleme, tek sıra soğuk hava ile soğutma",
+            "en": "Front guide plate heated, upper drying and curing, single-row cold air cooling"
+          },
+          "raw": "The front guide plate is heated, the upper drying and curing, and the single row cold air cooling function",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "220V, 21A, 4.7 kW (consumption 3~4.7 kW)",
+          "unit": null,
+          "text": {
+            "tr": "220 V, 21 A, anma gücü 4,7 kW (tüketim 3~4,7 kW)",
+            "en": "220V, 21A, rated power 4.7 kW (consumption 3~4.7 kW)"
+          },
+          "raw": "Rated voltage:220V   Rated power supply:21A / Rated power:4.7KW  Power Consumption: 3~4.7KW",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "environment": null,
+        "dimensions": {
+          "value": "1895 x 912 x 992",
+          "unit": "mm",
+          "text": {
+            "tr": "1895 x 912 x 992 mm, 200 kg",
+            "en": "1895 x 912 x 992 mm, 200 kg"
+          },
+          "raw": "1895*912*992mm / 200KG",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 200,
+          "unit": "kg",
+          "text": {
+            "tr": "200 kg",
+            "en": "200 kg"
+          },
+          "raw": "1895*912*992mm / 200KG",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "1600 x 1130 x 1113",
+          "unit": "mm",
+          "text": {
+            "tr": "1600 x 1130 x 1113 mm, 250 kg",
+            "en": "1600 x 1130 x 1113 mm, 250 kg"
+          },
+          "raw": "1600*1130*1113mm / 250KG",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "powder-control",
+          "label": {
+            "tr": "Toz kontrolü",
+            "en": "Powder control"
+          },
+          "text": {
+            "tr": "Toz serpme kontrolü, toz yönü ve miktar kontrolü",
+            "en": "Powder shake control, powder direction and volume control"
+          },
+          "raw": "Powder shake control, powder control, powder direction and volume control",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        {
+          "key": "transfer-mode",
+          "label": {
+            "tr": "Malzeme taşıma",
+            "en": "Material transfer mode"
+          },
+          "text": {
+            "tr": "Mesh bant konveyör, bant kılavuzlu",
+            "en": "Mesh belt conveyor, belt guide type"
+          },
+          "raw": "Mesh belt conveyor, belt guide type",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        {
+          "key": "reel",
+          "label": {
+            "tr": "Sarma",
+            "en": "Reel function"
+          },
+          "text": {
+            "tr": "Otomatik algılamalı sarma",
+            "en": "Automatic induction winding"
+          },
+          "raw": "Automatic induction winding",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 4
+          },
+          "translated": false
+        },
+        {
+          "key": "drying-tunnel",
+          "label": {
+            "tr": "Kurutma tüneli",
+            "en": "Drying tunnel"
+          },
+          "text": {
+            "tr": "Tünel uzunluğu 700 mm (eski modelde 650 mm), lamba sayısı 5 (eskide 4)",
+            "en": "Tunnel length 700 mm (old model 650 mm), 5 lamps (old 4)"
+          },
+          "raw": "increases the tunnel length to 700mm(old one is 650MM) and increases the number of lamps to 5 (old one is 4)",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "powder-structure",
+          "label": {
+            "tr": "Toz kontrol yapısı",
+            "en": "Powder control structure"
+          },
+          "text": {
+            "tr": "Yan baffle yapısı ve aralıklı akıllı toz modu; dolu toz kutusuyla 8 saat çalışma testi yapıldığı yazıyor",
+            "en": "Side baffle structure and intermittent smart powder mode; the sheet reports an 8-hour run on one full powder box"
+          },
+          "raw": "in our test, the machine can continue to work for 8 hours with a full box of powder",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        },
+        {
+          "key": "screen",
+          "label": {
+            "tr": "Ekran",
+            "en": "Color screen control interface"
+          },
+          "text": {
+            "tr": "Renkli akıllı ekran; uzaktan yazılım güncellemesi destekleniyor",
+            "en": "Smart color screen; remote software upgrade supported"
+          },
+          "raw": "Support control interface customization.Remote software upgrade is supported.",
+          "source": {
+            "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+            "page": 5
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "\"Applicable Medium\" listesi toz serpilen/transfer edilen malzemeleri sayıyor; yazıcı ortamı değil. Archive kaydı kaynak sayfa olarak 5 vermiş; teknik tablo 4. sayfada.",
+        "en": "The \"Applicable Medium\" list names the materials the powdered transfer goes onto, not a print media for this machine. The archive cites p5; the spec table is on p4."
+      },
+      "openQuestions": [
+        "Brochure calls it \"NEW DTF POWDER SHAKER\" with no model code."
+      ],
+      "slug": "dtf-powder-shaker",
+      "variant": null,
+      "image": {
+        "web": "images/dtf-powder-shaker.webp",
+        "width": 766,
+        "height": 772,
+        "transparent": false,
+        "original": "images/originals/dtf-powder-shaker/AIN_DTF_SUPER__p4_obj316.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN DTF SUPER  新款抖粉机器 黑白.pdf",
+          "page": 4
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "New DTF Powder Shaker — DTF Yan Ekipman",
+          "en": "New DTF Powder Shaker — DTF Accessories"
+        }
+      }
+    }
+  ]
+}
