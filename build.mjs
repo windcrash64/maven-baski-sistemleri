@@ -27,7 +27,10 @@ for (const f of families) {
 const byId = new Map(products.map(p => [p.id, p]));
 const maven = new URL(process.env.MAVEN_URL || 'https://meric-baski.vercel.app/');
 // Absolute origin for OG and hreflang: site.json "url" once the domain is decided, else the Vercel deployment URL.
-const origin = site.url ? site.url.replace(/\/$/, '') : process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '';
+// Production builds point OG/hreflang at the public production alias; per-deployment URLs sit behind Vercel's login.
+const vercelHost = process.env.VERCEL_ENV === 'production' && process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? process.env.VERCEL_PROJECT_PRODUCTION_URL : process.env.VERCEL_URL;
+const origin = site.url ? site.url.replace(/\/$/, '') : vercelHost ? `https://${vercelHost}` : '';
 const NAME = site.name;
 
 // i18n parity: same keys in both locales, or no build.
