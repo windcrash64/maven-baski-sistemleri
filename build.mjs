@@ -189,8 +189,10 @@ function groupByWidth(list) {
 // ---------- page shell ----------
 const css = await readFile(resolve(root, 'src/styles.css'), 'utf8');
 const cssHash = (await import('node:crypto')).createHash('sha1').update(css).digest('hex').slice(0, 8);
+const railHash = (await import('node:crypto')).createHash('sha1').update(await readFile(resolve(root, 'src/rail.js'))).digest('hex').slice(0, 8);
 const jsHash = (await import('node:crypto')).createHash('sha1').update(await readFile(resolve(root, 'src/compare.js'))).digest('hex').slice(0, 8);
 function shell({loc, title, description, path, altPath, body, page}) {
+  const rails = body.includes('data-rail');
   const L = strings[loc];
   const nav = [['navMachines', R[loc].home + '#aileler'], ['navCompare', R[loc].compare], ['navBrand', R[loc].brand]]
     .map(([k, h]) => `<a href="${h}"${page === k ? ' aria-current="page"' : ''}>${L[k]}</a>`).join('');
@@ -225,6 +227,7 @@ ${body}
   <p>${L.footerNote}</p>
   <p><a href="${R[loc].maven}">${L.brandMaven} ↗</a><br><span class="foot-count">${L.footerCatalogue(products.length)}</span></p>
 </div></footer>
+${rails ? `<script src="/rail.js?v=${railHash}" defer></script>` : ''}
 </body></html>`;
 }
 const pages = [];
@@ -233,6 +236,18 @@ const img = p => `/img/${p.id}.webp`;
 // Two catalogue entries can share a model name (AJ-9060X4 UV); the variant tells them apart in lists and titles.
 const modelLabel = (p, loc) => p.model + (p.variant && products.some(x => x !== p && x.model === p.model) ? ` · ${scrub(p.variant[loc])}` : '');
 const altOf = (p, loc) => scrub(p.image.alt?.[loc] || p.model);
+
+// ---------- rails ----------
+// A rail is a horizontally scrolling row (scroll-snap, native scrolling, no autoplay, no dots).
+// Below its breakpoint it scrolls with the next card peeking; above it the same list is a static grid.
+// src/rail.js adds the "2 / 5" counter, the prev/next buttons and focus-into-view; without JS it still scrolls.
+function rail({loc, label, cls, items, id}) {
+  const L = strings[loc];
+  return `<div class="rail ${cls}" role="region" aria-label="${esc(label)}" data-rail>
+    <ol class="rail-track" id="${id}" style="--cols:${Math.min(items.length, 5)}">${items.join('')}</ol>
+    <div class="rail-bar" data-rail-bar hidden><span class="rail-count" data-rail-count></span><span class="rail-btns"><button type="button" class="rail-btn" data-dir="-1" aria-controls="${id}" aria-label="${esc(L.railPrev)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button type="button" class="rail-btn" data-dir="1" aria-controls="${id}" aria-label="${esc(L.railNext)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></span></div>
+  </div>`;
+}
 
 // ---------- home ----------
 function homePage(loc) {
@@ -244,7 +259,7 @@ function homePage(loc) {
   const marks = groups.map(([w, list]) => ({mm: w, count: list.length, href: `${R[loc].compare}#w-${w}`, label: `${fmtM(w, loc)}: ${L.tapeCount(list.length)}`}));
   const minW = groups[0][0], maxW = groups.at(-1)[0];
 
-  const widthRows = groups.map(([w, list]) => `<li class="w-row" id="w-${w}">
+  const widthRows = groups.map(([w, list]) => `<li class="w-row${list.length > 4 ? ' w-row--many' : ''}" id="w-${w}">
     <a class="w-fig" href="${R[loc].compare}#w-${w}">${fmtM(w, loc)}</a>
     <span class="w-bar" style="--w:${(w / TAPE_MM).toFixed(4)}" aria-hidden="true"></span>
     <span class="w-models">${list.map(p => `<a href="${R[loc].product(p)}">${esc(modelLabel(p, loc))}</a>`).join('<span aria-hidden="true">&nbsp;· </span>')}</span>
@@ -257,31 +272,40 @@ function homePage(loc) {
     b.list.push(p);
   }
   beds.sort((a, b) => a.m.w * a.m.d - b.m.w * b.m.d);
+  // every plan shares the scale of the largest bed or the board, so they compare by eye
+  const common = {w: Math.max(BOARD[0], ...beds.map(b => b.m.w)), d: Math.max(BOARD[1], ...beds.map(b => b.m.d))};
   const boardBlock = `<section class="board-sec" aria-labelledby="board-t"><div class="wrap">
     <h2 id="board-t" class="sec-title">${L.boardTitle}</h2>
     <p class="sec-lead">${L.boardLead}</p>
-    <ol class="beds">${beds.map(b => `<li class="bed-item">
-      ${bedPlan(b.m, loc, true)}
+    ${rail({loc, id: 'beds', cls: 'rail--bed', label: L.railBeds, items: beds.map(b => `<li class="bed-item rail-item">
+      ${bedPlan(b.m, loc, common)}
       <p class="bed-size">${widthText(b.m, loc)}</p>
       <p class="bed-verdict ${boardFits(b.m) ? 'fits' : 'nofit'}">${boardFits(b.m) ? L.boardFits : L.boardNoFit}</p>
-      <p class="bed-models">${b.list.map(p => `<a href="${R[loc].product(p)}">${esc(modelLabel(p, loc))}</a>`).join(', ')}</p>
-    </li>`).join('')}</ol>
+      <p class="bed-models">${b.list.map(p => `<a href="${R[loc].product(p)}">${esc(modelLabel(p, loc))}</a>`).join('')}</p>
+    </li>`)})}
     <p class="legend"><span class="lg lg-bed"></span>${L.boardLegendBed} <span class="lg lg-board"></span>${L.boardLegendBoard}</p>
   </div></section>`;
 
   const famRows = families.map(f => {
     const list = products.filter(p => p.family === f.id);
     const ws = list.filter(p => p.m).map(p => p.m.w);
-    const pics = list.filter(p => p.scope !== 'series-catalogue').slice(0, 4);
-    const pics2 = pics.length ? pics : list.slice(0, 3);
-    return `<li class="fam-row">
+    const pic = list.find(p => p.scope !== 'series-catalogue') ?? list[0];
+    const [lo, hi] = [Math.min(...ws), Math.max(...ws)];
+    const range = !ws.length ? '' : lo === hi ? fmtM(lo, loc) : `${fmtM(lo, loc).replace(' m', '')}–${fmtM(hi, loc)}`;
+    return `<li class="fam-tile">
       <a class="fam-link" href="${R[loc].family(f.id)}">
         <span class="fam-name">${esc(f.label[loc])}</span>
-        <span class="fam-meta">${L.familyCount(list.length)}${ws.length ? ` · ${L.familyRange(fmtM(Math.min(...ws), loc), fmtM(Math.max(...ws), loc))}` : ''}</span>
+        <span class="fam-meta"><span>${L.familyCount(list.length)}</span>${range ? `<span class="sep"> · </span><span>${range}</span>` : ''}</span>
         <span class="fam-text">${esc(familyCopy[f.id][loc])}</span>
-        <span class="fam-pics" aria-hidden="true">${pics2.map(p => `<img src="${img(p)}" alt="" loading="lazy" width="${p.image.width}" height="${p.image.height}">`).join('')}</span>
+        <span class="fam-pic" aria-hidden="true"><img src="${img(pic)}" alt="" loading="lazy" width="${pic.image.width}" height="${pic.image.height}"></span>
       </a></li>`;
-  }).join('');
+  }).join('') + `<li class="fam-tile fam-tile--cmp">
+      <a class="fam-link" href="${R[loc].compare}">
+        <span class="fam-name">${L.compareTileName}</span>
+        <span class="fam-meta"><span>${L.compareTileMeta(products.length)}</span></span>
+        <span class="fam-text">${L.compareTileText}</span>
+        <span class="fam-arrow" aria-hidden="true">→</span>
+      </a></li>`;
 
   const body = `<section class="hero"><div class="wrap">
     <h1 class="hero-title">${L.heroTitle}</h1>
@@ -300,7 +324,7 @@ function homePage(loc) {
   ${boardBlock}
   <section class="wrap fam-sec" id="aileler" aria-labelledby="f-t">
     <h2 id="f-t" class="sec-title">${L.familiesTitle}</h2>
-    <ol class="fam-list">${famRows}</ol>
+    <ol class="fam-grid">${famRows}</ol>
   </section>
   <section class="maven-sec"><div class="wrap maven-in">
     <h2 class="sec-title">${L.mavenTitle}</h2><p>${L.mavenText}</p><a class="btn" href="${R[loc].maven}">${L.mavenLink} ↗</a>
@@ -312,8 +336,8 @@ function homePage(loc) {
 // `common` = all plans share the biggest bed's scale so they compare by eye.
 function bedPlan(m, loc, common) {
   const L = strings[loc];
-  const scaleW = common ? 3400 : Math.max(m.w, BOARD[0]) + 100;
-  const scaleH = common ? 2200 : Math.max(m.d, BOARD[1]) + 100;
+  const scaleW = common ? common.w + 100 : Math.max(m.w, BOARD[0]) + 100;
+  const scaleH = common ? common.d + 100 : Math.max(m.d, BOARD[1]) + 100;
   const bx = 20, by = 20;
   return `<svg class="plan" viewBox="0 0 ${scaleW + 40} ${scaleH + 40}" role="img" aria-label="${esc(`${L.boardLegendBed} ${widthText(m, loc)}, ${L.boardLegendBoard}: ${boardFits(m) ? L.boardFits : L.boardNoFit}`)}">
     <rect class="plan-bed" x="${bx}" y="${by}" width="${m.w}" height="${m.d}"/>
@@ -364,6 +388,9 @@ function productPage(p, loc) {
   const L = strings[loc], s = p.specs;
   const maker = makerName(p);
   const sib = products.filter(x => x.family === p.family && x.id !== p.id).sort((a, b) => (a.m?.w ?? 1e9) - (b.m?.w ?? 1e9) || a.model.localeCompare(b.model));
+  // The 7 models nearest in width (same width first), left to right by width, plus a tile to the whole family.
+  const near = [...sib].sort((a, b) => Math.abs((a.m?.w ?? 1e9) - (p.m?.w ?? 0)) - Math.abs((b.m?.w ?? 1e9) - (p.m?.w ?? 0)) || a.model.localeCompare(b.model)).slice(0, 7)
+    .sort((a, b) => (a.m?.w ?? 1e9) - (b.m?.w ?? 1e9) || a.model.localeCompare(b.model));
   const off = p.mw && p.m ? (p.mw - p.m.w) / 2 : 0;
   const photoOnTape = p.mw && p.mw <= TAPE_MM && p.m?.kind === 'print';
   const tapeEl = p.m ? tape({loc, label: L.tapeThis(widthText(p.m, loc)), compact: true,
@@ -410,7 +437,7 @@ function productPage(p, loc) {
     <p class="source-line"><strong>${L.sourceLine}:</strong> ${sources}</p>
   </section>
   ${plate ? `<section class="wrap block"><h2 class="sub-title">${L.drawingTitle}</h2><figure class="plate"><img src="/plates/${plate.file}" ${dims(plate.file)} alt="${esc(`${p.model}: ${L.drawingTitle}`)}" loading="lazy"><figcaption>${esc(L.drawingCaption(p.model, plate.page))}</figcaption></figure></section>` : ''}
-  ${sib.length ? `<nav class="wrap block sib" aria-labelledby="sib-t"><h2 id="sib-t" class="sub-title">${L.sameFamily}</h2><ul>${sib.map(x => `<li><a href="${R[loc].product(x)}"><span class="sib-m"><span lang="en">${esc(x.model)}</span>${x.variant ? `<small>${tx(x.variant, loc)}</small>` : ''}</span><span class="sib-w">${widthText(x.m, loc)}</span></a></li>`).join('')}</ul></nav>` : ''}`;
+  ${sib.length ? `<nav class="wrap block sib" aria-labelledby="sib-t"><h2 id="sib-t" class="sub-title">${L.sameFamily}</h2>${rail({loc, id: 'sib', cls: 'rail--sib', label: L.railSiblings, items: [...near.map(x => `<li class="sib-card rail-item"><a href="${R[loc].product(x)}"><span class="sib-pic${x.image.transparent ? '' : ' on-sheet'}" aria-hidden="true"><img src="${img(x)}" alt="" loading="lazy" width="${x.image.width}" height="${x.image.height}"></span><span class="sib-model" lang="en">${esc(x.model)}</span>${x.variant ? `<small>${tx(x.variant, loc)}</small>` : ''}<span class="sib-w">${widthText(x.m, loc)}</span></a></li>`), `<li class="sib-card sib-card--all rail-item"><a href="${R[loc].family(p.family)}"><span class="sib-model">${L.sibAllName}</span><span class="sib-w">${L.sibAllMeta(sib.length + 1)}</span><span class="fam-arrow" aria-hidden="true">→</span></a></li>`]})}</nav>` : ''}`;
   return shell({loc, title: modelLabel(p, loc), description: scrub(p.summary[loc]), path: R[loc].product(p), altPath: R[other(loc)].product(p), body, page: 'navMachines'});
 }
 
@@ -476,6 +503,7 @@ for (const [path, html] of pages) {
 await writeFile(resolve(out, '404.html'), notFound());
 await writeFile(resolve(out, 'styles.css'), css);
 await cp(resolve(root, 'src/compare.js'), resolve(out, 'compare.js'));
+await cp(resolve(root, 'src/rail.js'), resolve(out, 'rail.js'));
 await cp(resolve(root, 'public'), out, {recursive: true});
 await writeFile(resolve(out, 'site.webmanifest'), JSON.stringify({
   name: NAME, short_name: NAME, lang: 'tr', start_url: '/', display: 'browser', background_color: '#e6e3dc', theme_color: '#e6e3dc',

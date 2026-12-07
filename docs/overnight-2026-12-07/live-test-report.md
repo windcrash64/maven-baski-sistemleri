@@ -128,3 +128,31 @@ The OG images are in `public/`.
 | 11:05 | Loop 1 baseline | crawl 172 pages × 3 widths; flows 35/41; axe 52 nodes; Lighthouse a11y on home 96 |
 | 11:55 | Loop 2 after fixes | flows 45/46 (axe: aria-label wording) → 46/46 after "EN, English"; brand-hidden crawl found the 18 px family link |
 | 12:10 | Loop 5 final | crawl `{}` in both modes; flows 46/46 in both modes; meta 12/12; Lighthouse 100/100/100/63 medians |
+
+## Layout pass (2026-12-07, evening)
+
+The owner asked for better phone layouts ("slidable areas, 2x2 or 3x3"). Research (`atlas/30-knowledge/research/2026-12-07-mobile-card-layouts.md`) says long sets must not be one-card rails, tall or paged horizontal grids are untested and hijack vertical scroll, so only short sets became rails.
+
+| Collection | Phone 360-430 | Tablet 768 | Desktop 1280-1440 |
+|---|---|---|---|
+| Machine families (11 + Compare tile) | 2-col grid, name, "13 model / 0,90-3,20 m", one picture, no description | 3 cols with description | 4 cols with description |
+| Sheet-fit diagrams (4 bed sizes in the data) | scroll-snap rail, card 80vw, "1 / 4" counter | rail, 2.3 cards, arrows | rail with 3.3 cards to 1199 px, static 4-col grid from 1200 px |
+| Width ladder | vertical, figure and models on one line, bar as the rule above each row | as before | as before |
+| Product page, same family | rail, card 72vw, 7 nearest widths + "whole family" tile | rail, arrows | static 4-up, 2 rows |
+
+Measured (Playwright, 390 px, full page): home 9 178 px before, 6 013 px after (-35 %); product page AJ-2513 UV 5 882 -> 5 525 px. 1440 px home 7 157 -> 5 929 px. The target of "about half" was not reached: the width ladder is 2 180 px of the 6 013 because each model link is a 44 px tap target and some widths have 12-14 models. Shrinking those targets would break the 44 px rule, hiding models behind a toggle changes the content, so both were left alone.
+
+Checks, all against a local server with non-127.0.0.1 requests aborted:
+
+- `node build.mjs` exit 0, also with `SHOW_BRAND=0` (guards: no prices, no maker names).
+- Crawl of 172 pages at 360/768/1440 (existing `scripts/live-test/crawl.mjs`): findings `{}` (no overflow, no tap target under 44 px, no console error).
+- Rail test (5 widths x 3 pages, 92 assertions, 0 failures): region + aria-label on every rail, `scroll-snap-type: x mandatory`, align start, next card cut off on phone, arrows hidden on phone and 44 x 44 from 768, every link in a rail brings its whole card into view on focus, next arrow advances and updates the counter, static grid at the desktop breakpoint, no horizontal overflow.
+- Reduced motion: the arrow jumps instead of animating. No JS: rails still scroll, counter and arrows stay hidden.
+- axe-core (wcag2a/aa, wcag22aa, best-practice) on TR home, EN home and one TR product page at 360/390/768/1280/1440: 0 violations.
+- Lighthouse mobile on home, 3 runs: performance 99-100, accessibility 100, best practices 100, SEO 63 (capped by the deliberate preview `noindex`), CLS 0, LCP 1.9-2.0 s.
+
+Found in testing: a 0.5 px rounding difference made the focus handler fire on an already visible card, and mandatory snap then threw the rail back one card. Fixed with a 2 px tolerance in `src/rail.js`.
+
+Screenshots: `docs/overnight-2026-12-07/layout-2026-12-07/` (TR home and product at 390 and 1440, EN home at 390 and 1440).
+
+Not done: plan drawings keep their common scale, so small beds leave empty space under the drawing; the by-width list still shows `·` separators when it wraps at 768 px; no tablet screenshots were saved.
