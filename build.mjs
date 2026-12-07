@@ -1,118 +1,446 @@
-import {readFile, mkdir, writeFile, copyFile, cp} from 'node:fs/promises';
-import {resolve, basename} from 'node:path';
-import { seriesPage, aboutPage, applicationPage, comparisonPage } from './brand-pages.mjs';
+// Baskı Sistemleri static build. Zero dependencies, Node 20+.
+//   node build.mjs            -> dist/
+//   SHOW_BRAND=0 node build.mjs   overrides catalogue/config.json showManufacturerBrand (for testing)
+//   MAVEN_URL=https://...     company site that receives quote requests
+import {readFile, writeFile, mkdir, rm, cp, readdir} from 'node:fs/promises';
+import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {strings, familyCopy} from './src/strings.mjs';
 
-const root = fileURLToPath(new URL('.', import.meta.url));
-const catalogRoot = resolve(process.argv[2] || resolve(root, 'catalog'));
-const output = resolve(root, 'dist');
-const catalog = JSON.parse(await readFile(resolve(catalogRoot, 'catalog.json'), 'utf8'));
-const families = new Map(catalog.families.map(family => [family.id, family.tr]));
-// Brand membership is curated in this repository, including when refreshing from the full corporate catalogue.
-const selection = JSON.parse(await readFile(resolve(root,'catalog/catalog.json'),'utf8')).products.map(p=>p.id);
-const products = selection.map(id => {
-  const item = catalog.products.find(p => p.id === id);
-  if (!item || item.status !== 'verified' || !item.image || !item.summary?.tr || !item.specs?.length || !families.has(item.family)) {
-    throw new Error('Missing verified brand model: '+id);
-  }
-  return item;
-});
-if (!products.length) throw new Error('The brand catalogue is empty.');
+const root = dirname(fileURLToPath(import.meta.url));
+const out = resolve(root, 'dist');
+const cat = p => resolve(root, 'catalogue', p);
+const json = async p => JSON.parse(await readFile(p, 'utf8'));
+
+// ---------- data ----------
+const config = await json(cat('config.json'));
+if (process.env.SHOW_BRAND === '0') config.showManufacturerBrand = false;
+if (process.env.SHOW_BRAND === '1') config.showManufacturerBrand = true;
+const SHOW_BRAND = config.showManufacturerBrand === true;
+const specMeta = await json(cat('specs.json'));
+const families = (await json(cat('families.json'))).families;
+const products = [];
+for (const f of families) {
+  const data = await json(cat(f.file));
+  for (const p of data.products) products.push({...p, familyLabel: f.label});
+}
+const byId = new Map(products.map(p => [p.id, p]));
 const maven = new URL(process.env.MAVEN_URL || 'https://meric-baski.vercel.app/');
-if (!['https:', 'http:'].includes(maven.protocol)) throw new Error('MAVEN_URL must use HTTP(S).');
 
-const escape = input => String(input ?? '').replace(/[&<>"']/g, character => ({
-  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-})[character]);
-
-await mkdir(resolve(output, 'images'), {recursive:true});
-for (const item of products) {
-  await copyFile(resolve(catalogRoot, 'images', basename(item.image)), resolve(output, 'images', basename(item.image)));
+// i18n parity: same keys in both locales, or no build.
+{
+  const a = Object.keys(strings.tr).sort().join(), b = Object.keys(strings.en).sort().join();
+  if (a !== b) throw new Error('strings.tr and strings.en have different keys');
+  for (const id of families.map(f => f.id)) if (!familyCopy[id]?.tr || !familyCopy[id]?.en) throw new Error('familyCopy missing ' + id);
 }
 
+// Real brochure images kept from the December site (not in the shared catalogue).
 const plates = {
-  'aj-2513-uv-aj-2513t-uv': {file:'aj-2513-elevations.webp', caption:'Ön ve yan görünüş'},
-  'aj-1800h-aj-1800ht': {file:'aj-1800h-elevations.webp', caption:'Ön, yan ve arka görünüş'},
-  'aj-1602-uv': {file:'aj-1602-detail.webp', caption:'Makine ayrıntısı'},
+  'aj-2513-uv': {file: 'aj-2513-elevations.webp', page: 2},
+  'aj-2513t-uv': {file: 'aj-2513-elevations.webp', page: 2},
+  'aj-1800h': {file: 'aj-1800h-elevations.webp', page: 2},
+  'aj-1800ht': {file: 'aj-1800h-elevations.webp', page: 2},
 };
-const hero = products.find(item => item.id === 'aj-2513-uv-aj-2513t-uv') ?? products[0];
-const cover = hero.id === 'aj-2513-uv-aj-2513t-uv' ? plates[hero.id] : null;
-const turkishNumber = new Intl.NumberFormat('tr-TR', {maximumFractionDigits: 10, useGrouping:false});
-function displaySpec(spec) {
-  if (['Baskı alanı', 'Baskı genişliği', 'Tabla ölçüsü', 'Baskı boyutu'].includes(spec.tr)) {
-    return spec.value.replace(/(?<![\w.,])\d+(?:,\d{3})*(?:\.\d+)?(?![\w.,])/g, value =>
-      turkishNumber.format(Number(value.replaceAll(',', ''))));
+const appPhotos = {
+  'aj-1602-uv': {page: 2, files: [
+    {file: 'vitrin-folyosu.webp', alt: {tr: 'Cam vitrinde baskılı folyo', en: 'Printed film on a shop window'}},
+    {file: 'magaza-grafigi.webp', alt: {tr: 'Mağaza içinde baskılı yüzey grafikleri', en: 'Printed graphics inside a shop'}},
+  ]},
+};
+
+// ---------- helpers ----------
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+const MAKERS = Object.keys(config.manufacturerDisplayNames);
+const makerRe = new RegExp(`\\b(${[...MAKERS, 'AINKJET', 'ORIC'].join('|')})\\b\\s*`, 'gi');
+// Every catalogue string passes through here. With the brand switch off, maker names are removed.
+const scrub = s => SHOW_BRAND ? String(s ?? '') : String(s ?? '').replace(makerRe, '').replace(/^[,;:\s]+/, '');
+const tx = (o, loc) => esc(scrub(o?.[loc]));
+const makerName = p => SHOW_BRAND ? config.manufacturerDisplayNames[p.brand] : null;
+const HIDDEN_EXTRAS = new Set(['brand-oric', 'cover-icons', 'catalogue-advantages', 'tag']); // provenance and marketing tags, not machine facts
+
+const num = (v) => {
+  if (typeof v === 'number') return v;
+  if (typeof v === 'string') { const m = v.match(/(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)/); if (m) return Number(m[2]); const n = v.match(/^\s*(\d+(?:\.\d+)?)\s*$/); if (n) return Number(n[1]); }
+  return null;
+};
+const area = v => { const m = typeof v === 'string' && v.match(/(\d+)\s*[x×]\s*(\d+)/); return m ? [Number(m[1]), Number(m[2])].sort((a, b) => b - a) : null; };
+
+// The one number each machine is placed by on the tape.
+function measure(p) {
+  const s = p.specs, a = area(s.printArea?.value), pw = num(s.printWidth?.value), mw = num(s.mediaWidth?.value);
+  const bedFirst = ['uv-flatbed', 'cutting-table', 'dtf-accessory'].includes(p.family);
+  const bedKind = p.family === 'cutting-table' ? 'cut' : p.family === 'dtf-accessory' ? 'area' : 'bed';
+  if (bedFirst && a) return {kind: bedKind, w: a[0], d: a[1], spec: 'printArea'};
+  if (pw) return {kind: 'print', w: pw, spec: 'printWidth', range: typeof s.printWidth.value === 'string' ? s.printWidth.value : null, area: a};
+  if (a) return {kind: bedKind, w: a[0], d: a[1], spec: 'printArea'};
+  if (mw) return {kind: 'media', w: mw, spec: 'mediaWidth'};
+  return null;
+}
+// Overall machine width only where the sheet labels the axes "W x D x H".
+function machineWidth(p) {
+  const v = p.specs.dimensions?.value;
+  if (typeof v === 'string' && /W x D x H/.test(v)) { const m = v.match(/^(\d{3,5})/); if (m) return Number(m[1]); }
+  return null;
+}
+const fmtM = (mm, loc, digits = 2) => (mm / 1000).toLocaleString(loc === 'tr' ? 'tr-TR' : 'en-GB', {minimumFractionDigits: digits, maximumFractionDigits: digits}) + ' m';
+const fmtNum = (n, loc) => n.toLocaleString(loc === 'tr' ? 'tr-TR' : 'en-GB');
+function widthText(m, loc) {
+  if (!m) return strings[loc].unknown;
+  if (m.d) return `${fmtM(m.w, loc)} × ${fmtM(m.d, loc).replace(' m', '')} m`.replace(/ m × /, ' × ');
+  if (m.range) { const [lo, hi] = m.range.split('-').map(Number); return `${fmtM(lo, loc)} – ${fmtM(hi, loc)}`.replace(/ m – /, ' – '); }
+  return fmtM(m.w, loc);
+}
+const BOARD = [2440, 1220];
+const boardFits = m => m && m.d && m.w >= BOARD[0] && m.d >= BOARD[1];
+for (const p of products) { p.m = measure(p); p.mw = machineWidth(p); }
+
+const unitText = (u, loc) => ({'m2/h': strings[loc].unitPerHour, 'm/h': strings[loc].unitMeterHour, 'm/min': strings[loc].unitMeterMin})[u] ?? esc(u ?? '');
+function topSpeed(p, loc) {
+  const sp = p.speeds.filter(s => s.unit === 'm2/h' && num(s.value) != null);
+  if (!sp.length) return null;
+  const best = sp.reduce((a, b) => num(b.value) > num(a.value) ? b : a);
+  return `${fmtNum(num(best.value), loc)} ${unitText(best.unit, loc)}`;
+}
+const pageList = p => [...new Set(p.sources.flatMap(s => s.pages))].sort((a, b) => a - b);
+
+// ---------- routes ----------
+const R = {
+  tr: {home: '/', family: f => `/makineler/${f}/`, product: p => `/makineler/${p.family}/${p.id}/`, compare: '/karsilastir/', brand: '/marka/',
+    quote: p => new URL(`teklif-al/?model=${encodeURIComponent(p.id)}`, maven).href, maven: maven.href},
+  en: {home: '/en/', family: f => `/en/machines/${f}/`, product: p => `/en/machines/${p.family}/${p.id}/`, compare: '/en/compare/', brand: '/en/brand/',
+    quote: p => new URL(`en/request-a-quote/?model=${encodeURIComponent(p.id)}`, maven).href, maven: new URL('en/', maven).href},
+};
+const other = loc => loc === 'tr' ? 'en' : 'tr';
+
+// ---------- the tape ----------
+const TAPE_MM = 5400;
+const pct = mm => (mm / TAPE_MM * 100).toFixed(3) + '%';
+function tapeScale(loc) {
+  let s = '';
+  for (let m = 0; m <= 5; m++) s += `<span class="tape-num" style="left:${pct(m * 1000)}">${m}</span>`;
+  return `<div class="tape-band" aria-hidden="true">${s}<span class="tape-unit">m</span></div>`;
+}
+// marks: [{mm, href, label, count, active}]
+function tape({loc, marks = [], fill = null, label, photo = null, compact = false, legend = ''}) {
+  const L = strings[loc];
+  const max = Math.max(1, ...marks.map(m => m.count || 1));
+  const stems = marks.map((m, i) => `<a class="stem${m.active ? ' is-active' : ''}" href="${esc(m.href)}" style="left:${pct(m.mm)};--h:${(0.35 + 0.65 * (m.count || 1) / max).toFixed(3)}" aria-label="${esc(m.label)}"><span class="stem-line"></span>${compact ? `<span class="stem-w${i % 2 ? ' low' : ''}">${esc(m.short)}</span>` : `<span class="stem-count">${m.count}</span>`}</a>`).join('');
+  const fillEl = fill ? `<span class="tape-fill" style="left:${pct(fill.from)};width:${pct(fill.to - fill.from)}"></span>` : '';
+  const photoEl = photo ? `<div class="tape-stage"><img src="${esc(photo.src)}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}" style="left:${pct(photo.from)};width:${pct(photo.to - photo.from)}"${photo.eager ? ' fetchpriority="high"' : ' loading="lazy"'}></div>` : '';
+  return `<figure class="tape${compact ? ' tape--compact' : ''}" role="group" aria-label="${esc(label)}">
+  ${photoEl}<div class="tape-body">${fillEl}${tapeScale(loc)}</div>${stems ? `<div class="stems">${stems}</div>` : ''}${legend ? `<figcaption class="stems-legend">${legend}</figcaption>` : ''}
+</figure>`;
+}
+function groupByWidth(list) {
+  const g = new Map();
+  for (const p of list) if (p.m) { const k = p.m.w; if (!g.has(k)) g.set(k, []); g.get(k).push(p); }
+  return [...g.entries()].sort((a, b) => a[0] - b[0]);
+}
+
+// ---------- page shell ----------
+const css = await readFile(resolve(root, 'src/styles.css'), 'utf8');
+const cssHash = (await import('node:crypto')).createHash('sha1').update(css).digest('hex').slice(0, 8);
+function shell({loc, title, description, path, altPath, body, page}) {
+  const L = strings[loc];
+  const nav = [['navMachines', R[loc].home + '#aileler'], ['navCompare', R[loc].compare], ['navBrand', R[loc].brand]]
+    .map(([k, h]) => `<a href="${h}"${page === k ? ' aria-current="page"' : ''}>${L[k]}</a>`).join('');
+  return `<!doctype html>
+<html lang="${loc}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>${esc(title)}${title === 'Baskı Sistemleri' ? '' : ' · Baskı Sistemleri'}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="alternate" hreflang="${loc}" href="${path}"><link rel="alternate" hreflang="${other(loc)}" href="${altPath}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=${cssHash}">
+</head>
+<body>
+<a class="skip" href="#main">${L.skip}</a>
+<header class="site-head"><div class="wrap head-bar">
+  <a class="wordmark" href="${R[loc].home}"><span class="wm-mark" aria-hidden="true"></span><span class="wm-name">Baskı Sistemleri</span><span class="wm-sub">${L.brandSub}</span></a>
+  <nav class="head-nav" aria-label="${loc === 'tr' ? 'Ana menü' : 'Main menu'}">${nav}<a class="lang" href="${altPath}" hreflang="${other(loc)}" lang="${other(loc)}" aria-label="${L.otherLangLabel}">${L.otherLang}</a></nav>
+</div></header>
+<main id="main">
+${body}
+</main>
+<footer class="site-foot"><div class="wrap foot-grid">
+  <div><p class="foot-name">Baskı Sistemleri</p><p>${L.brandSub}</p></div>
+  <p>${L.footerNote}</p>
+  <p><a href="${R[loc].maven}">${L.brandMaven} ↗</a><br><span class="foot-count">${L.footerCatalogue(products.length)}</span></p>
+</div></footer>
+</body></html>`;
+}
+const pages = [];
+const addPage = (path, html) => pages.push([path, html]);
+const img = p => `/img/${p.id}.webp`;
+const altOf = (p, loc) => scrub(p.image.alt?.[loc] || p.model);
+
+// ---------- home ----------
+function homePage(loc) {
+  const L = strings[loc];
+  const placed = products.filter(p => p.m);
+  const groups = groupByWidth(placed);
+  const hero = byId.get('a-3202uv');
+  const heroMw = hero.mw, heroOff = (heroMw - hero.m.w) / 2;
+  const marks = groups.map(([w, list]) => ({mm: w, count: list.length, href: `${R[loc].compare}#w-${w}`, label: `${fmtM(w, loc)}: ${L.tapeCount(list.length)}`}));
+  const minW = groups[0][0], maxW = groups.at(-1)[0];
+
+  const widthRows = groups.map(([w, list]) => `<li class="w-row" id="w-${w}">
+    <a class="w-fig" href="${R[loc].compare}#w-${w}">${fmtM(w, loc)}</a>
+    <span class="w-bar" style="--w:${(w / TAPE_MM).toFixed(4)}" aria-hidden="true"></span>
+    <span class="w-models">${list.map(p => `<a href="${R[loc].product(p)}">${esc(p.model)}</a>`).join('<span aria-hidden="true"> · </span>')}</span>
+  </li>`).join('');
+
+  const beds = [];
+  for (const p of products.filter(p => p.family === 'uv-flatbed' && p.m?.d)) {
+    const key = `${p.m.w}x${p.m.d}`; let b = beds.find(x => x.key === key);
+    if (!b) beds.push(b = {key, m: p.m, list: []});
+    b.list.push(p);
   }
-  return spec.value.replaceAll(' | ', ' · ').replaceAll('(opt.)', '(isteğe bağlı)');
-}
-const mainSpec = item => item.specs.find(spec => ['Baskı alanı', 'Baskı genişliği'].includes(spec.tr)) ?? item.specs[0];
+  beds.sort((a, b) => a.m.w * a.m.d - b.m.w * b.m.d);
+  const boardBlock = `<section class="board-sec" aria-labelledby="board-t"><div class="wrap">
+    <h2 id="board-t" class="sec-title">${L.boardTitle}</h2>
+    <p class="sec-lead">${L.boardLead}</p>
+    <ol class="beds">${beds.map(b => `<li class="bed-item">
+      ${bedPlan(b.m, loc, true)}
+      <p class="bed-size">${widthText(b.m, loc)}</p>
+      <p class="bed-verdict ${boardFits(b.m) ? 'fits' : 'nofit'}">${boardFits(b.m) ? L.boardFits : L.boardNoFit}</p>
+      <p class="bed-models">${b.list.map(p => `<a href="${R[loc].product(p)}">${esc(p.model)}</a>`).join(', ')}</p>
+    </li>`).join('')}</ol>
+    <p class="legend"><span class="lg lg-bed"></span>${L.boardLegendBed} <span class="lg lg-board"></span>${L.boardLegendBoard}</p>
+  </div></section>`;
 
-const familyLinks = products.map(item => `
-    <li><a href="#${escape(item.id)}">${escape(families.get(item.family))} <span aria-hidden="true">↘</span></a></li>`).join('');
-const cards = products.map(item => {
-  const primary = mainSpec(item);
-  const plate = plates[item.id];
-  const illustration = plate ? `<figure class="technical-plate"><img src="./plates/${plate.file}" alt="${escape(item.model)} · ${plate.caption}" loading="lazy"><figcaption>${plate.caption} · Üretici broşürü, s. 2</figcaption></figure>` : '';
-  const additional = item.specs.filter(spec => spec !== primary);
-  return `
-<article class="product" id="${escape(item.id)}" aria-labelledby="${escape(item.id)}-title">
-  <div class="product-stage"><img src="./images/${escape(basename(item.image))}" alt="${escape(item.model)} baskı makinesi" loading="lazy" decoding="async"></div>
-  <div class="product-copy">
-    <p class="eyebrow">${escape(families.get(item.family))}</p>
-    <h3 id="${escape(item.id)}-title"><a href="./modeller/${encodeURIComponent(item.id)}/">${escape(item.model)}</a></h3>
-    <p class="product-summary">${escape(item.summary.tr)}</p>
-    <dl class="key-spec">
-      <dt>${escape(primary.tr)}</dt><dd>${escape(displaySpec(primary))}</dd>
-    </dl>${additional.length ? `
-    <details>
-      <summary>Diğer teknik özellikler</summary>
-      <dl class="spec-table">${additional.map(spec => `<div><dt>${escape(spec.tr)}</dt><dd>${escape(displaySpec(spec))}</dd></div>`).join('')}</dl>
-      <p class="source">Üretici broşürü, s. ${escape(item.sources?.[0]?.page ?? item.source.page)}</p>
-      ${illustration}
-    </details>` : `
-    <p class="source">Üretici broşürü, s. ${escape(item.source.page)}</p>`}
-    <a class="series-link" href="./modeller/${encodeURIComponent(item.id)}/">Model sayfası →</a>
+  const famRows = families.map(f => {
+    const list = products.filter(p => p.family === f.id);
+    const ws = list.filter(p => p.m).map(p => p.m.w);
+    const pics = list.filter(p => p.scope !== 'series-catalogue').slice(0, 4);
+    const pics2 = pics.length ? pics : list.slice(0, 3);
+    return `<li class="fam-row">
+      <a class="fam-link" href="${R[loc].family(f.id)}">
+        <span class="fam-name">${esc(f.label[loc])}</span>
+        <span class="fam-meta">${L.familyCount(list.length)}${ws.length ? ` · ${L.familyRange(fmtM(Math.min(...ws), loc), fmtM(Math.max(...ws), loc))}` : ''}</span>
+        <span class="fam-text">${esc(familyCopy[f.id][loc])}</span>
+        <span class="fam-pics" aria-hidden="true">${pics2.map(p => `<img src="${img(p)}" alt="" loading="lazy" width="${p.image.width}" height="${p.image.height}">`).join('')}</span>
+      </a></li>`;
+  }).join('');
+
+  const body = `<section class="hero"><div class="wrap">
+    <h1 class="hero-title">${L.heroTitle}</h1>
+    <p class="hero-lead">${L.heroLead(placed.length, fmtM(minW, loc), fmtM(maxW, loc))}</p>
   </div>
-</article>`;
-}).join('');
-
-const template = await readFile(resolve(root, 'template.html'), 'utf8');
-const home = await readFile(resolve(root,'home.html'),'utf8');
-const substitutions = {
-  MAVEN: escape(maven.href),
-  CARDS: cards,
-  FAMILIES: familyLinks,
-  HERO_ID: escape(hero.id),
-  HERO_MODEL: escape(hero.model),
-  COVER_CLASS: cover ? 'linework' : '',
-  COVER_SRC: cover ? './plates/' + cover.file : './images/' + escape(basename(hero.image)),
-  COVER_ALT: cover ? escape(hero.model + ' ön ve yan teknik görünüşü') : escape(hero.model),
-  COVER_CAPTION: cover ? 'Ön ve yan görünüş · Üretici broşürü, s. 2' : escape(families.get(hero.family)),
-};
-
-const fill = (source, values) => source.replace(/\{\{([A-Z_]+)\}\}/g, (_,key) => {
-  if (!(key in values)) throw new Error('Missing template field ' + key);
-  return values[key];
-});
-async function writePage(folder,base,title,description,body) {
-  const directory = resolve(output,folder);
-  await mkdir(directory,{recursive:true});
-  const html = fill(template,{BASE:base,MAVEN:escape(maven.href),TITLE:escape(title),DESCRIPTION:escape(description),MAIN:body,PAGE:escape(folder.split('/')[0] || 'home'),
-    APPLICATION_STATE:folder==='uygulamalar'?'aria-current="page"':'', BRAND_STATE:folder==='marka'?'aria-current="page"':''});
-  await writeFile(resolve(directory,'index.html'),html);
+  <div class="wrap-wide">
+    ${tape({loc, marks, label: L.tapeLabel, legend: L.stemsLegend, fill: {from: heroOff, to: heroOff + hero.m.w},
+      photo: {src: img(hero), alt: altOf(hero, loc), width: hero.image.width, height: hero.image.height, from: 0, to: heroMw, eager: true}})}
+    <p class="tape-caption"><a href="${R[loc].product(hero)}">${esc(L.heroCaption(hero.model, fmtM(heroMw, loc), fmtM(hero.m.w, loc)))}</a></p>
+  </div></section>
+  <nav class="wrap fam-inline" aria-label="${L.familiesTitle}">${families.map(f => `<a href="${R[loc].family(f.id)}">${esc(f.label[loc])}</a>`).join('')}</nav>
+  <section class="wrap width-sec" aria-labelledby="w-t">
+    <h2 id="w-t" class="sec-title">${L.byWidthTitle}</h2><p class="sec-lead">${L.byWidthLead}</p>
+    <ol class="w-list">${widthRows}</ol>
+  </section>
+  ${boardBlock}
+  <section class="wrap fam-sec" id="aileler" aria-labelledby="f-t">
+    <h2 id="f-t" class="sec-title">${L.familiesTitle}</h2>
+    <ol class="fam-list">${famRows}</ol>
+  </section>
+  <section class="maven-sec"><div class="wrap maven-in">
+    <h2 class="sec-title">${L.mavenTitle}</h2><p>${L.mavenText}</p><a class="btn" href="${R[loc].maven}">${L.mavenLink} ↗</a>
+  </div></section>`;
+  return shell({loc, title: 'Baskı Sistemleri', description: L.metaHome, path: R[loc].home, altPath: R[other(loc)].home, body, page: 'home'});
 }
-await writePage('','./','UV baskı makineleri','Maven’in baskı sistemleri ürün markası. Seçili makineler, uygulamalar ve teknik çizimler.',fill(home,substitutions));
-await writePage('karsilastir','../','Modelleri karşılaştır','Üç UV serisinin baskı ölçüleri ve kafa seçenekleri.', comparisonPage({products,families,escape,displaySpec}));
-await writePage('marka','../','Marka hakkında','Baskı Sistemleri ürün markası ve ana firma Maven.',aboutPage(maven,escape));
-await writePage('uygulamalar','../','Vitrin ve mağaza grafikleri','Vitrin ve mağaza grafiği uygulamaları.',applicationPage(products.find(p=>p.id === 'aj-1602-uv')));
-for(const item of products) {
-  const body = seriesPage({item,family:families.get(item.family),plate:plates[item.id],photo:escape(basename(item.image)),escape,displaySpec,maven,otherProducts:products.filter(p=>p.id!==item.id)});
-  await writePage('modeller/'+item.id,'../../',item.model,item.summary.tr,body);
+
+// Flatbed plan drawn to scale with a 122 × 244 board laid on it.
+// `common` = all plans share the biggest bed's scale so they compare by eye.
+function bedPlan(m, loc, common) {
+  const L = strings[loc];
+  const scaleW = common ? 3400 : Math.max(m.w, BOARD[0]) + 100;
+  const scaleH = common ? 2200 : Math.max(m.d, BOARD[1]) + 100;
+  const bx = 20, by = 20;
+  return `<svg class="plan" viewBox="0 0 ${scaleW + 40} ${scaleH + 40}" role="img" aria-label="${esc(`${L.boardLegendBed} ${widthText(m, loc)}, ${L.boardLegendBoard}: ${boardFits(m) ? L.boardFits : L.boardNoFit}`)}">
+    <rect class="plan-bed" x="${bx}" y="${by}" width="${m.w}" height="${m.d}"/>
+    <rect class="plan-board" x="${bx}" y="${by}" width="${BOARD[0]}" height="${BOARD[1]}"/>
+  </svg>`;
 }
-await Promise.all([
-  copyFile(resolve(root, 'styles.css'), resolve(output, 'styles.css')),
-  copyFile(resolve(root, 'favicon.svg'), resolve(output, 'favicon.svg')),
-  cp(resolve(root, 'plates'), resolve(output, 'plates'), {recursive:true}),
-  cp(resolve(root, 'fonts'), resolve(output, 'fonts'), {recursive: true}),
-]);
-console.log('Built preview for ' + products.map(item => item.model).join(', '));
+
+// ---------- family ----------
+function keyFacts(p, loc) {
+  const L = strings[loc], s = p.specs;
+  const rows = [];
+  if (s.printHeads) rows.push([L.keyHeads, tx(s.printHeads.text, loc)]);
+  if (s.inkType) rows.push([L.keyInk, tx(s.inkType.text, loc)]);
+  else if (s.colors) rows.push([L.keyColors, tx(s.colors.text, loc)]);
+  const ts = topSpeed(p, loc); if (ts) rows.push([L.keySpeed, ts]);
+  return rows.length ? `<dl class="facts">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>` : '';
+}
+function familyPage(f, loc) {
+  const L = strings[loc];
+  const list = products.filter(p => p.family === f.id).sort((a, b) => (a.m?.w ?? 0) - (b.m?.w ?? 0));
+  const primary = list.filter(p => p.scope !== 'series-catalogue');
+  const series = list.filter(p => p.scope === 'series-catalogue');
+  const groups = groupByWidth(list);
+  const marks = groups.map(([w, ps]) => ({mm: w, count: ps.length, short: fmtM(w, loc).replace(' m', ''), href: `#m-${ps[0].id}`, label: `${fmtM(w, loc)}: ${ps.map(p => p.model).join(', ')}`}));
+  const card = p => `<li class="mc" id="m-${p.id}">
+    <a class="mc-pic${p.image.transparent ? '' : ' on-sheet'}" href="${R[loc].product(p)}" tabindex="-1" aria-hidden="true"><img src="${img(p)}" alt="" loading="lazy" width="${p.image.width}" height="${p.image.height}"></a>
+    <div class="mc-head">
+      <h3 class="mc-model"><a href="${R[loc].product(p)}" lang="en">${esc(p.model)}</a></h3>
+      ${p.variant ? `<p class="mc-variant">${tx(p.variant, loc)}</p>` : ''}
+      <p class="mc-width"><span class="kind">${p.m ? L.widthKind[p.m.kind] : ''}</span>${widthText(p.m, loc)}</p>
+    </div>
+    ${keyFacts(p, loc)}</li>`;
+  const ws = list.filter(p => p.m).map(p => p.m.w);
+  const body = `<div class="wrap crumbs-wrap"><nav class="crumbs" aria-label="${L.breadcrumbs}"><a href="${R[loc].home}">${L.home}</a><span aria-hidden="true">/</span><span>${esc(f.label[loc])}</span></nav></div>
+  <section class="wrap fam-head">
+    <h1 class="page-title">${esc(f.label[loc])}</h1>
+    <p class="fam-headline">${L.familyCount(list.length)}${ws.length ? ` · ${L.familyRange(fmtM(Math.min(...ws), loc), fmtM(Math.max(...ws), loc))}` : ''}</p>
+    <p class="sec-lead">${esc(familyCopy[f.id][loc])}</p>
+  </section>
+  ${marks.length ? `<div class="wrap-wide">${tape({loc, marks, label: L.tapeLabel, compact: true})}</div>` : ''}
+  ${primary.length ? `<section class="wrap mc-sec"><h2 class="sub-title">${f.id === 'dtf-accessory' ? L.familyAccessory : L.familyPrimary}</h2><ol class="mc-list">${primary.map(card).join('')}</ol></section>` : ''}
+  ${series.length ? `<section class="wrap mc-sec"><h2 class="sub-title">${L.familySeries}</h2><p class="note">${L.familySeriesNote}</p><ol class="mc-list mc-list--small">${series.map(card).join('')}</ol></section>` : ''}`;
+  return shell({loc, title: f.label[loc], description: familyCopy[f.id][loc], path: R[loc].family(f.id), altPath: R[other(loc)].family(f.id), body, page: 'navMachines'});
+}
+
+// ---------- product ----------
+function productPage(p, loc) {
+  const L = strings[loc], s = p.specs;
+  const maker = makerName(p);
+  const sib = products.filter(x => x.family === p.family && x.id !== p.id);
+  const off = p.mw && p.m ? (p.mw - p.m.w) / 2 : 0;
+  const photoOnTape = p.mw && p.mw <= TAPE_MM && p.m?.kind === 'print';
+  const tapeEl = p.m ? tape({loc, label: L.tapeThis(widthText(p.m, loc)), compact: true,
+    fill: {from: photoOnTape ? off : 0, to: (photoOnTape ? off : 0) + p.m.w},
+    photo: photoOnTape ? {src: img(p), alt: '', width: p.image.width, height: p.image.height, from: 0, to: p.mw} : null}) : '';
+  const speeds = p.speeds.length ? (() => {
+    const max = Math.max(...p.speeds.map(x => num(x.value) ?? 0)) || 1;
+    return `<section class="wrap block" aria-labelledby="sp-t"><h2 id="sp-t" class="sub-title">${L.speedsTitle}</h2><p class="note">${L.speedsLead}</p>
+    <ol class="speeds">${p.speeds.map(x => { const v = num(x.value); return `<li><span class="sp-mode">${tx(x.mode, loc)}${x.resolution && !String(x.mode[loc]).includes(x.resolution) ? ` · ${esc(x.resolution)}` : ''}</span>
+      <span class="sp-bar" style="--v:${v ? (v / max).toFixed(3) : 0}" aria-hidden="true"></span>
+      <span class="sp-val">${v != null ? `${esc(typeof x.value === 'string' ? x.value.replace('.', loc === 'tr' ? ',' : '.') : fmtNum(v, loc))} ${unitText(x.unit, loc)}` : `<span title="${esc(L.speedPerTime)}">${esc(x.raw)}</span>`}</span>
+      <span class="pg">${L.pageAbbr} ${x.source.page}</span></li>`; }).join('')}</ol></section>`;
+  })() : '';
+  const specRows = specMeta.order.filter(k => s[k]).map(k => `<div><dt>${esc(specMeta.labels[k][loc])}</dt><dd>${tx(s[k].text, loc)}</dd><dd class="pg">${L.pageAbbr} ${s[k].source.page}</dd></div>`).join('');
+  const extras = p.extras.filter(e => !HIDDEN_EXTRAS.has(e.key));
+  const printsOn = p.applications ? `<ul class="prints-list">${p.applications[loc].map(a => `<li>${esc(scrub(a))}</li>`).join('')}</ul><p class="note">${L.printsOnSource(p.applications.source.page)}</p>`
+    : p.printsOn ? `<p class="prints-text">${tx(p.printsOn, loc)}</p><p class="note">${L.printsOnSource(p.printsOn.source.page)}</p>` : '';
+  const plate = plates[p.id];
+  const apps = appPhotos[p.id];
+  const sources = p.sources.map(src => `${SHOW_BRAND ? `<span lang="en">${esc(src.file)}</span>` : L.sourcePage}, ${L.pageAbbr} ${src.pages.join(', ')}`).join('; ');
+  const bed = p.family === 'uv-flatbed' && p.m?.d;
+  const body = `<div class="wrap crumbs-wrap"><nav class="crumbs" aria-label="${L.breadcrumbs}"><a href="${R[loc].home}">${L.home}</a><span aria-hidden="true">/</span><a href="${R[loc].family(p.family)}">${esc(p.familyLabel[loc])}</a><span aria-hidden="true">/</span><span lang="en">${esc(p.model)}</span></nav></div>
+  <section class="wrap pd-hero">
+    <figure class="pd-pic${p.image.transparent ? '' : ' on-sheet'}"><img src="${img(p)}" alt="${esc(altOf(p, loc))}" width="${p.image.width}" height="${p.image.height}" fetchpriority="high"></figure>
+    <div class="pd-copy">
+      <p class="pd-family"><a href="${R[loc].family(p.family)}">${esc(p.familyLabel[loc])}</a>${maker ? ` · ${L.maker}: <span lang="en">${esc(maker)}</span>` : ''}</p>
+      <h1 class="pd-model" lang="en">${esc(p.model)}</h1>
+      ${p.variant ? `<p class="pd-variant">${tx(p.variant, loc)}</p>` : ''}
+      ${p.m ? `<p class="pd-width"><span class="kind">${L.widthKind[p.m.kind]}</span><span class="big">${widthText(p.m, loc)}</span></p>` : ''}
+      <p class="pd-summary">${tx(p.summary, loc)}</p>
+      <p class="pd-actions"><a class="btn" href="${esc(R[loc].quote(p))}">${L.quote} ↗</a><a class="text-link" href="#teknik">${L.toSpecs} ↓</a></p>
+      <p class="note">${L.quoteNote}</p>
+    </div>
+  </section>
+  ${p.scope === 'series-catalogue' ? `<p class="wrap warn">${L.seriesWarning}</p>` : ''}
+  ${tapeEl ? `<div class="wrap-wide pd-tape">${tapeEl}<p class="tape-caption">${esc(L.tapeThis(widthText(p.m, loc)))}${photoOnTape ? ' ' + esc(L.machineAtScale(fmtM(p.mw, loc))) : ''}</p></div>` : ''}
+  ${bed ? `<section class="board-sec board-sec--one"><div class="wrap board-one">${bedPlan(p.m, loc, false)}<div><h2 class="sub-title">${L.boardTitle}</h2><p class="bed-verdict big ${boardFits(p.m) ? 'fits' : 'nofit'}">${boardFits(p.m) ? L.boardFits : L.boardNoFit}</p><p class="legend"><span class="lg lg-bed"></span>${L.boardLegendBed} ${widthText(p.m, loc)} <span class="lg lg-board"></span>${L.boardLegendBoard}</p></div></div></section>` : ''}
+  ${printsOn ? `<section class="wrap block" aria-labelledby="po-t"><h2 id="po-t" class="sub-title">${L.printsOnTitle}</h2>${printsOn}</section>` : ''}
+  ${apps ? `<section class="wrap block"><h2 class="sub-title">${L.appPhotosTitle}</h2><div class="apps">${apps.files.map(a => `<figure><img src="/plates/${a.file}" alt="${esc(a.alt[loc])}" loading="lazy"></figure>`).join('')}</div><p class="note">${L.appPhotosCaption(apps.page)}</p></section>` : ''}
+  ${speeds}
+  <section class="wrap block" id="teknik" aria-labelledby="sx-t"><h2 id="sx-t" class="sub-title">${L.specsTitle}</h2><p class="note">${L.specsNote}</p>
+    <dl class="specs">${specRows}</dl>
+    ${extras.length ? `<h3 class="mini-title">${L.extrasTitle}</h3><dl class="specs specs--extras">${extras.map(e => `<div><dt>${tx(e.label, loc)}</dt><dd>${tx(e.text, loc)}</dd><dd class="pg">${L.pageAbbr} ${e.source.page}</dd></div>`).join('')}</dl>` : ''}
+    <p class="source-line"><strong>${L.sourceLine}:</strong> ${sources}</p>
+  </section>
+  ${plate ? `<section class="wrap block"><h2 class="sub-title">${L.drawingTitle}</h2><figure class="plate"><img src="/plates/${plate.file}" alt="${esc(`${p.model}: ${L.drawingTitle}`)}" loading="lazy"><figcaption>${esc(L.drawingCaption(p.model, plate.page))}</figcaption></figure></section>` : ''}
+  ${sib.length ? `<nav class="wrap block sib" aria-labelledby="sib-t"><h2 id="sib-t" class="sub-title">${L.sameFamily}</h2><ul>${sib.map(x => `<li><a href="${R[loc].product(x)}"><span class="sib-m"><span lang="en">${esc(x.model)}</span>${x.variant ? `<small>${tx(x.variant, loc)}</small>` : ''}</span><span class="sib-w">${widthText(x.m, loc)}</span></a></li>`).join('')}</ul></nav>` : ''}`;
+  return shell({loc, title: p.model, description: scrub(p.summary[loc]), path: R[loc].product(p), altPath: R[other(loc)].product(p), body, page: 'navMachines'});
+}
+
+// ---------- compare / search ----------
+function comparePage(loc) {
+  const L = strings[loc];
+  const sorted = [...products].sort((a, b) => (a.m?.w ?? 1e9) - (b.m?.w ?? 1e9) || a.model.localeCompare(b.model));
+  let lastW = null;
+  const rows = sorted.map(p => {
+    const anchor = p.m && p.m.w !== lastW ? ` id="w-${p.m.w}"` : '';
+    if (p.m) lastW = p.m.w;
+    const hay = [p.model, p.familyLabel.tr, p.familyLabel.en, scrub(p.summary[loc]), p.specs.printHeads?.text[loc], p.specs.inkType?.text[loc], p.printsOn?.[loc], ...(p.applications?.[loc] || []), maker(p)].filter(Boolean).join(' ').toLocaleLowerCase(loc === 'tr' ? 'tr-TR' : 'en-GB');
+    return `<tr${anchor} data-family="${p.family}" data-hay="${esc(scrub(hay))}">
+      <th scope="row"><a href="${R[loc].product(p)}" lang="en">${esc(p.model)}</a>${p.variant ? `<small>${tx(p.variant, loc)}</small>` : ''}</th>
+      <td data-label="${L.colWidth}" class="c-w"><span class="c-in">${p.m ? `<span class="c-bar" style="--w:${(p.m.w / TAPE_MM).toFixed(4)}" aria-hidden="true"></span>` : ''}${widthText(p.m, loc)}</span></td>
+      <td data-label="${L.colFamily}">${esc(p.familyLabel[loc])}</td>
+      <td data-label="${L.colHeads}">${p.specs.printHeads ? tx(p.specs.printHeads.text, loc) : L.unknown}</td>
+      <td data-label="${L.colInk}">${p.specs.inkType ? tx(p.specs.inkType.text, loc) : L.unknown}</td>
+      <td data-label="${L.colSpeed}">${topSpeed(p, loc) ?? L.unknown}</td>
+    </tr>`;
+  }).join('');
+  const body = `<section class="wrap fam-head"><h1 class="page-title">${L.compareTitle}</h1><p class="sec-lead">${L.compareLead}</p></section>
+  <div class="wrap filter" data-filter hidden>
+    <label class="f-search"><span>${L.searchLabel}</span><input type="search" placeholder="${esc(L.searchPlaceholder)}" autocomplete="off" data-q></label>
+    <label class="f-fam"><span>${L.familyFilter}</span><select data-fam><option value="">${L.allFamilies}</option>${families.map(f => `<option value="${f.id}">${esc(f.label[loc])}</option>`).join('')}</select></label>
+    <p class="f-count" aria-live="polite" data-count data-one="${esc(L.resultsCount(1))}" data-many="${esc(L.resultsCount(2).replace('2', '{n}'))}">${L.resultsCount(products.length)}</p>
+  </div>
+  <noscript><p class="wrap note">${L.noJs}</p></noscript>
+  <div class="wrap"><table class="cmp"><thead><tr><th scope="col">${L.colModel}</th><th scope="col">${L.colWidth}</th><th scope="col">${L.colFamily}</th><th scope="col">${L.colHeads}</th><th scope="col">${L.colInk}</th><th scope="col">${L.colSpeed}</th></tr></thead><tbody>${rows}</tbody></table>
+  <p class="empty" data-empty hidden>${L.noResults}</p></div>
+  <script src="/compare.js" defer></script>`;
+  return shell({loc, title: L.compareTitle, description: L.compareLead, path: R[loc].compare, altPath: R[other(loc)].compare, body, page: 'navCompare'});
+}
+function maker(p) { return makerName(p); }
+
+function brandPage(loc) {
+  const L = strings[loc];
+  const body = `<section class="wrap fam-head brand-page"><h1 class="page-title">${L.brandTitle}</h1><p class="sec-lead">${L.brandLead}</p>
+    <div class="prose"><p>${L.brandBody1}</p><p>${L.brandBody2}</p><p><a class="btn" href="${R[loc].maven}">${L.brandMaven} ↗</a></p></div></section>`;
+  return shell({loc, title: L.navBrand, description: L.brandLead, path: R[loc].brand, altPath: R[other(loc)].brand, body, page: 'navBrand'});
+}
+function notFound() {
+  const L = strings.tr;
+  return shell({loc: 'tr', title: L.notFoundTitle, description: L.notFoundTitle, path: '/404', altPath: '/en/', page: '',
+    body: `<section class="wrap fam-head"><h1 class="page-title">${L.notFoundTitle}</h1><p class="sec-lead">${L.notFoundText} <a href="/karsilastir/">/karsilastir/</a> · <span lang="en">English: <a href="/en/compare/">/en/compare/</a></span></p></section>`});
+}
+
+// ---------- write ----------
+for (const loc of ['tr', 'en']) {
+  addPage(R[loc].home, homePage(loc));
+  addPage(R[loc].compare, comparePage(loc));
+  addPage(R[loc].brand, brandPage(loc));
+  for (const f of families) addPage(R[loc].family(f.id), familyPage(f, loc));
+  for (const p of products) addPage(R[loc].product(p), productPage(p, loc));
+}
+
+await rm(out, {recursive: true, force: true});
+for (const [path, html] of pages) {
+  const dir = resolve(out, '.' + path);
+  await mkdir(dir, {recursive: true});
+  await writeFile(resolve(dir, 'index.html'), html);
+}
+await writeFile(resolve(out, '404.html'), notFound());
+await writeFile(resolve(out, 'styles.css'), css);
+await cp(resolve(root, 'src/compare.js'), resolve(out, 'compare.js'));
+await cp(resolve(root, 'public'), out, {recursive: true});
+await mkdir(resolve(out, 'img'), {recursive: true});
+for (const p of products) await cp(cat(p.image.web), resolve(out, 'img', p.id + '.webp'));
+
+// ---------- guards ----------
+// 1. No prices or cost terms anywhere in the output. 2. No maker name when the switch is off.
+// Currency codes are matched case-sensitively ("Try something shorter" is not TRY).
+const priceRe = /(₺|\$\s?\d|€|\b(?:USD|EUR|TRY|RMB|CNY|FOB|EXW|KDV)\b|\b[Ff]iyat|\b[Pp]rices?\b)/;
+const brandRe = /\b(ainkjet|lanqi|ruiyin|fayon|oric)\b/i;
+let problems = [];
+async function scan(dir) {
+  for (const e of await readdir(dir, {withFileTypes: true})) {
+    const f = resolve(dir, e.name);
+    if (e.isDirectory()) await scan(f);
+    else if (/\.(html|js|css)$/.test(e.name)) {
+      const text = await readFile(f, 'utf8');
+      const visible = text.replace(/<script[\s\S]*?<\/script>/g, '');
+      const pm = visible.match(priceRe); if (pm) problems.push(`price-like "${pm[0]}" in ${f}`);
+      if (!SHOW_BRAND) { const bm = text.match(brandRe); if (bm) problems.push(`maker name "${bm[0]}" in ${f}`); }
+    }
+  }
+}
+await scan(out);
+if (problems.length) { console.error(problems.slice(0, 20).join('\n')); throw new Error(`${problems.length} guard failure(s)`); }
+console.log(`Built ${pages.length + 1} pages (${products.length} products × 2 locales), maker names ${SHOW_BRAND ? 'shown' : 'hidden'}. Guards passed: no prices${SHOW_BRAND ? '' : ', no maker names'}.`);
