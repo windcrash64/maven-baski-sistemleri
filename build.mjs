@@ -485,7 +485,8 @@ function brandPage(loc) {
 function notFound() {
   const L = strings.tr;
   return shell({loc: 'tr', title: L.notFoundTitle, description: L.notFoundTitle, path: '/404', altPath: '/en/', page: '',
-    body: `<section class="wrap fam-head"><h1 class="page-title">${L.notFoundTitle}</h1><p class="sec-lead">${L.notFoundText} <a href="/karsilastir/">/karsilastir/</a> · <span lang="en">English: <a href="/en/compare/">/en/compare/</a></span></p></section>`});
+    body: `<section class="wrap fam-head"><h1 class="page-title">${L.notFoundTitle}</h1><p class="sec-lead">${L.notFoundText} <a href="/karsilastir/">/karsilastir/</a></p></section>
+<section class="wrap fam-head" lang="en"><h2 class="page-title">${strings.en.notFoundTitle}</h2><p class="sec-lead">${strings.en.notFoundText} <a href="/en/compare/">/en/compare/</a></p></section>`});
 }
 
 // ---------- write ----------
