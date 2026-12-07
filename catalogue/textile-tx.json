@@ -1,0 +1,5623 @@
+{
+  "family": {
+    "id": "textile-tx",
+    "label": {
+      "tr": "Süblimasyon ve Tekstil (TX)",
+      "en": "Sublimation and Textile (TX)"
+    }
+  },
+  "products": [
+    {
+      "id": "aj-1902tx",
+      "brand": "Ainkjet",
+      "model": "AJ-1902TX",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "Süblimasyon mürekkepli, 1,9 m baskı genişlikli, 2 adet I3200-A1 kafalı rulo yazıcı. 4 pas 720x1200 dpi modunda 40 m²/sa verdiği yazıyor.",
+        "en": "A 1.9 m dye-sublimation roll printer with two I3200-A1 heads and CMYK ink. The sheet lists 40 m²/h at 4 pass, 720x1200 dpi."
+      },
+      "printsOn": null,
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-1902TX.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1900 mm (74,8 in)",
+            "en": "1900 mm (74.8 in)"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1930,
+          "unit": "mm",
+          "text": {
+            "tr": "1930 mm (75,9 in)",
+            "en": "1930 mm (75.9 in)"
+          },
+          "raw": "75.9 in.(1930 mm)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm (39 mil)",
+            "en": "Maximum 1 mm (39 mil)"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg (176 lb)",
+            "en": "80 kg (176 lb)"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Dual i3200 print heads (2 x I3200-A1)",
+          "unit": null,
+          "text": {
+            "tr": "2 adet i3200 baskı kafası (2 × I3200-A1)",
+            "en": "Two i3200 print heads (2 × I3200-A1)"
+          },
+          "raw": "Dual i3200 Print Heads",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 2,
+          "model": "i3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": 4,
+          "unit": null,
+          "text": {
+            "tr": "4 renk (CMYK)",
+            "en": "4 colors (CMYK)"
+          },
+          "raw": "4 Colors",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Dye Sublimation Ink",
+          "unit": null,
+          "text": {
+            "tr": "Boyar madde süblimasyon mürekkebi",
+            "en": "Dye sublimation ink"
+          },
+          "raw": "Dye Sublimation Ink",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş + 1,5 L mürekkep tankı)",
+            "en": "4*4 CISS (220 ml cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 3600,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 3600 dpi",
+            "en": "Maximum 3600 dpi"
+          },
+          "raw": "Maximum 3600 dpi",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater, infrared dryer and fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "LAN",
+          "unit": null,
+          "text": {
+            "tr": "LAN",
+            "en": "LAN"
+          },
+          "raw": "LAN",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C, 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2900 x 750 x 1550",
+          "unit": "mm",
+          "text": {
+            "tr": "2900 (G) x 750 (D) x 1550 (Y) mm, ayaklı (114 x 29,5 x 61 in)",
+            "en": "2900 (W) x 750 (D) x 1550 (H) mm with stand (114 x 29.5 x 61 in)"
+          },
+          "raw": "114(W)x29.5(D)x61(H) in. (2900(W)x750(D)x1550(H) mm )",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 280,
+          "unit": "kg",
+          "text": {
+            "tr": "280 kg, ayaklı (617,2 lb)",
+            "en": "280 kg with stand (617.2 lb)"
+          },
+          "raw": "617.2lb. (280 kg)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3000 x 760 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "3000 (G) x 760 (D) x 760 (Y) mm; ambalajlı 300 kg",
+            "en": "3000 (W) x 760 (D) x 760 (H) mm; packing weight 300 kg"
+          },
+          "raw": "118(W)x29.9(D)x29.9H) in. (3000(W)x760(D)x760(H) mm ); Packing Weight 661.3 lb. (300 kg)",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 pas",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 40,
+          "unit": "m2/h",
+          "raw": "4pass(720*1200dpi):40 sqm/h",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 pas",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 27,
+          "unit": "m2/h",
+          "raw": "6pass(720*1800dpi):27 sqm/h",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma sistemi",
+            "en": "Take-up"
+          },
+          "text": {
+            "tr": "Standart ortam sarma sistemi",
+            "en": "Ordinary media take-up system"
+          },
+          "raw": "Ordinary Media Take Up Systems",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "main-beam",
+          "label": {
+            "tr": "Ana kiriş",
+            "en": "Main beam"
+          },
+          "text": {
+            "tr": "Ana kiriş çelik yerine alüminyum profil; daha iyi mekanik dayanım ve hassasiyet",
+            "en": "Aluminum profile main beam replaces the original steel structure for better mechanical strength and precision"
+          },
+          "raw": "The aluminum profile main beam is used to replace the original steel structure, providing better mechanical strength and mechanical precision.",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "flash-spray-slot",
+          "label": {
+            "tr": "Flash püskürtme yuvası",
+            "en": "Flash spray slot"
+          },
+          "text": {
+            "tr": "Baskı hızını ve doğruluğunu artırmak için flash püskürtme yuvası eklenmiş",
+            "en": "Flash spray slot structure added to improve printing speed and accuracy"
+          },
+          "raw": "Added flash spray slot structure to better improve printing speed and accuracy.",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "printhead-base",
+          "label": {
+            "tr": "Kafa tabanı",
+            "en": "Printhead base"
+          },
+          "text": {
+            "tr": "Kafa tabanı gövdeye gömülü; kafalar taşıyıcı alt plakadan dışarı çıkmaz",
+            "en": "Printhead base is embedded in the structure, so the heads do not protrude from the bottom plate of the trolley"
+          },
+          "raw": "The printheads base is embedded in the structure, so the heads does not protrude from the bottom plate of the trolley, which better protects the print heads .",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep alarmı",
+            "en": "Waste ink alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep variline alarm sistemi eklenmiş",
+            "en": "Waste ink barrel alarm system added"
+          },
+          "raw": "Added a waste ink barrel alarm system for a more user-friendly experience.",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Temiz hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltan standart temiz hava sistemi",
+            "en": "Standard fresh air system reduces dust and ink mist in the printing chamber"
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "USB kablo, ortam kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "USB cable,media clamp,manual,drain bottle,ink cartridges,RIP sofaware,etc.",
+          "source": {
+            "file": "AJ-1902TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1902TX.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Sayfa üzerinde \"Sublimation Printer\" ve \"Dye Sublimation Ink\" yazıyor; bu nedenle textile-tx ailesinde süblimasyon yazıcı olarak sınıflandırıldı. Tablo \"Print Head\" için yalnızca \"Dual i3200\", kapak ise \"2 I3200-A1\" diyor. Baskı ortamı (transfer kağıdı) tabloda belirtilmemiş.",
+        "en": "The sheet calls it a \"Sublimation Printer\" with \"Dye Sublimation Ink\", so it sits in textile-tx as a dye-sublimation printer. The table says \"Dual i3200\" for the heads; the cover says \"2 I3200-A1\". The print media (transfer paper) is not named in the table."
+      },
+      "openQuestions": [
+        "Sheet never names the print media (transfer paper); printsOn left null.",
+        "Applications text prints \"shrit\" (read as shirts).",
+        "RIP software is listed only as \"RIP sofaware,etc.\" under accessories, no brand named; rip left null."
+      ],
+      "slug": "aj-1902tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1902tx.webp",
+        "width": 1273,
+        "height": 757,
+        "transparent": true,
+        "original": "images/originals/aj-1902tx/AJ-1902TX_p1_obj5.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1902TX.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1902TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1902TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1903tx",
+      "brand": "Ainkjet",
+      "model": "AJ-1903TX",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "Süblimasyon mürekkepli, 1,9 m baskı genişlikli rulo yazıcı; üç I3200-A1 kafa. Broşürde hız değeri yalnızca dört kafalı model için verilmiş.",
+        "en": "A 1.9 m dye-sublimation roll printer with three I3200-A1 heads. The brochure gives speeds only for the four-head model."
+      },
+      "printsOn": null,
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1900 mm (74,8 in)",
+            "en": "1900 mm (74.8 in)"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1930,
+          "unit": "mm",
+          "text": {
+            "tr": "1930 mm (75,9 in)",
+            "en": "1930 mm (75.9 in)"
+          },
+          "raw": "75.9 in.(1930 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm (39 mil)",
+            "en": "Maximum 1 mm (39 mil)"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg (176 lb)",
+            "en": "80 kg (176 lb)"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Three/Four i3200 print heads",
+          "unit": null,
+          "text": {
+            "tr": "Üç/dört i3200 baskı kafası seçeneği; bu model: üç (3 × I3200-A1)",
+            "en": "Three/Four i3200 print heads; this model: three (3 × I3200-A1)"
+          },
+          "raw": "Three/Four i3200 Print Heads",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 3,
+          "model": "i3200-A1",
+          "options": "Sheet lists this model together with the other head count: Three/Four i3200 print heads"
+        },
+        "colors": {
+          "value": 4,
+          "unit": null,
+          "text": {
+            "tr": "4 renk (CMYK)",
+            "en": "4 colors (CMYK)"
+          },
+          "raw": "4 Colors",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Dye Sublimation Ink",
+          "unit": null,
+          "text": {
+            "tr": "Boyar madde süblimasyon mürekkebi",
+            "en": "Dye sublimation ink"
+          },
+          "raw": "Dye Sublimation Ink",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş + 1,5 L mürekkep tankı)",
+            "en": "4*4 CISS (220 ml cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 3600,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 3600 dpi",
+            "en": "Maximum 3600 dpi"
+          },
+          "raw": "Maximum 3600 dpi",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater, infrared dryer and fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "LAN",
+          "unit": null,
+          "text": {
+            "tr": "LAN",
+            "en": "LAN"
+          },
+          "raw": "LAN",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C, 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2900 x 750 x 1550",
+          "unit": "mm",
+          "text": {
+            "tr": "2900 (G) x 750 (D) x 1550 (Y) mm, ayaklı (114 x 29,5 x 61 in)",
+            "en": "2900 (W) x 750 (D) x 1550 (H) mm with stand (114 x 29.5 x 61 in)"
+          },
+          "raw": "114(W)x29.5(D)x61(H) in. (2900(W)x750(D)x1550(H) mm )",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 280,
+          "unit": "kg",
+          "text": {
+            "tr": "280 kg, ayaklı (617,2 lb)",
+            "en": "280 kg with stand (617.2 lb)"
+          },
+          "raw": "617.2lb. (280 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3000 x 760 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "3000 (G) x 760 (D) x 760 (Y) mm; ambalajlı 300 kg",
+            "en": "3000 (W) x 760 (D) x 760 (H) mm; packing weight 300 kg"
+          },
+          "raw": "118(W)x29.9(D)x29.9H) in. (3000(W)x760(D)x760(H) mm ); Packing Weight 661.3 lb. (300 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma sistemi",
+            "en": "Take-up"
+          },
+          "text": {
+            "tr": "Standart ortam sarma sistemi",
+            "en": "Ordinary media take-up system"
+          },
+          "raw": "Ordinary Media Take Up Systems",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "main-beam",
+          "label": {
+            "tr": "Ana kiriş",
+            "en": "Main beam"
+          },
+          "text": {
+            "tr": "Ana kiriş çelik yerine alüminyum profil; daha iyi mekanik dayanım ve hassasiyet",
+            "en": "Aluminum profile main beam replaces the original steel structure for better mechanical strength and precision"
+          },
+          "raw": "The aluminum profile main beam is used to replace the original steel structure, providing better mechanical strength and mechanical precision.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "flash-spray-slot",
+          "label": {
+            "tr": "Flash püskürtme yuvası",
+            "en": "Flash spray slot"
+          },
+          "text": {
+            "tr": "Baskı hızını ve doğruluğunu artırmak için flash püskürtme yuvası eklenmiş",
+            "en": "Flash spray slot structure added to improve printing speed and accuracy"
+          },
+          "raw": "Added flash spray slot structure to better improve printing speed and accuracy.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "printhead-base",
+          "label": {
+            "tr": "Kafa tabanı",
+            "en": "Printhead base"
+          },
+          "text": {
+            "tr": "Kafa tabanı gövdeye gömülü; kafalar taşıyıcı alt plakadan dışarı çıkmaz",
+            "en": "Printhead base is embedded in the structure, so the heads do not protrude from the bottom plate of the trolley"
+          },
+          "raw": "The printheads base is embedded in the structure, so the heads does not protrude from the bottom plate of the trolley, which better protects the print heads .",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep alarmı",
+            "en": "Waste ink alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep variline alarm sistemi eklenmiş",
+            "en": "Waste ink barrel alarm system added"
+          },
+          "raw": "Added a waste ink barrel alarm system for a more user-friendly experience.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Temiz hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltan standart temiz hava sistemi",
+            "en": "Standard fresh air system reduces dust and ink mist in the printing chamber"
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "USB kablo, ortam kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "USB cable,media clamp,manual,drain bottle,ink cartridges,RIP sofaware,etc.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşürde iki model ortak tabloyla veriliyor: \"AJ-1903TX/A-1904TX\" (tabloda ikinci kod \"A-1904TX\" diye basılmış). Kapakta \"Three I3200-A1 Heads\" ve \"Four I3200-A1 Heads\" şemaları var; kafa sayısı model sırasına göre atandı. Hız çubuğu kapakta \"1.9m Four I3200 Print Heads Speed\" başlığı altında; bu yüzden 1903TX için hız girilmedi.",
+        "en": "One brochure covers both models with a shared table headed \"AJ-1903TX/A-1904TX\" (the second code is printed as \"A-1904TX\"). The cover shows \"Three I3200-A1 Heads\" and \"Four I3200-A1 Heads\" diagrams; head counts were assigned by model order. The speed bars on the cover are headed \"1.9m Four I3200 Print Heads Speed\", so no speed is entered for the 1903TX."
+      },
+      "openQuestions": [
+        "Sheet gives the head count as \"Three/Four\"; assignment 1903TX = three, 1904TX = four follows model order and the cover diagrams, not an explicit statement.",
+        "Speed values (80 / 54 m2/h) sit in the shared table, but the cover headline attributes them to four heads, so they were put on the 1904TX only; the 1903TX has no stated speed.",
+        "Table prints the second model code as \"A-1904TX\" (typo for AJ-1904TX).",
+        "Sheet never names the print media (transfer paper); printsOn left null."
+      ],
+      "slug": "aj-1903tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1903tx.webp",
+        "width": 1253,
+        "height": 815,
+        "transparent": true,
+        "original": "images/originals/aj-1903tx/AJ-1903TX_1904TX_p1_obj5.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "aj-1904tx"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1903TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1903TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1904tx",
+      "brand": "Ainkjet",
+      "model": "AJ-1904TX",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "Süblimasyon mürekkepli, 1,9 m baskı genişlikli rulo yazıcı; dört I3200-A1 kafa. Kapakta 4 pas 720x1200 dpi için 80 m²/sa yazıyor.",
+        "en": "A 1.9 m dye-sublimation roll printer with four I3200-A1 heads. The cover lists 80 m²/h at 4 pass, 720x1200 dpi."
+      },
+      "printsOn": null,
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1900 mm (74,8 in)",
+            "en": "1900 mm (74.8 in)"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1930,
+          "unit": "mm",
+          "text": {
+            "tr": "1930 mm (75,9 in)",
+            "en": "1930 mm (75.9 in)"
+          },
+          "raw": "75.9 in.(1930 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm (39 mil)",
+            "en": "Maximum 1 mm (39 mil)"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg (176 lb)",
+            "en": "80 kg (176 lb)"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Three/Four i3200 print heads",
+          "unit": null,
+          "text": {
+            "tr": "Üç/dört i3200 baskı kafası seçeneği; bu model: dört (4 × I3200-A1)",
+            "en": "Three/Four i3200 print heads; this model: four (4 × I3200-A1)"
+          },
+          "raw": "Three/Four i3200 Print Heads",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "i3200-A1",
+          "options": "Sheet lists this model together with the other head count: Three/Four i3200 print heads"
+        },
+        "colors": {
+          "value": 4,
+          "unit": null,
+          "text": {
+            "tr": "4 renk (CMYK)",
+            "en": "4 colors (CMYK)"
+          },
+          "raw": "4 Colors",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Dye Sublimation Ink",
+          "unit": null,
+          "text": {
+            "tr": "Boyar madde süblimasyon mürekkebi",
+            "en": "Dye sublimation ink"
+          },
+          "raw": "Dye Sublimation Ink",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş + 1,5 L mürekkep tankı)",
+            "en": "4*4 CISS (220 ml cartridge with 1.5 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 1.5L ink tank)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 3600,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 3600 dpi",
+            "en": "Maximum 3600 dpi"
+          },
+          "raw": "Maximum 3600 dpi",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater, infrared dryer and fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "LAN",
+          "unit": null,
+          "text": {
+            "tr": "LAN",
+            "en": "LAN"
+          },
+          "raw": "LAN",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C, 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2900 x 750 x 1550",
+          "unit": "mm",
+          "text": {
+            "tr": "2900 (G) x 750 (D) x 1550 (Y) mm, ayaklı (114 x 29,5 x 61 in)",
+            "en": "2900 (W) x 750 (D) x 1550 (H) mm with stand (114 x 29.5 x 61 in)"
+          },
+          "raw": "114(W)x29.5(D)x61(H) in. (2900(W)x750(D)x1550(H) mm )",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 280,
+          "unit": "kg",
+          "text": {
+            "tr": "280 kg, ayaklı (617,2 lb)",
+            "en": "280 kg with stand (617.2 lb)"
+          },
+          "raw": "617.2lb. (280 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3000 x 760 x 760",
+          "unit": "mm",
+          "text": {
+            "tr": "3000 (G) x 760 (D) x 760 (Y) mm; ambalajlı 300 kg",
+            "en": "3000 (W) x 760 (D) x 760 (H) mm; packing weight 300 kg"
+          },
+          "raw": "118(W)x29.9(D)x29.9H) in. (3000(W)x760(D)x760(H) mm ); Packing Weight 661.3 lb. (300 kg)",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 pas",
+            "en": "4 pass"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 80,
+          "unit": "m2/h",
+          "raw": "4pass(720*1200dpi):80 sqm/h",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 pas",
+            "en": "6 pass"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 54,
+          "unit": "m2/h",
+          "raw": "6pass(720*1800dpi):54 sqm/h",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma sistemi",
+            "en": "Take-up"
+          },
+          "text": {
+            "tr": "Standart ortam sarma sistemi",
+            "en": "Ordinary media take-up system"
+          },
+          "raw": "Ordinary Media Take Up Systems",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "main-beam",
+          "label": {
+            "tr": "Ana kiriş",
+            "en": "Main beam"
+          },
+          "text": {
+            "tr": "Ana kiriş çelik yerine alüminyum profil; daha iyi mekanik dayanım ve hassasiyet",
+            "en": "Aluminum profile main beam replaces the original steel structure for better mechanical strength and precision"
+          },
+          "raw": "The aluminum profile main beam is used to replace the original steel structure, providing better mechanical strength and mechanical precision.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "flash-spray-slot",
+          "label": {
+            "tr": "Flash püskürtme yuvası",
+            "en": "Flash spray slot"
+          },
+          "text": {
+            "tr": "Baskı hızını ve doğruluğunu artırmak için flash püskürtme yuvası eklenmiş",
+            "en": "Flash spray slot structure added to improve printing speed and accuracy"
+          },
+          "raw": "Added flash spray slot structure to better improve printing speed and accuracy.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "printhead-base",
+          "label": {
+            "tr": "Kafa tabanı",
+            "en": "Printhead base"
+          },
+          "text": {
+            "tr": "Kafa tabanı gövdeye gömülü; kafalar taşıyıcı alt plakadan dışarı çıkmaz",
+            "en": "Printhead base is embedded in the structure, so the heads do not protrude from the bottom plate of the trolley"
+          },
+          "raw": "The printheads base is embedded in the structure, so the heads does not protrude from the bottom plate of the trolley, which better protects the print heads .",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "waste-ink-alarm",
+          "label": {
+            "tr": "Atık mürekkep alarmı",
+            "en": "Waste ink alarm"
+          },
+          "text": {
+            "tr": "Atık mürekkep variline alarm sistemi eklenmiş",
+            "en": "Waste ink barrel alarm system added"
+          },
+          "raw": "Added a waste ink barrel alarm system for a more user-friendly experience.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Temiz hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltan standart temiz hava sistemi",
+            "en": "Standard fresh air system reduces dust and ink mist in the printing chamber"
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "USB kablo, ortam kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "USB cable,media clamp,manual,drain bottle,ink cartridges,RIP sofaware,etc.",
+          "source": {
+            "file": "AJ-1903TX&1904TX.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Tek broşürde iki model ortak tabloyla veriliyor: \"AJ-1903TX/A-1904TX\" (tabloda ikinci kod \"A-1904TX\" diye basılmış). Kapakta \"Three I3200-A1 Heads\" ve \"Four I3200-A1 Heads\" şemaları var; kafa sayısı model sırasına göre atandı.",
+        "en": "One brochure covers both models with a shared table headed \"AJ-1903TX/A-1904TX\" (the second code is printed as \"A-1904TX\"). The cover shows \"Three I3200-A1 Heads\" and \"Four I3200-A1 Heads\" diagrams; head counts were assigned by model order."
+      },
+      "openQuestions": [
+        "Sheet gives the head count as \"Three/Four\"; assignment 1903TX = three, 1904TX = four follows model order and the cover diagrams, not an explicit statement.",
+        "Speed values (80 / 54 m2/h) sit in the shared table, but the cover headline attributes them to four heads, so they were put on the 1904TX only; the 1903TX has no stated speed.",
+        "Table prints the second model code as \"A-1904TX\" (typo for AJ-1904TX).",
+        "Sheet never names the print media (transfer paper); printsOn left null."
+      ],
+      "slug": "aj-1904tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904tx.webp",
+        "width": 1253,
+        "height": 815,
+        "transparent": true,
+        "original": "images/originals/aj-1903tx/AJ-1903TX_1904TX_p1_obj5.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1903TX&1904TX.pdf",
+          "page": 1
+        },
+        "sharedWith": [
+          "aj-1903tx"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1904TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1904TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1904tx-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-1904TX Pro",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "4 adet I3200-A1 kafalı, süblimasyon mürekkepli endüstriyel rulo yazıcı; baskı genişliği 1900 mm, en fazla 1000 m jumbo rulo yüklenebiliyor.",
+        "en": "An industrial dye-sublimation roll printer with four I3200-A1 heads and a 1900 mm print width. The sheet says it takes jumbo rolls up to 1000 m."
+      },
+      "printsOn": null,
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-1904TX Pro.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1900 mm (74,8 in)",
+            "en": "1900 mm (74.8 in)"
+          },
+          "raw": "74.8 in.(1900 mm)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1930,
+          "unit": "mm",
+          "text": {
+            "tr": "1930 mm (75,9 in)",
+            "en": "1930 mm (75.9 in)"
+          },
+          "raw": "75.9 in.(1930 mm)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": {
+          "value": 1,
+          "unit": "mm",
+          "text": {
+            "tr": "En fazla 1 mm (39 mil)",
+            "en": "Maximum 1 mm (39 mil)"
+          },
+          "raw": "Maximum 39 mil(1 mm)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaWeight": {
+          "value": 80,
+          "unit": "kg",
+          "text": {
+            "tr": "80 kg (176 lb)",
+            "en": "80 kg (176 lb)"
+          },
+          "raw": "176 lb.(80 kg)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Four i3200 print heads",
+          "unit": null,
+          "text": {
+            "tr": "4 adet i3200 baskı kafası (4 × I3200-A1)",
+            "en": "Four i3200 print heads (4 × I3200-A1)"
+          },
+          "raw": "Four i3200 Print Heads",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 4,
+          "model": "i3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": 4,
+          "unit": null,
+          "text": {
+            "tr": "4 renk (CMYK)",
+            "en": "4 colors (CMYK)"
+          },
+          "raw": "4 Colors",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Dye Sublimation Ink",
+          "unit": null,
+          "text": {
+            "tr": "Boyar madde süblimasyon mürekkebi",
+            "en": "Dye sublimation ink"
+          },
+          "raw": "Dye Sublimation Ink",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "4*4 CISS (220ml ink cartridge with 3L ink tank)",
+          "unit": null,
+          "text": {
+            "tr": "4*4 CISS (220 ml kartuş + 3 L mürekkep tankı)",
+            "en": "4*4 CISS (220 ml cartridge with 3 L ink tank)"
+          },
+          "raw": "4*4 CISS (220ml ink cartridge with 3L ink tank)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 3600,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 3600 dpi",
+            "en": "Maximum 3600 dpi"
+          },
+          "raw": "Maximum 3600 dpi",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "Integrated post heater, infrared dryer and fan system",
+          "unit": null,
+          "text": {
+            "tr": "Entegre son ısıtıcı, kızılötesi kurutucu ve fan sistemi",
+            "en": "Integrated post heater, infrared dryer and fan system"
+          },
+          "raw": "Intergrated post heater & Infrared Dryer & Fan system",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "LAN",
+          "unit": null,
+          "text": {
+            "tr": "LAN",
+            "en": "LAN"
+          },
+          "raw": "LAN",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "AC 220V ± 10%, 50/60 Hz",
+          "unit": null,
+          "text": {
+            "tr": "AC 220 V ± %10, 50/60 Hz",
+            "en": "AC 220V ± 10%, 50/60 Hz"
+          },
+          "raw": "AC 220V ± 10%, 50/60 HZ",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C, 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C, %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C, 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] / Humidity: 35 to 80% (no condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (no condensation)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3213 x 800 x 1370",
+          "unit": "mm",
+          "text": {
+            "tr": "3213 (G) x 800 (D) x 1370 (Y) mm, ayaklı (126,5 x 31,5 x 54 in)",
+            "en": "3213 (W) x 800 (D) x 1370 (H) mm with stand (126.5 x 31.5 x 54 in)"
+          },
+          "raw": "126.5(W)x31.5(D)x54(H) in. (3213(W)x800(D)x1370(H) mm )",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 500,
+          "unit": "kg",
+          "text": {
+            "tr": "500 kg, ayaklı (1102,3 lb)",
+            "en": "500 kg with stand (1102.3 lb)"
+          },
+          "raw": "1102.3 lb. (500 kg)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": {
+          "value": "3350 x 1130 x 1820",
+          "unit": "mm",
+          "text": {
+            "tr": "3350 (G) x 1130 (D) x 1820 (Y) mm; ambalajlı 610 kg",
+            "en": "3350 (W) x 1130 (D) x 1820 (H) mm; packing weight 610 kg"
+          },
+          "raw": "131.8(W)x44.4(D)x71.6(H) in. (3350(W)x1130(D)x1820(H) mm ); Packing Weight 1344.8 lb. (610 kg)",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "3 pas (kapak)",
+            "en": "3 pass (cover)"
+          },
+          "colors": "CMYK",
+          "passes": 3,
+          "resolution": "360x1800 dpi",
+          "value": 110,
+          "unit": "m2/h",
+          "raw": "CMYK - 360*1800dpi 3pass 110 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 pas (kapak)",
+            "en": "4 pass (cover)"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 80,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*1200dpi 4pass 80 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 pas (kapak)",
+            "en": "6 pass (cover)"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 60,
+          "unit": "m2/h",
+          "raw": "CMYK - 720*1800dpi 6pass 60 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "3 pas (tablo)",
+            "en": "3 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 3,
+          "resolution": "360x1080 dpi",
+          "value": 100,
+          "unit": "m2/h",
+          "raw": "3pass(360*1080dpi):100 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "4 pas (tablo)",
+            "en": "4 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 80,
+          "unit": "m2/h",
+          "raw": "4pass(720*1200dpi):80 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 pas (tablo)",
+            "en": "6 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 58,
+          "unit": "m2/h",
+          "raw": "6pass(720*1800dpi):58 sqm/h",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma sistemi",
+            "en": "Take-up"
+          },
+          "text": {
+            "tr": "Hava milli + duvar paneli yapısı",
+            "en": "Air shaft + wall panel structure"
+          },
+          "raw": "Air Shaft + Wall Panel Structure",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "front-expander",
+          "label": {
+            "tr": "Ön gergi merdanesi",
+            "en": "Front expander"
+          },
+          "text": {
+            "tr": "Yüksek hızlı baskıda hızlı ve doğru sarma için ön expander",
+            "en": "Front expander for quick and accurate take-up in high speed printing"
+          },
+          "raw": "Front expander ensure quick and accurate take-up in high speed printing !",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "rear-balance-bar",
+          "label": {
+            "tr": "Arka denge çubuğu",
+            "en": "Rear media balance bar"
+          },
+          "text": {
+            "tr": "Arka ortam denge çubuğu; düşük gramajlı ince kağıtta yüksek hızda doğru sarma",
+            "en": "Rear media balance bar for accurate take-up at high speed with low-weight thin paper"
+          },
+          "raw": "Rear media balance bar ensure accurate take-up in high speed printing with low weight thin paper.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "ink-tank",
+          "label": {
+            "tr": "Mürekkep tankı",
+            "en": "Bulk ink system"
+          },
+          "text": {
+            "tr": "Stabil 3 L toplu mürekkep sistemi",
+            "en": "Stable 3L bulk ink system"
+          },
+          "raw": "Stable 3L bulk system ensures amazing printing speed.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "fresh-air",
+          "label": {
+            "tr": "Temiz hava sistemi",
+            "en": "Fresh air system"
+          },
+          "text": {
+            "tr": "Baskı odasındaki toz ve mürekkep sisini azaltan standart temiz hava sistemi",
+            "en": "Standard fresh air system reduces dust and ink mist in the printing chamber"
+          },
+          "raw": "Standard fresh air system to reduce dust in the printing chamber and ink mist caused by inkjet.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "inflatable-shaft",
+          "label": {
+            "tr": "Havalı mil",
+            "en": "Inflatable shaft"
+          },
+          "text": {
+            "tr": "Şişirilebilir sarma ve besleme mili",
+            "en": "Inflatable take-up and feed media shaft"
+          },
+          "raw": "Inflatable take up and feed media shaft.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "printhead-base",
+          "label": {
+            "tr": "Kafa tabanı",
+            "en": "Printhead base"
+          },
+          "text": {
+            "tr": "Kafa tabanı gövdeye gömülü; kafalar taşıyıcı alt plakadan dışarı çıkmaz",
+            "en": "Printhead base is embedded in the structure, so the heads do not protrude from the bottom plate of the trolley"
+          },
+          "raw": "The printheads base is embedded in the structure, so the heads does not protrude from the bottom plate of the trolley, which better protects the print heads .",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "tension-bar",
+          "label": {
+            "tr": "Gerginlik çubuğu",
+            "en": "Media retraction tension bar"
+          },
+          "text": {
+            "tr": "Ortam geri çekme gerginlik çubuğu",
+            "en": "Media retraction tension bar"
+          },
+          "raw": "Media retraction tension bar.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-load",
+          "label": {
+            "tr": "Rulo kapasitesi",
+            "en": "Jumbo roll load"
+          },
+          "text": {
+            "tr": "Jumbo ortam rulosu: en fazla 1000 m yükleme",
+            "en": "Jumbo media roll, maximum 1000 m load"
+          },
+          "raw": "Junbo media roll maximum 1000m media load.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "USB kablo, ortam kelepçesi, kılavuz, atık şişesi, mürekkep kartuşları, RIP yazılımı vb.",
+            "en": "USB cable, media clamp, manual, drain bottle, ink cartridges, RIP software, etc."
+          },
+          "raw": "USB cable,media clamp,manual,drain bottle,ink cartridges,RIP sofaware,etc.",
+          "source": {
+            "file": "AJ-1904TX Pro.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1904TX Pro.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kapak ve spesifikasyon tablosu hız değerlerinde birbirini tutmuyor (3 pas: 110 m²/sa @360x1800 dpi, tabloda 100 m²/sa @360x1080 dpi; 6 pas: 60 ve 58 m²/sa). İkisi de ayrı kayıt olarak girildi. Alt başlık \"Industrial Dye Sublimation Printer (With 4 Heads)\".",
+        "en": "Cover and spec table disagree on speed (3 pass: 110 m2/h at 360x1800 dpi vs 100 m2/h at 360x1080 dpi; 6 pass: 60 vs 58 m2/h). Both are recorded as separate entries. Subtitle reads \"Industrial Dye Sublimation Printer (With 4 Heads)\"."
+      },
+      "openQuestions": [
+        "Cover and table disagree on speed: 3 pass 110 m2/h @360x1800 dpi (cover) vs 100 m2/h @360x1080 dpi (table); 6 pass 60 (cover) vs 58 (table). Ask which is right before showing a speed.",
+        "Sheet never names the print media (transfer paper); printsOn left null.",
+        "Archive cites AIN SERIES PRINTER.pdf p12 as primary source; the model has its own brochure (AJ-1904TX Pro.pdf)."
+      ],
+      "slug": "aj-1904tx-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904tx-pro.webp",
+        "width": 1326,
+        "height": 737,
+        "transparent": true,
+        "original": "images/originals/aj-1904tx-pro/AJ-1904TX_Pro_p1_obj5.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1904TX Pro.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1904TX Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1904TX Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1908tx",
+      "brand": "Ainkjet",
+      "model": "AJ-1908TX",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "1,9 m süblimasyon yazıcı; 8 adet Epson I3200-A1 kafa, transfer kağıdına basıyor. Tek pasta 380 m²/sa yazıyor.",
+        "en": "A 1.9 m dye-sublimation printer with eight Epson I3200-A1 heads, printing on heat transfer paper. The sheet lists 380 m²/h at 1 pass."
+      },
+      "printsOn": {
+        "tr": "Transfer kağıdı (tabloda \"Print Media: Heat Transfer Paper\").",
+        "en": "Heat transfer paper (spec table, \"Print Media\").",
+        "source": {
+          "file": "AJ-1908TX 黑灰(1).pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-1908TX 黑灰(1).pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1900 mm",
+            "en": "1900 mm"
+          },
+          "raw": "1900(mm)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": null,
+        "mediaWeight": {
+          "value": ">=30",
+          "unit": "g",
+          "text": {
+            "tr": "En az 30 g (tabloda \"Thickness\" satırında verilmiş)",
+            "en": "At least 30 g (printed on the \"Thickness\" row)"
+          },
+          "raw": "≥30g",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Eight I3200 print heads",
+          "unit": null,
+          "text": {
+            "tr": "8 adet I3200 baskı kafası (Epson I3200-A1 x 8)",
+            "en": "Eight I3200 print heads (Epson I3200-A1 x 8)"
+          },
+          "raw": "Eight I3200 Print Heads / (EPSON I3200-A1x8)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK+Lc Lm Lk LLk; spot colors optional (Fy Fm Re Or Gr Bl)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK + açık renkler (Lc, Lm, Lk, LLk); spot renkler opsiyonel (Fy, Fm, Re, Or, Gr, Bl)",
+            "en": "CMYK, or CMYK + light colors (Lc, Lm, Lk, LLk); spot colors optional (Fy, Fm, Re, Or, Gr, Bl)"
+          },
+          "raw": "CMYK/CMYK+LCLMLKLLK/FM、FY、RE 、GR、OR、BL",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Sublimation ink",
+          "unit": null,
+          "text": {
+            "tr": "Süblimasyon mürekkebi",
+            "en": "Sublimation ink"
+          },
+          "raw": "Sublimation Ink",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "220ml secondary ink tank + 5L ink bottle; siphon ink path system + automatic refill ink system",
+          "unit": null,
+          "text": {
+            "tr": "220 ml ikincil mürekkep tankı + 5 L mürekkep şişesi; sifon mürekkep yolu + otomatik doldurma sistemi",
+            "en": "220 ml secondary ink tank + 5 L ink bottle; siphon ink path system + automatic refill ink system"
+          },
+          "raw": "220ml secondary ink tank + 5L ink bottle | Siphon ink path system + automatic refill ink system",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 1200,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 1200 dpi",
+            "en": "Maximum 1200 dpi"
+          },
+          "raw": "Maximum 1200 dpi",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "External automatic air / heat integrated dryer",
+          "unit": null,
+          "text": {
+            "tr": "Harici otomatik hava / ısı entegre kurutucu",
+            "en": "External automatic air / heat integrated dryer"
+          },
+          "raw": "External Automatic Air/ Heat Integrated Dryer",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0",
+            "en": "USB 3.0"
+          },
+          "raw": "USB 3.0",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standard, others optional)",
+          "unit": null,
+          "text": {
+            "tr": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standart, diğerleri opsiyonel)",
+            "en": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standard, other software optional)"
+          },
+          "raw": "Maintop6.0、Photoprint、Onyx，NeoStampa、PrintFactory (Ultraprint as standard and other softwares optional)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": {
+          "value": "JPG / TIFF / PDF, etc",
+          "unit": null,
+          "text": {
+            "tr": "JPG / TIFF / PDF vb.",
+            "en": "JPG / TIFF / PDF, etc"
+          },
+          "raw": "JPG / TIFF / PDF, etc",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "Printing system 2000 W; drying system max 8000 W; AC 220V ± 5%, 16A, 50 Hz ± 1",
+          "unit": null,
+          "text": {
+            "tr": "Baskı sistemi 2000 W; kurutma sistemi en fazla 8000 W; AC 220 V ± %5, 16 A, 50 Hz ± 1",
+            "en": "Printing system 2000 W; drying system max 8000 W; AC 220V ± 5%, 16A, 50 Hz ± 1"
+          },
+          "raw": "Printing system : 2000W   Drying system : Maximum 8000W | AC 220V ± 5%,16A, 50HZ±1",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C (68 F / 20 C also printed), 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C (68 °F / 20 °C de basılı), %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C (68 F / 20 C also printed), 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] (68 F[20 C] / Humidity: 35 to 80% (No Condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (No Condensation)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3700 x 1250 x 1850",
+          "unit": "mm",
+          "text": {
+            "tr": "3700 (G) x 1250 (D) x 1850 (Y) mm, ayaklı",
+            "en": "3700 (W) x 1250 (D) x 1850 (H) mm with stand"
+          },
+          "raw": "3700(W)x1250(D)x1850(H) mm",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 1200,
+          "unit": "kg",
+          "text": {
+            "tr": "1200 kg, ayaklı (2645 lb)",
+            "en": "1200 kg with stand (2645 lb)"
+          },
+          "raw": "2645 lb. (1200 kg)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 pas (kapak/grafik)",
+            "en": "1 pass (speed chart)"
+          },
+          "colors": "CMYK",
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 380,
+          "unit": "m2/h",
+          "raw": "360x1200dpi - 1pass 380 m2/h",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "2 pas (kapak/grafik)",
+            "en": "2 pass (speed chart)"
+          },
+          "colors": "CMYK",
+          "passes": 2,
+          "resolution": "360x2400 dpi",
+          "value": 180,
+          "unit": "m2/h",
+          "raw": "360x2400dpi - 2pass 180 m2/h",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "1 pas (tablo)",
+            "en": "1 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 1,
+          "resolution": "720x600 dpi",
+          "value": 380,
+          "unit": "m2/h",
+          "raw": "1pass(720x600dpi): 4090sqft (380sqm/h)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "2 pas (tablo)",
+            "en": "2 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 2,
+          "resolution": "720x600 dpi",
+          "value": 225,
+          "unit": "m2/h",
+          "raw": "2pass(720x600dpi): 2421sqft (225 sqm/h)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "droplet-size",
+          "label": {
+            "tr": "Damla boyutu",
+            "en": "Droplet size"
+          },
+          "text": {
+            "tr": "3,5 pl",
+            "en": "3.5 pl"
+          },
+          "raw": "3.5pl",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-outer-diameter",
+          "label": {
+            "tr": "Rulo dış çapı",
+            "en": "Roll outer diameter"
+          },
+          "text": {
+            "tr": "Rulo dış çapı 210 mm (8,3 in)",
+            "en": "Roll outer diameter 210 mm (8.3 in)"
+          },
+          "raw": "Outer Diameter 210 mm(8.3in)",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-length",
+          "label": {
+            "tr": "Rulo uzunluğu",
+            "en": "Roll length"
+          },
+          "text": {
+            "tr": "Tabloda \"Bearing Meter\" 3000 m",
+            "en": "\"Bearing Meter\" 3000 m in the table"
+          },
+          "raw": "Bearing Meter 3000m",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "print-media",
+          "label": {
+            "tr": "Baskı ortamı",
+            "en": "Print media"
+          },
+          "text": {
+            "tr": "Transfer kağıdı",
+            "en": "Heat transfer paper"
+          },
+          "raw": "Heat Transfer Paper",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma / besleme",
+            "en": "Media loading and take-up"
+          },
+          "text": {
+            "tr": "Otomatik hava genleşmeli mil sistemi",
+            "en": "Automatic air expansion shaft system"
+          },
+          "raw": "Automatic Air Expansion Shaft System",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing",
+          "label": {
+            "tr": "Nemlendirme",
+            "en": "Moisturizing"
+          },
+          "text": {
+            "tr": "Otomatik temizleme ve nemlendirme entegre ünitesi",
+            "en": "Automatic cleaning and moisturizing integrated unit"
+          },
+          "raw": "Automatic Cleaning and Moisturizing Integrated Unit",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rails",
+          "label": {
+            "tr": "Kılavuz rayları",
+            "en": "Guide rails"
+          },
+          "text": {
+            "tr": "Daha geniş ve kalın kiriş; THK sessiz çift kılavuz ray",
+            "en": "Wider and thicker girder with THK silent double guide rails"
+          },
+          "raw": "Wider and thicker girder with THK silent double guide rails",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "feed-servo",
+          "label": {
+            "tr": "Besleme servosu",
+            "en": "Feeding servo motor"
+          },
+          "text": {
+            "tr": "Besleme servo motorla yapılıyor",
+            "en": "Feeding uses a servo motor"
+          },
+          "raw": "Feeding adopt servo motor, make the paper more stable and more accurate",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "carriage-servo",
+          "label": {
+            "tr": "Taşıyıcı servosu",
+            "en": "Carriage AC servo"
+          },
+          "text": {
+            "tr": "Taşıyıcı hareketi AC servo motorla",
+            "en": "Trolley movement uses an AC servo motor"
+          },
+          "raw": "Motor uses AC servo motor to make the trolley movement smoother and the printing point more accurate",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "nozzle-baffle",
+          "label": {
+            "tr": "Ayna siperlik",
+            "en": "Mirror baffle"
+          },
+          "text": {
+            "tr": "Ayna siperlik; nozul durumunu ve bakımı izlemeyi kolaylaştırır",
+            "en": "Mirror baffle makes nozzle condition and maintenance easy to observe"
+          },
+          "raw": "Mirror baffle, easy to observe the nozzle condition and maintenance",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "air-platform",
+          "label": {
+            "tr": "Hava platformu",
+            "en": "Vertical groove guide air platform"
+          },
+          "text": {
+            "tr": "Dikey oluklu kılavuz hava platformu; kağıt yüzeyi daha düz",
+            "en": "Vertical groove guide air platform for a smoother paper surface"
+          },
+          "raw": "Vertical groove guide gas platform, make paper surface more smooth",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "inflatable-shaft",
+          "label": {
+            "tr": "Havalı mil",
+            "en": "Inflatable shaft"
+          },
+          "text": {
+            "tr": "Kayar tip havalı mil; malzemeyi takıp çıkarmak kolay",
+            "en": "Sliding-type inflatable shaft, easier to load and unload materials"
+          },
+          "raw": "Inflatable shaft upgrade is sliding type, convenient materials up and down",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "swing-rod",
+          "label": {
+            "tr": "Salınım çubuğu",
+            "en": "Swing rod"
+          },
+          "text": {
+            "tr": "Salınım çubuğu yükseltilmiş; dayanım ve stabilite artmış",
+            "en": "Swing rod upgraded for more strength and stability"
+          },
+          "raw": "Swing rod upgrade optimization for increased strength and stability",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "Harici otomatik kontrollü hava/ısı entegre kurutucu, düşük mürekkep alarmı, çift hava mili, ortam yükleme ve sarma sistemi, otomatik nemlendirme temizleme sistemi",
+            "en": "External automatic control air and heat integrated dryer, low-ink alarm system, double air-shaft, media loading and take-up system, automatic moisturizing cleaning system"
+          },
+          "raw": "External Automatic Control Air And Heat Integrated Dryer, Low-ink Alarm System, Double air-shaft | Media Loading And ta-up System, Automatic Moisturizing Cleaning System",
+          "source": {
+            "file": "AJ-1908TX 黑灰(1).pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-1908TX 黑灰(1).pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kapak \"1.9m High Speed Dye Sublimation Printer (EPSON I3200-A1x8)\" diyor. Hız çubuğu ile tablo 2 pas değerinde farklı (180 ve 225 m²/sa); ikisi de girildi.",
+        "en": "Cover reads \"1.9m High Speed Dye Sublimation Printer (EPSON I3200-A1x8)\". The speed chart and the spec table differ on the 2-pass value (180 vs 225 m2/h); both are entered."
+      },
+      "openQuestions": [
+        "Speed chart (360x1200 dpi 1 pass 380; 360x2400 dpi 2 pass 180 m2/h) and spec table (720x600 dpi 1 pass 380; 720x600 dpi 2 pass 225 m2/h) agree on 1 pass but not on 2 pass; both recorded.",
+        "Print width is not printed separately; only \"Acceptable Media Width\" 1900 mm, so printWidth is null and mediaWidth carries it.",
+        "The table row labelled \"Thickness\" gives \"≥30g\" (grams, not a thickness); recorded under mediaWeight, mediaThickness null."
+      ],
+      "slug": "aj-1908tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1908tx.webp",
+        "width": 1600,
+        "height": 784,
+        "transparent": true,
+        "original": "images/originals/aj-1908tx/AJ-1908TX_1__p1_obj48.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-1908TX 黑灰(1).pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-1908TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1908TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-2008tx-plus",
+      "brand": "Ainkjet",
+      "model": "AJ-2008TX Plus",
+      "family": "textile-tx",
+      "scope": "primary",
+      "summary": {
+        "tr": "2 m süblimasyon yazıcı; 8 adet Epson I3200-A1 kafa, transfer kağıdına basıyor. Tek pasta 380 m²/sa yazıyor; 1000 m jumbo rulo yüklenebiliyor.",
+        "en": "A 2 m dye-sublimation printer with eight Epson I3200-A1 heads, printing on heat transfer paper. The sheet lists 380 m²/h at 1 pass and jumbo rolls up to 1000 m."
+      },
+      "printsOn": {
+        "tr": "Transfer kağıdı (tabloda \"Print Media: Heat Transfer Paper\").",
+        "en": "Heat transfer paper (spec table, \"Print Media\").",
+        "source": {
+          "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "giyim",
+          "ev dekorasyon kumaşları",
+          "numune baskı",
+          "gömlek",
+          "kanvas çanta",
+          "yastık",
+          "scooter",
+          "bayrak",
+          "tekstil aksesuarları"
+        ],
+        "en": [
+          "clothing",
+          "home decoration fabrics",
+          "sampling",
+          "shirts",
+          "canvas bags",
+          "bolsters",
+          "scooters",
+          "flags",
+          "textile gadgets"
+        ],
+        "source": {
+          "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": {
+          "value": 2000,
+          "unit": "mm",
+          "text": {
+            "tr": "2000 mm",
+            "en": "2000 mm"
+          },
+          "raw": "2000(mm)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": null,
+        "mediaWeight": {
+          "value": ">=30",
+          "unit": "g",
+          "text": {
+            "tr": "En az 30 g (tabloda \"Thickness\" satırında verilmiş)",
+            "en": "At least 30 g (printed on the \"Thickness\" row)"
+          },
+          "raw": "≥30g",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printHeads": {
+          "value": "Eight I3200 print heads",
+          "unit": null,
+          "text": {
+            "tr": "8 adet I3200 baskı kafası (Epson I3200-A1 x 8)",
+            "en": "Eight I3200 print heads (Epson I3200-A1 x 8)"
+          },
+          "raw": "Eight I3200 Print Heads / (EPSON I3200-A1x8)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK+Lc Lm Lk LLk; spot colors optional (Fy Fm Re Or Gr Bl)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK + açık renkler (Lc, Lm, Lk, LLk); spot renkler opsiyonel (Fy, Fm, Re, Or, Gr, Bl)",
+            "en": "CMYK, or CMYK + light colors (Lc, Lm, Lk, LLk); spot colors optional (Fy, Fm, Re, Or, Gr, Bl)"
+          },
+          "raw": "CMYK/CMYK+LCLMLKLLK/FM、FY、RE 、GR、OR、BL",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Sublimation ink",
+          "unit": null,
+          "text": {
+            "tr": "Süblimasyon mürekkebi",
+            "en": "Sublimation ink"
+          },
+          "raw": "Sublimation Ink",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "inkSupply": {
+          "value": "220ml secondary ink tank + 5L ink bottle; siphon ink path system + automatic refill ink system",
+          "unit": null,
+          "text": {
+            "tr": "220 ml ikincil mürekkep tankı + 5 L mürekkep şişesi; sifon mürekkep yolu + otomatik doldurma sistemi",
+            "en": "220 ml secondary ink tank + 5 L ink bottle; siphon ink path system + automatic refill ink system"
+          },
+          "raw": "220ml secondary ink tank + 5L ink bottle | Siphon ink path system + automatic refill ink system",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "resolution": {
+          "value": 1200,
+          "unit": "dpi",
+          "text": {
+            "tr": "En fazla 1200 dpi",
+            "en": "Maximum 1200 dpi"
+          },
+          "raw": "Maximum 1200 dpi",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "curing": {
+          "value": "External automatic air / heat integrated dryer",
+          "unit": null,
+          "text": {
+            "tr": "Harici otomatik hava / ısı entegre kurutucu",
+            "en": "External automatic air / heat integrated dryer"
+          },
+          "raw": "External Automatic Air/ Heat Integrated Dryer",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "interface": {
+          "value": "USB 3.0",
+          "unit": null,
+          "text": {
+            "tr": "USB 3.0",
+            "en": "USB 3.0"
+          },
+          "raw": "USB 3.0",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": {
+          "value": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standard, others optional)",
+          "unit": null,
+          "text": {
+            "tr": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standart, diğerleri opsiyonel)",
+            "en": "Maintop 6.0, Photoprint, Onyx, NeoStampa, PrintFactory (Ultraprint standard, other software optional)"
+          },
+          "raw": "Maintop6.0、Photoprint、Onyx，NeoStampa、PrintFactory (Ultraprint as standard and other softwares optional)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "fileFormats": {
+          "value": "JPG / TIFF / PDF, etc",
+          "unit": null,
+          "text": {
+            "tr": "JPG / TIFF / PDF vb.",
+            "en": "JPG / TIFF / PDF, etc"
+          },
+          "raw": "JPG / TIFF / PDF, etc",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "power": {
+          "value": "Printing system 2000 W; drying system max 8000 W; AC 220V ± 5%, 16A, 50 Hz ± 1",
+          "unit": null,
+          "text": {
+            "tr": "Baskı sistemi 2000 W; kurutma sistemi en fazla 8000 W; AC 220 V ± %5, 16 A, 50 Hz ± 1",
+            "en": "Printing system 2000 W; drying system max 8000 W; AC 220V ± 5%, 16A, 50 Hz ± 1"
+          },
+          "raw": "Printing system : 2000W   Drying system : Maximum 8000W | AC 220V ± 5%,16A, 50HZ±1",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "Power on: 15-32 C (68 F / 20 C also printed), 35-80% RH; power off: 5-40 C, 20-80% RH (no condensation)",
+          "unit": null,
+          "text": {
+            "tr": "Çalışırken: 15-32 °C (68 °F / 20 °C de basılı), %35-80 nem; kapalıyken: 5-40 °C, %20-80 nem (yoğuşmasız)",
+            "en": "Power on: 15-32 C (68 F / 20 C also printed), 35-80% humidity; power off: 5-40 C, 20-80% humidity (no condensation)"
+          },
+          "raw": "Power on: Temperature: 59 F to 90 F [15 C to 32 C] (68 F[20 C] / Humidity: 35 to 80% (No Condensation); Power off: Temperature: 41 F to 104 F [5 C to 40 C] / Humidity: 20 to 80% (No Condensation)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "3550 x 1590 x 1970",
+          "unit": "mm",
+          "text": {
+            "tr": "3550 (G) x 1590 (D) x 1970 (Y) mm, ayaklı (139,7 x 62,6 x 77,5 in)",
+            "en": "3550 (W) x 1590 (D) x 1970 (H) mm with stand (139.7 x 62.6 x 77.5 in)"
+          },
+          "raw": "139.7(W)x62.6(D)x77.5(H) in. 3550(W)x1590(D)x1970(H) mm",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": {
+          "value": 1200,
+          "unit": "kg",
+          "text": {
+            "tr": "1200 kg, ayaklı (2645 lb)",
+            "en": "1200 kg with stand (2645 lb)"
+          },
+          "raw": "2645 lb. (1200 kg)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 pas (kapak/grafik)",
+            "en": "1 pass (speed chart)"
+          },
+          "colors": "CMYK",
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 380,
+          "unit": "m2/h",
+          "raw": "360x1200dpi - 1pass 380 m2/h",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "2 pas (kapak/grafik)",
+            "en": "2 pass (speed chart)"
+          },
+          "colors": "CMYK",
+          "passes": 2,
+          "resolution": "360x2400 dpi",
+          "value": 180,
+          "unit": "m2/h",
+          "raw": "360x2400dpi - 2pass 180 m2/h",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "1 pas (tablo)",
+            "en": "1 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 1,
+          "resolution": "720x600 dpi",
+          "value": 380,
+          "unit": "m2/h",
+          "raw": "1pass(720x600dpi): 4090sqft (380sqm/h)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "2 pas (tablo)",
+            "en": "2 pass (spec table)"
+          },
+          "colors": "CMYK",
+          "passes": 2,
+          "resolution": "720x600 dpi",
+          "value": 225,
+          "unit": "m2/h",
+          "raw": "2pass(720x600dpi): 2421sqft (225 sqm/h)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "droplet-size",
+          "label": {
+            "tr": "Damla boyutu",
+            "en": "Droplet size"
+          },
+          "text": {
+            "tr": "3,5 pl",
+            "en": "3.5 pl"
+          },
+          "raw": "3.5pl",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-outer-diameter",
+          "label": {
+            "tr": "Rulo dış çapı",
+            "en": "Roll outer diameter"
+          },
+          "text": {
+            "tr": "Rulo dış çapı 210 mm (8,3 in)",
+            "en": "Roll outer diameter 210 mm (8.3 in)"
+          },
+          "raw": "Outer Diameter 210 mm(8.3in)",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-length",
+          "label": {
+            "tr": "Rulo uzunluğu",
+            "en": "Roll length"
+          },
+          "text": {
+            "tr": "Tabloda \"Bearing Meter\" 3000 m",
+            "en": "\"Bearing Meter\" 3000 m in the table"
+          },
+          "raw": "Bearing Meter 3000m",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "print-media",
+          "label": {
+            "tr": "Baskı ortamı",
+            "en": "Print media"
+          },
+          "text": {
+            "tr": "Transfer kağıdı",
+            "en": "Heat transfer paper"
+          },
+          "raw": "Heat Transfer Paper",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "take-up",
+          "label": {
+            "tr": "Sarma / besleme",
+            "en": "Media loading and take-up"
+          },
+          "text": {
+            "tr": "Otomatik hava genleşmeli mil sistemi",
+            "en": "Automatic air expansion shaft system"
+          },
+          "raw": "Automatic Air Expansion Shaft System",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "moisturizing",
+          "label": {
+            "tr": "Nemlendirme",
+            "en": "Moisturizing"
+          },
+          "text": {
+            "tr": "Otomatik temizleme ve nemlendirme entegre ünitesi",
+            "en": "Automatic cleaning and moisturizing integrated unit"
+          },
+          "raw": "Automatic Cleaning and Moisturizing Integrated Unit",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "guide-rails",
+          "label": {
+            "tr": "Kılavuz rayları",
+            "en": "Guide rails"
+          },
+          "text": {
+            "tr": "Daha geniş ve kalın kiriş; THK sessiz çift kılavuz ray",
+            "en": "Wider and thicker girder with THK silent double guide rails"
+          },
+          "raw": "Wider and thicker girder with THK silent double guide rails",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "feed-servo",
+          "label": {
+            "tr": "Besleme servosu",
+            "en": "Feeding servo motor"
+          },
+          "text": {
+            "tr": "Besleme servo motorla yapılıyor",
+            "en": "Feeding uses a servo motor"
+          },
+          "raw": "Feeding adopt servo motor, make the paper more stable and more accurate",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "carriage-servo",
+          "label": {
+            "tr": "Taşıyıcı servosu",
+            "en": "Carriage AC servo"
+          },
+          "text": {
+            "tr": "Taşıyıcı hareketi AC servo motorla",
+            "en": "Trolley movement uses an AC servo motor"
+          },
+          "raw": "Motor uses AC servo motor to make the trolley movement smoother and the printing point more accurate",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "nozzle-baffle",
+          "label": {
+            "tr": "Ayna siperlik",
+            "en": "Mirror baffle"
+          },
+          "text": {
+            "tr": "Ayna siperlik; nozul durumunu ve bakımı izlemeyi kolaylaştırır",
+            "en": "Mirror baffle makes nozzle condition and maintenance easy to observe"
+          },
+          "raw": "Mirror baffle, easy to observe the nozzle condition and maintenance",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "air-platform",
+          "label": {
+            "tr": "Hava platformu",
+            "en": "Vertical groove guide air platform"
+          },
+          "text": {
+            "tr": "Dikey oluklu kılavuz hava platformu; kağıt yüzeyi daha düz",
+            "en": "Vertical groove guide air platform for a smoother paper surface"
+          },
+          "raw": "Vertical groove guide gas platform, make paper surface more smooth",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "inflatable-shaft",
+          "label": {
+            "tr": "Havalı mil",
+            "en": "Inflatable shaft"
+          },
+          "text": {
+            "tr": "Kayar tip havalı mil; malzemeyi takıp çıkarmak kolay",
+            "en": "Sliding-type inflatable shaft, easier to load and unload materials"
+          },
+          "raw": "Inflatable shaft upgrade is sliding type, convenient materials up and down",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "swing-rod",
+          "label": {
+            "tr": "Salınım çubuğu",
+            "en": "Swing rod"
+          },
+          "text": {
+            "tr": "Salınım çubuğu yükseltilmiş; dayanım ve stabilite artmış",
+            "en": "Swing rod upgraded for more strength and stability"
+          },
+          "raw": "Swing rod upgrade optimization for increased strength and stability",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "jumbo-roll",
+          "label": {
+            "tr": "Jumbo rulo",
+            "en": "Jumbo roll"
+          },
+          "text": {
+            "tr": "1000 m jumbo ortam yükleme; 35 g ince kağıtla 3000 m rulo besleme mümkün",
+            "en": "1000 m jumbo media load; printing 35 g thin paper can achieve 3000 m roll media feeding"
+          },
+          "raw": "1000m Jumbo media load / Printing 35g thin paper can achieve 3000m roll media feeding",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "pressure-wheel",
+          "label": {
+            "tr": "Basınç tekerleği",
+            "en": "Pressure wheel"
+          },
+          "text": {
+            "tr": "Basınç tekerleği malzemesi yükseltilmiş; yoğunluk artmış, kağıt beslemesi daha homojen",
+            "en": "Pressure wheel material upgraded; higher density gives more uniform paper feed"
+          },
+          "raw": "Pressure wheel material upgrade pressure wheel density increase, make paper feed more uniform stability",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "accessories",
+          "label": {
+            "tr": "Aksesuarlar",
+            "en": "Accessories"
+          },
+          "text": {
+            "tr": "Harici otomatik kontrollü hava/ısı entegre kurutucu, düşük mürekkep alarmı, çift hava mili, ortam yükleme ve sarma sistemi, otomatik nemlendirme temizleme sistemi",
+            "en": "External automatic control air and heat integrated dryer, low-ink alarm system, double air-shaft, media loading and take-up system, automatic moisturizing cleaning system"
+          },
+          "raw": "External Automatic Control Air And Heat Integrated Dryer, Low-ink Alarm System, Double air-shaft | Media Loading And ta-up System, Automatic Moisturizing Cleaning System",
+          "source": {
+            "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Kapak \"2m High Speed Dye Sublimation Printer (EPSON I3200-A1x8)\" diyor. Kapaktaki hız çubuğu 2,0 m / 8 kafa için; 2 pas 180 m²/sa, tabloda 225 m²/sa; ikisi de girildi. Boyutlar 1908TX'ten farklı, ağırlık aynı (1200 kg).",
+        "en": "Cover reads \"2m High Speed Dye Sublimation Printer (EPSON I3200-A1x8)\". The speed chart is headed 2.0m 8-head; 2 pass is 180 m2/h there and 225 m2/h in the table; both entered. Dimensions differ from the 1908TX but the printed weight is the same (1200 kg)."
+      },
+      "openQuestions": [
+        "Speed chart (360x1200 dpi 1 pass 380; 360x2400 dpi 2 pass 180 m2/h) and spec table (720x600 dpi 1 pass 380; 720x600 dpi 2 pass 225 m2/h) agree on 1 pass but not on 2 pass; both recorded.",
+        "Print width is not printed separately; only \"Acceptable Media Width\" 2000 mm, so printWidth is null and mediaWidth carries it.",
+        "The table row labelled \"Thickness\" gives \"≥30g\" (grams, not a thickness); recorded under mediaWeight, mediaThickness null.",
+        "Printed weight is 1200 kg, identical to the AJ-1908TX although the machine is wider and larger; check with the supplier."
+      ],
+      "slug": "aj-2008tx-plus",
+      "variant": null,
+      "image": {
+        "web": "images/aj-2008tx-plus.webp",
+        "width": 1600,
+        "height": 874,
+        "transparent": true,
+        "original": "images/originals/aj-2008tx-plus/AJ-2008TX_Plus____p1_obj48.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AJ-2008TX Plus 黑灰_复制.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-2008TX Plus — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-2008TX Plus — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1301tx",
+      "brand": "Ainkjet",
+      "model": "AJ-1301TX",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A dye sublimation proofing printer with a single Epson i3200-A1 head and CMYK ink. Speed runs from 16 sqm/h at 4 passes down to 8 sqm/h at 8 passes. Built-in paper cutter, electric pressure roller and LCD control screen.",
+        "tr": "Tek Epson i3200-A1 kafalı, CMYK mürekkepli süblimasyon prova yazıcısı. Hız 4 geçişte 16 m²/saat, 8 geçişte 8 m²/saat. Dahili kâğıt kesici, elektrikli basınç silindiri ve LCD kontrol ekranı var."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1300,
+          "unit": "mm",
+          "text": {
+            "tr": "1,3 m sınıfı (katalog hız tablosunu \"1.3m single I3200 Print Heads Speed\" diye etiketliyor)",
+            "en": "1.3 m class (the catalogue labels the speed table \"1.3m single I3200 Print Heads Speed\")"
+          },
+          "raw": "* 1.3m single I3200 Print Heads Speed",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "1 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "1 adet Epson I3200-A1 baskı kafası",
+            "en": "1 × Epson I3200-A1 print heads"
+          },
+          "raw": "Sublimation Printer (With Single I3200-A1 Heads)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false,
+          "count": 1,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "C M Y K",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş",
+            "en": "4-pass"
+          },
+          "colors": null,
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 16,
+          "unit": "m2/h",
+          "raw": "720x1200dpi - 4pass 16 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "6 geçiş",
+            "en": "6-pass"
+          },
+          "colors": null,
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 11,
+          "unit": "m2/h",
+          "raw": "720x1800dpi - 6pass 11 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "8 geçiş",
+            "en": "8-pass"
+          },
+          "colors": null,
+          "passes": 8,
+          "resolution": "720x2400 dpi",
+          "value": 8,
+          "unit": "m2/h",
+          "raw": "720x2400dpi - 8pass 8 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "pressure-roller",
+          "label": {
+            "tr": "Basınç silindiri",
+            "en": "Pressure roller"
+          },
+          "text": {
+            "tr": "Elektrikli basınç silindiri",
+            "en": "Electric pressure roller"
+          },
+          "raw": "Electric pressure roller for precision and convenience",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "key": "indicator-lights",
+          "label": {
+            "tr": "Gösterge ışıkları",
+            "en": "Indicator lights"
+          },
+          "text": {
+            "tr": "Baskı durumunu anlık gösteren üç renkli gösterge ışıkları; geliştirilmiş ilerleme göstergesi",
+            "en": "Three-colour indicator lights for real-time print status; upgraded progress indicator lights"
+          },
+          "raw": "Three-color indicator lights provide real-time feedback on printing status; Upgraded printing progress indicator lights",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "key": "lcd",
+          "label": {
+            "tr": "Kontrol ekranı",
+            "en": "Control screen"
+          },
+          "text": {
+            "tr": "Entegre LCD kontrol ekranı",
+            "en": "Integrated LCD control screen"
+          },
+          "raw": "Integrated LCD control screen for convenient and intelligent operation",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "key": "cutter",
+          "label": {
+            "tr": "Kâğıt kesici",
+            "en": "Paper cutter"
+          },
+          "text": {
+            "tr": "Dahili kâğıt kesici",
+            "en": "Built-in paper cutter"
+          },
+          "raw": "Built-in paper cutter for user-friendly design",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "key": "takeup",
+          "label": {
+            "tr": "Ortam sarma sistemi",
+            "en": "Media take-up"
+          },
+          "text": {
+            "tr": "Standart ortam sarma sistemi",
+            "en": "Ordinary media take-up system"
+          },
+          "raw": "Ordinary Media Take Up Systems",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        },
+        {
+          "key": "appearance",
+          "label": {
+            "tr": "Dış görünüm",
+            "en": "Appearance"
+          },
+          "text": {
+            "tr": "Dış görünüm opsiyonel",
+            "en": "Appearance optional"
+          },
+          "raw": "Appearance Optional",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 13
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Model is printed in a stylised font as \"AJ-I3OITX\" and reads AJ-1301TX. The 1.3 m figure appears only in the speed-table label; it is recorded as the class, not as a stated maximum width.",
+        "tr": "Model, özel yazı tipiyle \"AJ-I3OITX\" basılı, AJ-1301TX olarak okunuyor. 1,3 m değeri yalnızca hız tablosu etiketinde geçiyor; azami genişlik değil, sınıf olarak kaydedildi."
+      },
+      "openQuestions": [
+        "The model name is printed with stylised I/O glyphs; read as AJ-1301TX (matches the archive).",
+        "The 1.3 m width appears only as the speed-table label."
+      ],
+      "slug": "aj-1301tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1301tx.webp",
+        "width": 763,
+        "height": 493,
+        "transparent": false,
+        "original": "images/originals/aj-1301tx/AIN_SERIES_PRINTER_p13_obj662.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 13
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1301TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1301TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1904txq",
+      "brand": "Ainkjet",
+      "model": "AJ-1904TXQ",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m class sublimation printer with 4 Epson i3200-A1 heads and CMYK ink. 110 sqm/h at 360x1800 dpi, 3 passes; air-shaft media take-up.",
+        "tr": "4 Epson i3200-A1 kafalı, CMYK mürekkepli 1,9 m sınıfı süblimasyon yazıcı. 360x1800 dpi, 3 geçişte 110 m²/saat; hava şaftlı ortam sarma sistemi."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 12
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-A1 baskı kafası",
+            "en": "4 × Epson I3200-A1 print heads"
+          },
+          "raw": "4*Epson i3200-A1",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 12
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "C M Y K",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 12
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "3 geçiş, CMYK",
+            "en": "3-pass, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 3,
+          "resolution": "360x1800 dpi",
+          "value": 110,
+          "unit": "m2/h",
+          "raw": "3pass(360x1800dpi ):110 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 12
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "takeup",
+          "label": {
+            "tr": "Ortam sarma sistemi",
+            "en": "Media take-up"
+          },
+          "text": {
+            "tr": "Hava şaftlı ortam sarma sistemi",
+            "en": "Air shaft media take-up system"
+          },
+          "raw": "Air Shaft Media Take Up Systems",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 12
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"1.9m\" is the class label."
+      ],
+      "slug": "aj-1904txq",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1904txq.webp",
+        "width": 435,
+        "height": 232,
+        "transparent": false,
+        "original": "images/originals/aj-1904txq/AIN_SERIES_PRINTER_p12_obj415.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 12
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1904TXQ — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1904TXQ — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1906s-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-1906S Pro",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m class industrial high-speed dye sublimation printer with 6 Epson S3200 heads, loading jumbo media rolls of 3000 m. The catalogue gives 196 m2/h in 1-pass mode for the 1906S/1908S Pro pair.",
+        "tr": "6 Epson S3200 kafalı, 1,9 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı; 3000 m jumbo rulo yükler. Katalog 1906S/1908S Pro çifti için 1 geçiş modunda 196 m²/saat veriyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "6 × Epson S3200",
+          "unit": null,
+          "text": {
+            "tr": "6 adet Epson S3200 baskı kafası (katalog iki model için sırayla \"6/8\" yazıyor)",
+            "en": "6 × Epson S3200 print heads (catalogue prints \"6/8\" for the two models in order)"
+          },
+          "raw": "Epson 6/8*S3200 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 6,
+          "model": "Epson S3200",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK LC LM / CMYK LC LM LK LLK (Eight Optional)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK+LC+LM veya CMYK+LC+LM+LK+LLK (sekiz renk, opsiyonel)",
+            "en": "CMYK+LC+LM, or CMYK+LC+LM+LK+LLK (eight colours, optional)"
+          },
+          "raw": "CMYK LC LM / CMYK LC LM LK LLK(Eight Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş (1906S/1908S Pro çifti için tek değer basılı)",
+            "en": "1-pass (one figure printed for the 1906S/1908S Pro pair)"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "420x1200 dpi",
+          "value": 196,
+          "unit": "m2/h",
+          "raw": "420X1200dpi 1pass Speed : 196㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 3000 m (10000 m opsiyonel)",
+            "en": "Jumbo media load 3000 m (10000 m optional)"
+          },
+          "raw": "3000m Jumbo media load (10000m Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue heading is \"AJ-1906S/1908S Pro\" and the machine front reads \"AJ-1906S Pro\", so both models are written with the Pro suffix. The one speed line covers the pair; head count per model is assigned by position (6/8).",
+        "tr": "Katalog başlığı \"AJ-1906S/1908S Pro\", makinenin önünde \"AJ-1906S Pro\" yazıyor; iki model de Pro ekiyle yazıldı. Tek hız satırı çifti kapsıyor; kafa sayısı sıra ile atandı (6/8)."
+      },
+      "openQuestions": [
+        "Naming: archive calls these \"AJ-1906S\" and \"AJ-1908S Pro\"; the catalogue heading and machine front suggest the Pro suffix applies to both.",
+        "One speed (196 m2/h) is printed for both models even though they have different head counts. The resolution reads \"420X1200dpi\" here while sibling lines read \"360x1200dpi\"; read from a zoomed crop, kept as printed.",
+        "Head count per model (6/8) assigned by position."
+      ],
+      "slug": "aj-1906s-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1906s-pro.webp",
+        "width": 321,
+        "height": 166,
+        "transparent": false,
+        "original": "images/originals/aj-1906s-pro/AIN_SERIES_PRINTER_p11_obj359.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": [
+          "aj-1908s-pro"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1906S Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1906S Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1908s-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-1908S Pro",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m class industrial high-speed dye sublimation printer with 8 Epson S3200 heads, loading jumbo media rolls of 3000 m. The catalogue gives 196 m2/h in 1-pass mode for the 1906S/1908S Pro pair.",
+        "tr": "8 Epson S3200 kafalı, 1,9 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı; 3000 m jumbo rulo yükler. Katalog 1906S/1908S Pro çifti için 1 geçiş modunda 196 m²/saat veriyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "8 × Epson S3200",
+          "unit": null,
+          "text": {
+            "tr": "8 adet Epson S3200 baskı kafası (katalog iki model için sırayla \"6/8\" yazıyor)",
+            "en": "8 × Epson S3200 print heads (catalogue prints \"6/8\" for the two models in order)"
+          },
+          "raw": "Epson 6/8*S3200 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson S3200",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK LC LM / CMYK LC LM LK LLK (Eight Optional)",
+          "unit": null,
+          "text": {
+            "tr": "CMYK+LC+LM veya CMYK+LC+LM+LK+LLK (sekiz renk, opsiyonel)",
+            "en": "CMYK+LC+LM, or CMYK+LC+LM+LK+LLK (eight colours, optional)"
+          },
+          "raw": "CMYK LC LM / CMYK LC LM LK LLK(Eight Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş (1906S/1908S Pro çifti için tek değer basılı)",
+            "en": "1-pass (one figure printed for the 1906S/1908S Pro pair)"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "420x1200 dpi",
+          "value": 196,
+          "unit": "m2/h",
+          "raw": "420X1200dpi 1pass Speed : 196㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 3000 m (10000 m opsiyonel)",
+            "en": "Jumbo media load 3000 m (10000 m optional)"
+          },
+          "raw": "3000m Jumbo media load (10000m Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue heading is \"AJ-1906S/1908S Pro\" and the machine front reads \"AJ-1906S Pro\", so both models are written with the Pro suffix. The one speed line covers the pair; head count per model is assigned by position (6/8).",
+        "tr": "Katalog başlığı \"AJ-1906S/1908S Pro\", makinenin önünde \"AJ-1906S Pro\" yazıyor; iki model de Pro ekiyle yazıldı. Tek hız satırı çifti kapsıyor; kafa sayısı sıra ile atandı (6/8)."
+      },
+      "openQuestions": [
+        "Naming: archive calls these \"AJ-1906S\" and \"AJ-1908S Pro\"; the catalogue heading and machine front suggest the Pro suffix applies to both.",
+        "One speed (196 m2/h) is printed for both models even though they have different head counts. The resolution reads \"420X1200dpi\" here while sibling lines read \"360x1200dpi\"; read from a zoomed crop, kept as printed.",
+        "Head count per model (6/8) assigned by position."
+      ],
+      "slug": "aj-1908s-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1908s-pro.webp",
+        "width": 321,
+        "height": 166,
+        "transparent": false,
+        "original": "images/originals/aj-1906s-pro/AIN_SERIES_PRINTER_p11_obj359.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": [
+          "aj-1906s-pro"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1908S Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1908S Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-1912tx-plus",
+      "brand": "Ainkjet",
+      "model": "AJ-1912TX Plus",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 1.9 m class industrial high-speed dye sublimation printer with 12 Epson i3200-A1 heads and 530 m2/h at 360x1200 dpi, 1 pass. The cover lists linear motor, negative-pressure ink supply and jumbo media load.",
+        "tr": "12 Epson i3200-A1 kafalı, 1,9 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı; 360x1200 dpi, 1 geçişte 530 m²/saat. Kapakta lineer motor, negatif basınçlı mürekkep besleme ve jumbo rulo yükü sayılıyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 1900,
+          "unit": "mm",
+          "text": {
+            "tr": "1,9 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "1.9 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "1.9m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "12 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "12 adet Epson I3200-A1 baskı kafası",
+            "en": "12 × Epson I3200-A1 print heads"
+          },
+          "raw": "12*i3200-A1 Print Heads; Epson 12*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 12,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk)",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours)"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK (Eight Colors)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": {
+          "value": "Negative Pressure Ink Supply",
+          "unit": null,
+          "text": {
+            "tr": "Negatif basınçlı mürekkep besleme",
+            "en": "Negative-pressure ink supply"
+          },
+          "raw": "Negative Pressure Ink Supply",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 530,
+          "unit": "m2/h",
+          "raw": "360x1200dpi - 1pass 530 m²/h; 360x1200dpi 1pass Speed : 530㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 3000 m (10000 m opsiyonel)",
+            "en": "Jumbo media load 3000 m (10000 m optional)"
+          },
+          "raw": "3000m Jumbo media load (10000m Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        {
+          "key": "linear-motor",
+          "label": {
+            "tr": "Lineer motor",
+            "en": "Linear motor"
+          },
+          "text": {
+            "tr": "Lineer motor (kapak özelliği)",
+            "en": "Linear motor (cover feature)"
+          },
+          "raw": "Linear Motor",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Cover chips show C M Y K / C M Y K Lc Lm (six colours); the table says CMYK or CMYK LC LM LK LLK (eight colours). Both are noted.",
+        "tr": "Kapaktaki renk işaretleri C M Y K / C M Y K Lc Lm (altı renk); tabloda CMYK veya CMYK LC LM LK LLK (sekiz renk) yazıyor. İkisi de not edildi."
+      },
+      "openQuestions": [
+        "Cover colour chips (CMYK / CMYK Lc Lm) differ from the table (CMYK / CMYK LC LM LK LLK, Eight Colors). Table value recorded as colours; cover chips noted here only.",
+        "No exact print width printed; \"1.9m\" is the class label."
+      ],
+      "slug": "aj-1912tx-plus",
+      "variant": null,
+      "image": {
+        "web": "images/aj-1912tx-plus.webp",
+        "width": 791,
+        "height": 410,
+        "transparent": false,
+        "original": "images/originals/aj-1912tx-plus/AIN_SERIES_PRINTER_p11_obj353.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-1912TX Plus — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-1912TX Plus — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-2008tx-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-2008TX Pro",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 2.0 m class industrial high-speed dye sublimation printer with 8 Epson i3200-A1 heads. 380 m2/h at 360x1200 dpi, 1 pass; spot colours FY FM RE OR GR BL optional.",
+        "tr": "8 Epson i3200-A1 kafalı, 2,0 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı. 360x1200 dpi, 1 geçişte 380 m²/saat; FY FM RE OR GR BL özel renkler opsiyonel."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 2000,
+          "unit": "mm",
+          "text": {
+            "tr": "2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "2.0m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "8 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "8 adet Epson I3200-A1 baskı kafası (katalog iki model için sırayla \"8/16\" yazıyor)",
+            "en": "8 × Epson I3200-A1 print heads (catalogue prints \"8/16\" for the two models in order)"
+          },
+          "raw": "Epson 8/16*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk); FY FM RE OR GR BL özel renkler opsiyonel",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours); spot colours FY FM RE OR GR BL optional"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK(Eight Colors) FY FM RE OR GR BL Spot Colors Optional",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 380,
+          "unit": "m2/h",
+          "raw": "360X1200dpi 1pass Speed : 380㎡/h AJ-2008TX",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 800-1000 m",
+            "en": "Jumbo media load 800-1000 m"
+          },
+          "raw": "800-1000m Jumbo media load",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Heading is \"AJ-2008TX Pro / 2016TX Pro\"; the speed lines are labelled \"AJ-2008TX\" and \"AJ-2016TX\" without Pro. Head count per model assigned by position (8/16).",
+        "tr": "Başlık \"AJ-2008TX Pro / 2016TX Pro\"; hız satırlarında \"AJ-2008TX\" ve \"AJ-2016TX\" (Pro yok) yazıyor. Kafa sayısı sıra ile atandı (8/16)."
+      },
+      "openQuestions": [
+        "Speed lines are labelled AJ-2008TX / AJ-2016TX without \"Pro\"; assumed to refer to the same two machines.",
+        "Head count per model (8/16) assigned by position.",
+        "File 18 covers AJ-2008TX Plus; the catalogue says Pro. Whoever handles file 18 should say whether these are the same machine.",
+        "No exact print width printed; \"2.0m\" is the class label."
+      ],
+      "slug": "aj-2008tx-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-2008tx-pro.webp",
+        "width": 302,
+        "height": 163,
+        "transparent": false,
+        "original": "images/originals/aj-2008tx-pro/AIN_SERIES_PRINTER_p11_obj357.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": [
+          "aj-2016tx-pro"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-2008TX Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-2008TX Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-2016tx-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-2016TX Pro",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 2.0 m class industrial high-speed dye sublimation printer with 16 Epson i3200-A1 heads. 600 m2/h at 360x1200 dpi, 1 pass; spot colours FY FM RE OR GR BL optional.",
+        "tr": "16 Epson i3200-A1 kafalı, 2,0 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı. 360x1200 dpi, 1 geçişte 600 m²/saat; FY FM RE OR GR BL özel renkler opsiyonel."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 2000,
+          "unit": "mm",
+          "text": {
+            "tr": "2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "2.0m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "16 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "16 adet Epson I3200-A1 baskı kafası (katalog iki model için sırayla \"8/16\" yazıyor)",
+            "en": "16 × Epson I3200-A1 print heads (catalogue prints \"8/16\" for the two models in order)"
+          },
+          "raw": "Epson 8/16*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 16,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk); FY FM RE OR GR BL özel renkler opsiyonel",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours); spot colours FY FM RE OR GR BL optional"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK(Eight Colors) FY FM RE OR GR BL Spot Colors Optional",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 600,
+          "unit": "m2/h",
+          "raw": "360X1200dpi 1pass Speed : 600㎡/h AJ-2016TX",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 800-1000 m",
+            "en": "Jumbo media load 800-1000 m"
+          },
+          "raw": "800-1000m Jumbo media load",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Heading is \"AJ-2008TX Pro / 2016TX Pro\"; the speed lines are labelled \"AJ-2008TX\" and \"AJ-2016TX\" without Pro. Head count per model assigned by position (8/16).",
+        "tr": "Başlık \"AJ-2008TX Pro / 2016TX Pro\"; hız satırlarında \"AJ-2008TX\" ve \"AJ-2016TX\" (Pro yok) yazıyor. Kafa sayısı sıra ile atandı (8/16)."
+      },
+      "openQuestions": [
+        "Speed lines are labelled AJ-2008TX / AJ-2016TX without \"Pro\"; assumed to refer to the same two machines.",
+        "Head count per model (8/16) assigned by position.",
+        "File 18 covers AJ-2008TX Plus; the catalogue says Pro. Whoever handles file 18 should say whether these are the same machine.",
+        "No exact print width printed; \"2.0m\" is the class label."
+      ],
+      "slug": "aj-2016tx-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-2016tx-pro.webp",
+        "width": 302,
+        "height": 163,
+        "transparent": false,
+        "original": "images/originals/aj-2008tx-pro/AIN_SERIES_PRINTER_p11_obj357.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": [
+          "aj-2008tx-pro"
+        ],
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-2016TX Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-2016TX Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-2216tx-plus",
+      "brand": "Ainkjet",
+      "model": "AJ-2216TX Plus",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 2.2 m class industrial high-speed dye sublimation printer with 16 Epson i3200-A1 heads. 690 m2/h at 360x1200 dpi, 1 pass; loads 3000 m jumbo rolls.",
+        "tr": "16 Epson i3200-A1 kafalı, 2,2 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı. 360x1200 dpi, 1 geçişte 690 m²/saat; 3000 m jumbo rulo yükler."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 2200,
+          "unit": "mm",
+          "text": {
+            "tr": "2,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "2.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "2.2m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "16 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "16 adet Epson I3200-A1 baskı kafası",
+            "en": "16 × Epson I3200-A1 print heads"
+          },
+          "raw": "Epson 16*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 16,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk)",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours)"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK (Eight Colors)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 690,
+          "unit": "m2/h",
+          "raw": "360x1200dpi 1pass Speed : 690㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 3000 m (10000 m opsiyonel)",
+            "en": "Jumbo media load 3000 m (10000 m optional)"
+          },
+          "raw": "3000m Jumbo media load (10000m Optional)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"2.2m\" is the class label."
+      ],
+      "slug": "aj-2216tx-plus",
+      "variant": null,
+      "image": {
+        "web": "images/aj-2216tx-plus.webp",
+        "width": 320,
+        "height": 166,
+        "transparent": false,
+        "original": "images/originals/aj-2216tx-plus/AIN_SERIES_PRINTER_p11_obj347.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-2216TX Plus — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-2216TX Plus — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3202pf",
+      "brand": "Ainkjet",
+      "model": "AJ-3202PF",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class direct sublimation printer from the AJ-3202PF/3203PF/3204PF line, using Epson i3200-A1 heads and CMYK ink. The catalogue prints its speed figure only for the 4-head configuration.",
+        "tr": "AJ-3202PF/3203PF/3204PF serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı direkt süblimasyon yazıcı. Katalogdaki hız değeri yalnızca 4 kafalı konfigürasyon için yazılmış."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Direct Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "2 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "2 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202PF/3203PF/3204PF\"). Head count per model is assigned by position (2/3/4 in the order of the names). \"Direct Sublimation\" is the catalogue wording; the page does not describe the process further.",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202PF/3203PF/3204PF\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4). \"Direct Sublimation\" katalogdaki ifade; sayfada sürecin ayrıntısı yok."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "The only speed on the sheet is for 4 heads, so no speed is recorded for this model.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3202pf",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3202pf.webp",
+        "width": 410,
+        "height": 166,
+        "transparent": true,
+        "original": "images/originals/aj-3202pf/AIN_SERIES_PRINTER_p8_obj243.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3203pf",
+          "aj-3204pf"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3202PF — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3202PF — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3202tx",
+      "brand": "Ainkjet",
+      "model": "AJ-3202TX",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class sublimation printer from the AJ-3202TX/3203/3204TX line, using Epson i3200-A1 heads and CMYK ink. The catalogue prints its speed figure only for the 4-head configuration.",
+        "tr": "AJ-3202TX/3203/3204TX serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı süblimasyon yazıcı. Katalogdaki hız değeri yalnızca 4 kafalı konfigürasyon için yazılmış."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "2 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "2 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "2 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 2,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202TX/3203/3204TX\"). Head count per model is assigned by position (2/3/4 in the order of the names).",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202TX/3203/3204TX\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4)."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "The only speed on the sheet is for 4 heads, so no speed is recorded for this model.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3202tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3202tx.webp",
+        "width": 401,
+        "height": 164,
+        "transparent": true,
+        "original": "images/originals/aj-3202tx/AIN_SERIES_PRINTER_p8_obj227.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3203tx",
+          "aj-3204tx"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3202TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3202TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3203pf",
+      "brand": "Ainkjet",
+      "model": "AJ-3203PF",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class direct sublimation printer from the AJ-3202PF/3203PF/3204PF line, using Epson i3200-A1 heads and CMYK ink. The catalogue prints its speed figure only for the 4-head configuration.",
+        "tr": "AJ-3202PF/3203PF/3204PF serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı direkt süblimasyon yazıcı. Katalogdaki hız değeri yalnızca 4 kafalı konfigürasyon için yazılmış."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Direct Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "3 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "3 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "3 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202PF/3203PF/3204PF\"). Head count per model is assigned by position (2/3/4 in the order of the names). \"Direct Sublimation\" is the catalogue wording; the page does not describe the process further.",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202PF/3203PF/3204PF\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4). \"Direct Sublimation\" katalogdaki ifade; sayfada sürecin ayrıntısı yok."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "The only speed on the sheet is for 4 heads, so no speed is recorded for this model.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3203pf",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3203pf.webp",
+        "width": 410,
+        "height": 166,
+        "transparent": true,
+        "original": "images/originals/aj-3202pf/AIN_SERIES_PRINTER_p8_obj243.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3202pf",
+          "aj-3204pf"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3203PF — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3203PF — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3203tx",
+      "brand": "Ainkjet",
+      "model": "AJ-3203TX",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class sublimation printer from the AJ-3202TX/3203/3204TX line, using Epson i3200-A1 heads and CMYK ink. The catalogue prints its speed figure only for the 4-head configuration.",
+        "tr": "AJ-3202TX/3203/3204TX serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı süblimasyon yazıcı. Katalogdaki hız değeri yalnızca 4 kafalı konfigürasyon için yazılmış."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "3 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "3 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "3 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 3,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202TX/3203/3204TX\"). Head count per model is assigned by position (2/3/4 in the order of the names).",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202TX/3203/3204TX\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4)."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "The only speed on the sheet is for 4 heads, so no speed is recorded for this model.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3203tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3203tx.webp",
+        "width": 401,
+        "height": 164,
+        "transparent": true,
+        "original": "images/originals/aj-3202tx/AIN_SERIES_PRINTER_p8_obj227.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3202tx",
+          "aj-3204tx"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3203TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3203TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3204pf",
+      "brand": "Ainkjet",
+      "model": "AJ-3204PF",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class direct sublimation printer from the AJ-3202PF/3203PF/3204PF line, using Epson i3200-A1 heads and CMYK ink. The catalogue gives 90 sqm/h for the 4-head, 4-pass 720x1200 dpi mode.",
+        "tr": "AJ-3202PF/3203PF/3204PF serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı direkt süblimasyon yazıcı. Katalog 4 kafa, 4 geçiş, 720x1200 dpi modu için 90 m²/saat veriyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Direct Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "4 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, 4 kafa, CMYK",
+            "en": "4-pass, 4 heads, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 90,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi)-4Heads : 90 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      ],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202PF/3203PF/3204PF\"). Head count per model is assigned by position (2/3/4 in the order of the names). \"Direct Sublimation\" is the catalogue wording; the page does not describe the process further.",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202PF/3203PF/3204PF\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4). \"Direct Sublimation\" katalogdaki ifade; sayfada sürecin ayrıntısı yok."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "90 sqm/h is printed for \"4Heads\" so it is attached to the 4-head model only.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3204pf",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3204pf.webp",
+        "width": 410,
+        "height": 166,
+        "transparent": true,
+        "original": "images/originals/aj-3202pf/AIN_SERIES_PRINTER_p8_obj243.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3202pf",
+          "aj-3203pf"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3204PF — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3204PF — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3204tx",
+      "brand": "Ainkjet",
+      "model": "AJ-3204TX",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class sublimation printer from the AJ-3202TX/3203/3204TX line, using Epson i3200-A1 heads and CMYK ink. The catalogue gives 90 sqm/h for the 4-head, 4-pass 720x1200 dpi mode.",
+        "tr": "AJ-3202TX/3203/3204TX serisinden, Epson i3200-A1 kafalı ve CMYK mürekkepli 3,2 m sınıfı süblimasyon yazıcı. Katalog 4 kafa, 4 geçiş, 720x1200 dpi modu için 90 m²/saat veriyor."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Sublimation Series Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Epson I3200-A1 baskı kafası (katalog üç model için sırayla \"2/3/4\" yazıyor)",
+            "en": "4 × Epson I3200-A1 print heads (catalogue prints \"2/3/4\" for the three models in order)"
+          },
+          "raw": "Epson 2/3/4*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK",
+            "en": "CMYK"
+          },
+          "raw": "CMYK",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "4 geçiş, 4 kafa, CMYK",
+            "en": "4-pass, 4 heads, CMYK"
+          },
+          "colors": "CMYK",
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 90,
+          "unit": "m2/h",
+          "raw": "4pass(720x1200dpi)-4Heads : 90 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 8
+          },
+          "translated": false
+        }
+      ],
+      "extras": [],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Catalogue lists three models in one block (\"AJ-3202TX/3203/3204TX\"). Head count per model is assigned by position (2/3/4 in the order of the names).",
+        "tr": "Katalog üç modeli tek blokta veriyor (\"AJ-3202TX/3203/3204TX\"). Model başına kafa sayısı isim sırasına göre atandı (2/3/4)."
+      },
+      "openQuestions": [
+        "Head count per model (2/3/4) is read by position from \"2/3/4*i3200-A1\" against the model names; the sheet does not print one head count per model.",
+        "90 sqm/h is printed for \"4Heads\" so it is attached to the 4-head model only.",
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3204tx",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3204tx.webp",
+        "width": 401,
+        "height": 164,
+        "transparent": true,
+        "original": "images/originals/aj-3202tx/AIN_SERIES_PRINTER_p8_obj227.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 8
+        },
+        "sharedWith": [
+          "aj-3202tx",
+          "aj-3203tx"
+        ],
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3204TX — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3204TX — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3208tx-pro",
+      "brand": "Ainkjet",
+      "model": "AJ-3208TX Pro",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class industrial high-speed dye sublimation printer with 8 Epson i3200-A1 heads. 500 m2/h at 360x1200 dpi, 1 pass; spot colours FY FM RE OR GR BL optional.",
+        "tr": "8 Epson i3200-A1 kafalı, 3,2 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı. 360x1200 dpi, 1 geçişte 500 m²/saat; FY FM RE OR GR BL özel renkler opsiyonel."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "8 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "8 adet Epson I3200-A1 baskı kafası",
+            "en": "8 × Epson I3200-A1 print heads"
+          },
+          "raw": "Epson 8*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 8,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk); FY FM RE OR GR BL özel renkler opsiyonel",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours); spot colours FY FM RE OR GR BL optional"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK(Eight Colors) FY FM RE OR GR BL Spot Colors Optional",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 500,
+          "unit": "m2/h",
+          "raw": "360X1200dpi 1pass Speed : 500㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 800-1000 m",
+            "en": "Jumbo media load 800-1000 m"
+          },
+          "raw": "800-1000m Jumbo media load",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3208tx-pro",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3208tx-pro.webp",
+        "width": 374,
+        "height": 159,
+        "transparent": false,
+        "original": "images/originals/aj-3208tx-pro/AIN_SERIES_PRINTER_p11_obj349.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-3208TX Pro — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3208TX Pro — Sublimation and Textile (TX)"
+        }
+      }
+    },
+    {
+      "id": "aj-3216tx-plus",
+      "brand": "Ainkjet",
+      "model": "AJ-3216TX Plus",
+      "family": "textile-tx",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3.2 m class industrial high-speed dye sublimation printer with 16 Epson i3200-A1 heads. 830 m2/h at 360x1200 dpi, 1 pass; loads 10000 m jumbo rolls.",
+        "tr": "16 Epson i3200-A1 kafalı, 3,2 m sınıfı endüstriyel yüksek hızlı süblimasyon yazıcı. 360x1200 dpi, 1 geçişte 830 m²/saat; 10000 m jumbo rulo yükler."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": {
+          "value": 3200,
+          "unit": "mm",
+          "text": {
+            "tr": "3,2 m sınıfı (katalogdaki boy etiketi, belirtilmiş azami baskı genişliği değil)",
+            "en": "3.2 m class (size label in the catalogue, not a stated maximum print width)"
+          },
+          "raw": "3.2m Industrial High Speed Dye Sublimation Printer",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "16 × Epson I3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "16 adet Epson I3200-A1 baskı kafası",
+            "en": "16 × Epson I3200-A1 print heads"
+          },
+          "raw": "Epson 16*i3200-A1 Print Heads",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false,
+          "count": 16,
+          "model": "Epson I3200-A1",
+          "options": null
+        },
+        "colors": {
+          "value": "CMYK / CMYK LC LM LK LLK",
+          "unit": null,
+          "text": {
+            "tr": "CMYK veya CMYK+LC+LM+LK+LLK (sekiz renk)",
+            "en": "CMYK, or CMYK+LC+LM+LK+LLK (eight colours)"
+          },
+          "raw": "CMYK / CMYK LC LM LK LLK(Eight Colors)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        },
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "1 geçiş",
+            "en": "1-pass"
+          },
+          "colors": null,
+          "passes": 1,
+          "resolution": "360x1200 dpi",
+          "value": 830,
+          "unit": "m2/h",
+          "raw": "360x1200dpi 1pass Speed : 830㎡/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "jumbo-media",
+          "label": {
+            "tr": "Jumbo rulo yükü",
+            "en": "Jumbo media load"
+          },
+          "text": {
+            "tr": "Jumbo rulo yükü 10000 m",
+            "en": "Jumbo media load 10000 m"
+          },
+          "raw": "10000m Jumbo media load",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 11
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No exact print width printed; \"3.2m\" is the class label."
+      ],
+      "slug": "aj-3216tx-plus",
+      "variant": null,
+      "image": {
+        "web": "images/aj-3216tx-plus.webp",
+        "width": 385,
+        "height": 150,
+        "transparent": true,
+        "original": "images/originals/aj-3216tx-plus/AIN_SERIES_PRINTER_p11_obj351.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 11
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "AJ-3216TX Plus — Süblimasyon ve Tekstil (TX)",
+          "en": "AJ-3216TX Plus — Sublimation and Textile (TX)"
+        }
+      }
+    }
+  ]
+}

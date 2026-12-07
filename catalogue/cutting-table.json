@@ -1,0 +1,407 @@
+{
+  "family": {
+    "id": "cutting-table",
+    "label": {
+      "tr": "Kesim Masası",
+      "en": "Cutting Table"
+    }
+  },
+  "products": [
+    {
+      "id": "gk-3225",
+      "brand": "Fayon",
+      "model": "GK-3225",
+      "family": "cutting-table",
+      "scope": "primary",
+      "summary": {
+        "en": "Fayon GK-3225 is a two-head cutting table with a 3200 x 2500 mm working size and a conveyor countertop. It comes with a PC console, two 7.5 kW vacuum pumps, a CCD camera and an automatic knife calibration device.",
+        "tr": "Fayon GK-3225, 3200 x 2500 mm çalışma ölçülü, konveyör tablalı, iki kafalı bir kesim masasıdır. PC kumanda konsolu, 2 adet 7,5 kW vakum pompası, CCD kamera ve otomatik bıçak kalibrasyon cihazı ile gelir."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": {
+          "value": "3200 x 2500",
+          "unit": "mm",
+          "text": {
+            "tr": "Çalışma ölçüsü 3200 x 2500 mm (kesim alanı; bu makine baskı yapmaz)",
+            "en": "Working size 3200 x 2500 mm (cutting area; this machine does not print)"
+          },
+          "raw": "3200*2500mm",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": null,
+        "colors": null,
+        "inkType": null,
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "countertop",
+          "label": {
+            "tr": "Tabla tipi",
+            "en": "Countertop type"
+          },
+          "text": {
+            "tr": "Konveyör tabla",
+            "en": "Conveyor countertop"
+          },
+          "raw": "CONVERYOR COUNTERTOP",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "platform",
+          "label": {
+            "tr": "Kesim platformu",
+            "en": "Cutting platform"
+          },
+          "text": {
+            "tr": "Çok fonksiyonlu kesim platformu (kılavuz bantlı platform ile)",
+            "en": "Multi-functional cutting platform (with guide belt platform)"
+          },
+          "raw": "Multi-functional cutting platform (with guide belt platform)",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "pc-console",
+          "label": {
+            "tr": "PC kumanda konsolu",
+            "en": "PC console"
+          },
+          "text": {
+            "tr": "Bağımsız PC kumanda konsolu",
+            "en": "PC independent console"
+          },
+          "raw": "PC independent console",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "vacuum-pumps",
+          "label": {
+            "tr": "Vakum pompaları",
+            "en": "Vacuum pumps"
+          },
+          "text": {
+            "tr": "2 adet 7,5 kW vakum pompası",
+            "en": "2 x 7.5 kW vacuum pump"
+          },
+          "raw": "2x 7.5kw vacuum pump",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "heads",
+          "label": {
+            "tr": "Kafalar",
+            "en": "Heads"
+          },
+          "text": {
+            "tr": "İki kafa",
+            "en": "Two head"
+          },
+          "raw": "two head",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "roll-holder",
+          "label": {
+            "tr": "Rulo taşıyıcı",
+            "en": "Roll holder"
+          },
+          "text": {
+            "tr": "Ağır hizmet tipi rulo malzeme taşıyıcı raf",
+            "en": "Heavy duty roll media holder rack"
+          },
+          "raw": "Heavy duty roll media holder rack",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "ccd",
+          "label": {
+            "tr": "CCD kamera",
+            "en": "CCD camera"
+          },
+          "text": {
+            "tr": "CCD kamera",
+            "en": "CCD camera"
+          },
+          "raw": "CCD camera",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "aki",
+          "label": {
+            "tr": "Otomatik bıçak kalibrasyonu",
+            "en": "Auto knife calibration"
+          },
+          "text": {
+            "tr": "AKI cihazı (otomatik bıçak kalibrasyon aleti)",
+            "en": "AKI device (auto knife calibration instrument)"
+          },
+          "raw": "AKI device (Auto knife calibration instrument )",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "compressor",
+          "label": {
+            "tr": "Hava kompresörü",
+            "en": "Air compressor"
+          },
+          "text": {
+            "tr": "Hava kompresörü dahil",
+            "en": "Air compressor included"
+          },
+          "raw": "air compressor included",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-v-cut",
+          "label": {
+            "tr": "Opsiyonel takım: V kesim takımı",
+            "en": "Optional tool: V cut tool"
+          },
+          "text": {
+            "tr": "V kesim takımı, opsiyonel",
+            "en": "V cut tool, offered as an option"
+          },
+          "raw": "V cut tool",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-drag",
+          "label": {
+            "tr": "Opsiyonel takım: sürükleme takımı",
+            "en": "Optional tool: drag tool"
+          },
+          "text": {
+            "tr": "Sürükleme takımı, opsiyonel",
+            "en": "Drag tool, offered as an option"
+          },
+          "raw": "Drag tool",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-creasing",
+          "label": {
+            "tr": "Opsiyonel takım: kırım (creasing) takımı",
+            "en": "Optional tool: creasing tool"
+          },
+          "text": {
+            "tr": "Kırım takımı, opsiyonel",
+            "en": "Creasing tool, offered as an option"
+          },
+          "raw": "creasing tool",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-spindle-1800w",
+          "label": {
+            "tr": "Opsiyonel takım: 1,8 kW spindle",
+            "en": "Optional tool: 1.8 kW spindle"
+          },
+          "text": {
+            "tr": "1,8 kW spindle (3 kafa, toz toplama sistemli), opsiyonel",
+            "en": "1.8 kW spindle (3 head, with dust collecting system), offered as an option"
+          },
+          "raw": "1.8kw spindle (3 head ,with dust collecting system)",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-spindle-288w",
+          "label": {
+            "tr": "Opsiyonel takım: 288 W spindle",
+            "en": "Optional tool: 288 W spindle"
+          },
+          "text": {
+            "tr": "288 W spindle (2 kafa, toz toplama sistemli), opsiyonel",
+            "en": "288 W spindle (2 head, with dust collecting system), offered as an option"
+          },
+          "raw": "288w spindle (2 head ,with dust collecting system)",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-circular",
+          "label": {
+            "tr": "Opsiyonel takım: elektrikli dairesel bıçak",
+            "en": "Optional tool: electric circular tool"
+          },
+          "text": {
+            "tr": "Elektrikli dairesel bıçak, opsiyonel",
+            "en": "Electric circular tool, offered as an option"
+          },
+          "raw": "electric circular tool",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "option-oscillating",
+          "label": {
+            "tr": "Opsiyonel takım: salınımlı bıçak",
+            "en": "Optional tool: oscillating knife"
+          },
+          "text": {
+            "tr": "Salınımlı bıçak, opsiyonel",
+            "en": "Oscillating knife, offered as an option"
+          },
+          "raw": "oscillating knife",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "free-blades",
+          "label": {
+            "tr": "Ücretsiz bıçaklar",
+            "en": "Free blades"
+          },
+          "text": {
+            "tr": "Ücretsiz dahil: salınımlı için 10 adet, sürükleme için 10 adet bıçak",
+            "en": "Included free: 10 blades for oscillating, 10 for drag"
+          },
+          "raw": "10 pcs blade  for oscillating ,10 pcs for drag",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        },
+        {
+          "key": "free-parts",
+          "label": {
+            "tr": "Ücretsiz yedek parça",
+            "en": "Free parts"
+          },
+          "text": {
+            "tr": "Ücretsiz dahil: Z ekseni için 2 kayış, 2 güvenlik sensörü",
+            "en": "Included free: 2 belts for Z axis, 2 safety sensors"
+          },
+          "raw": "2x belt for Z axis,2x safety sensor",
+          "source": {
+            "file": "quotation sheet for 3225.pdf",
+            "page": 1
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "quotation sheet for 3225.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "notes": {
+        "en": "Source is an internal quotation sheet; only specs and configuration are taken, all commercial columns are left out. The sheet header names the company Henan Fayon Tech, while the logo and the machine body read Kartech; brand set to Fayon as instructed. No printhead, speed, power or weight data is given.",
+        "tr": "Kaynak dahili bir teklif sayfasıdır; yalnızca teknik özellikler ve konfigürasyon alınmıştır, ticari sütunlar dışarıda bırakılmıştır. Sayfa başlığında şirket Henan Fayon Tech olarak geçiyor, logo ve makine gövdesinde ise Kartech yazıyor; marka talimata uygun olarak Fayon seçildi. Baskı kafası, hız, güç veya ağırlık verisi yok."
+      },
+      "openQuestions": [
+        "Logo and machine body read Kartech while the company line reads Henan Fayon Tech; brand set to Fayon per instruction, please confirm the commercial brand name.",
+        "The sheet gives no machine dimensions, weight, power, cutting speed, cutting thickness or accuracy.",
+        "\"two head\" in the base configuration: the sheet does not say which tools the two heads carry by default (the tools listed under options are separate items).",
+        "The 1.8 kW spindle is listed as \"3 head\" and the 288 W spindle as \"2 head\"; the sheet does not explain how this relates to the base two-head machine.",
+        "Countertop is printed \"CONVERYOR COUNTERTOP\" (typo for conveyor); interpreted as conveyor countertop.",
+        "The commercial columns of the table were deliberately not transcribed."
+      ],
+      "slug": "gk-3225",
+      "variant": null,
+      "image": {
+        "web": "images/gk-3225.webp",
+        "width": 995,
+        "height": 495,
+        "transparent": true,
+        "original": null,
+        "originalNote": "whole-page raster of the internal quotation (contains the supplier letterhead); only the cropped machine image is kept",
+        "source": {
+          "file": "quotation sheet for 3225.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; near-white page background removed",
+        "alt": {
+          "tr": "GK-3225 — Kesim Masası",
+          "en": "GK-3225 — Cutting Table"
+        }
+      }
+    }
+  ]
+}

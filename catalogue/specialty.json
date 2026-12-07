@@ -1,0 +1,345 @@
+{
+  "family": {
+    "id": "specialty",
+    "label": {
+      "tr": "Özel Baskı (silindir, 3D doku)",
+      "en": "Specialty (cylinder, 3D texture)"
+    }
+  },
+  "products": [
+    {
+      "id": "aj-360c",
+      "brand": "Ainkjet",
+      "model": "AJ-360C",
+      "family": "specialty",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "An industrial cylinder printer with 4 Ricoh G6 heads for 360-degree printing on cylindrical and conical bottles. Prints colour, white and varnish in one pass, with a high drop distance and UV ink.",
+        "tr": "Silindirik ve konik şişelerde 360 derece baskı için 4 Ricoh G6 kafalı endüstriyel silindir yazıcı. Renk, beyaz ve verniği tek seferde basar; yüksek damla mesafesi ve UV mürekkep kullanır."
+      },
+      "printsOn": {
+        "en": "Cylinder bottles and conical bottles (bottles, cups, cans shown in the photos).",
+        "tr": "Silindir ve konik şişeler (fotoğraflarda şişe, bardak ve kutu görülüyor).",
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 16
+        }
+      },
+      "applications": {
+        "en": [
+          "Cylinder printing",
+          "Conical bottle printing",
+          "Colour, white and varnish in one pass"
+        ],
+        "tr": [
+          "Silindir baskı",
+          "Konik şişe baskı",
+          "Renk, beyaz ve vernik tek seferde"
+        ],
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 16
+        }
+      },
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "4 × Ricoh G6",
+          "unit": null,
+          "text": {
+            "tr": "4 adet Ricoh G6 baskı kafası",
+            "en": "4 × Ricoh G6 print heads"
+          },
+          "raw": "(4*Ricoh G6)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false,
+          "count": 4,
+          "model": "Ricoh G6",
+          "options": null
+        },
+        "colors": null,
+        "inkType": {
+          "value": "Environmentally friendly UV ink",
+          "unit": null,
+          "text": {
+            "tr": "Çevre dostu UV mürekkep; UV ile kuruduktan sonra güçlü yapışma",
+            "en": "Environmentally friendly UV ink with strong adhesion after UV curing"
+          },
+          "raw": "It is an environmentally friendly UV ink with excellent color development and color reprehensibility. After being cured by ultraviolet radiation, it produces gorgeous colors and has strong adhesion.",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": {
+          "value": "Ultraviolet radiation",
+          "unit": null,
+          "text": {
+            "tr": "UV ile kurutma",
+            "en": "UV curing"
+          },
+          "raw": "After being cured by ultraviolet radiation",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false
+        },
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [],
+      "extras": [
+        {
+          "key": "wrap-360",
+          "label": {
+            "tr": "360 derece baskı",
+            "en": "360-degree printing"
+          },
+          "text": {
+            "tr": "360 derece kesintisiz baskı, spiral baskı algoritmaları",
+            "en": "360-degree continuous printing using spiral printing algorithms"
+          },
+          "raw": "360 Seamless printing; The latest generation of spiral printing algorithms",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false
+        },
+        {
+          "key": "drop-distance",
+          "label": {
+            "tr": "Damla mesafesi",
+            "en": "Drop distance"
+          },
+          "text": {
+            "tr": "Yüksek damla mesafesiyle baskı",
+            "en": "High drop distance printing"
+          },
+          "raw": "High drop distance printing",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false
+        },
+        {
+          "key": "one-pass-layers",
+          "label": {
+            "tr": "Katmanlar",
+            "en": "Layers"
+          },
+          "text": {
+            "tr": "Renk, beyaz ve verniği aynı anda basar",
+            "en": "Prints colour, white and varnish at once"
+          },
+          "raw": "Print color,white & varnish at once",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 16
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "notes": null,
+      "openQuestions": [
+        "No speed, bottle size range or resolution printed."
+      ],
+      "slug": "aj-360c",
+      "variant": null,
+      "image": {
+        "web": "images/aj-360c.webp",
+        "width": 545,
+        "height": 639,
+        "transparent": false,
+        "original": "images/originals/aj-360c/AIN_SERIES_PRINTER_p16_obj575.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 16
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-360C — Özel Baskı (silindir, 3D doku)",
+          "en": "AJ-360C — Specialty (cylinder, 3D texture)"
+        }
+      }
+    },
+    {
+      "id": "aj-s580",
+      "brand": "Ainkjet",
+      "model": "AJ-S580",
+      "family": "specialty",
+      "scope": "series-catalogue",
+      "summary": {
+        "en": "A 3D multi-layer texture painting industrial printer with 5 Epson heads (3 × i3200-U1, 1 × i1600-U1, 1 × i3200(8)-A1HD) and 9 ink colours. 4.5 sqm/h; texture, hot-stamping and frosting effects in one print.",
+        "tr": "5 Epson kafalı (3 × i3200-U1, 1 × i1600-U1, 1 × i3200(8)-A1HD) ve 9 mürekkep renkli 3D çok katmanlı doku baskı makinesi. 4,5 m²/saat; doku, sıcak yaldız ve buzlu efektleri tek baskıda."
+      },
+      "printsOn": null,
+      "applications": null,
+      "specs": {
+        "printWidth": null,
+        "printArea": null,
+        "mediaWidth": null,
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "5 × Epson (3 × i3200-U1 + 1 × i1600-U1 + 1 × i3200(8)-A1HD)",
+          "unit": null,
+          "text": {
+            "tr": "5 adet Epson kafa: 3 × i3200-U1, 1 × i1600-U1, 1 × i3200(8)-A1HD",
+            "en": "5 Epson heads: 3 × i3200-U1, 1 × i1600-U1, 1 × i3200(8)-A1HD"
+          },
+          "raw": "5pcs Epson Heads 3xi3200-U1 + 1x i1600-U1 + 1x i3200(8)-A1HD",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 17
+          },
+          "translated": false,
+          "count": 5,
+          "model": "Epson",
+          "options": null
+        },
+        "colors": {
+          "value": "C M Y K Lc Lm Lk W V (9 colours)",
+          "unit": null,
+          "text": {
+            "tr": "9 renk: C, M, Y, K, Lc, Lm, Lk, W, V",
+            "en": "9 colours: C, M, Y, K, Lc, Lm, Lk, W, V"
+          },
+          "raw": "9 Colors Special Ink For Texture Painting (chips C M Y K Lc Lm Lk W V)",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 17
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "Special ink for texture painting",
+          "unit": null,
+          "text": {
+            "tr": "Doku baskı için özel mürekkep",
+            "en": "Special ink for texture painting"
+          },
+          "raw": "Special Ink For Texture Painting",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 17
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": null,
+        "rip": null,
+        "fileFormats": null,
+        "power": null,
+        "environment": null,
+        "dimensions": null,
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "Başlık hızı (mod belirtilmemiş)",
+            "en": "Headline speed (mode not printed)"
+          },
+          "colors": null,
+          "passes": null,
+          "resolution": null,
+          "value": 4.5,
+          "unit": "m2/h",
+          "raw": "4.5 sqm/h",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 17
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "effects",
+          "label": {
+            "tr": "Efektler",
+            "en": "Effects"
+          },
+          "text": {
+            "tr": "Doku, sıcak yaldız ve buzlu efektleri aynı anda",
+            "en": "Texture, hot-stamping and frosting effects printed at the same time"
+          },
+          "raw": "Achieve Texture & Hot stamping & Frosting Effects Printing Same Time",
+          "source": {
+            "file": "AIN SERIES PRINTER.pdf",
+            "page": 17
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AIN SERIES PRINTER.pdf",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "notes": {
+        "en": "The machine photo shows a roll-fed UV printer; the catalogue headline calls it a \"3D Multi-layer Texture Painting Industrial Printer\", so it is filed under specialty.",
+        "tr": "Fotoğrafta rulo beslemeli bir UV yazıcı görünüyor; katalog başlığı \"3D Multi-layer Texture Painting Industrial Printer\" olduğu için specialty altında sınıflandı."
+      },
+      "openQuestions": [
+        "4.5 sqm/h is printed without a pass count or resolution.",
+        "No print width printed."
+      ],
+      "slug": "aj-s580",
+      "variant": null,
+      "image": {
+        "web": "images/aj-s580.webp",
+        "width": 930,
+        "height": 432,
+        "transparent": false,
+        "original": "images/originals/aj-s580/AIN_SERIES_PRINTER_p17_obj589.jpg",
+        "originalNote": null,
+        "source": {
+          "file": "AIN SERIES PRINTER.pdf",
+          "page": 17
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-S580 — Özel Baskı (silindir, 3D doku)",
+          "en": "AJ-S580 — Specialty (cylinder, 3D texture)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "family": {
+    "id": "label",
+    "label": {
+      "tr": "Etiket Baskı",
+      "en": "Label Printing"
+    }
+  },
+  "products": [
+    {
+      "id": "aj-330e",
+      "brand": "Ainkjet",
+      "model": "AJ-330E",
+      "family": "label",
+      "scope": "primary",
+      "summary": {
+        "tr": "Dijital etiket baskı makinesi: baskı, laminasyon, kesim, atık sıyırma, şerit kesim ve sarım tek makinede. UV (2 veya 3 adet i1600-U1) ya da su bazlı (2 adet i3200-A1) seçeneği var; baskı genişliği 110-330 mm.",
+        "en": "A digital label press that prints, laminates, cuts, strips waste, slits and winds in one machine. Comes with UV (2 or 3 x i1600-U1) or water-based (2 x i3200-A1) heads; print width 110-330 mm."
+      },
+      "printsOn": {
+        "tr": "Kuşe kağıt, sentetik kağıt, parlak kağıt, PP, PET, PE vb.; su bazlı mürekkepte su bazlı kaplamalı malzeme.",
+        "en": "Coated paper, synthetic paper, high gloss paper, PP, PET, PE, etc., or media with a water-based coating.",
+        "source": {
+          "file": "AJ-330E.pdf",
+          "page": 2
+        }
+      },
+      "applications": {
+        "tr": [
+          "Lojistik etiketleri",
+          "Perakende etiketleri",
+          "Sağlık sektörü etiketleri",
+          "Üretim etiketleri, izleme ve tanımlama",
+          "Barkod ve QR kod etiketleri"
+        ],
+        "en": [
+          "Logistics labels",
+          "Retail labels",
+          "Healthcare labels",
+          "Manufacturing labels for tracking and identification",
+          "Barcode and QR code labels"
+        ],
+        "source": {
+          "file": "AJ-330E.pdf",
+          "page": 2
+        }
+      },
+      "specs": {
+        "printWidth": {
+          "value": "110-330",
+          "unit": "mm",
+          "text": {
+            "tr": "110-330 mm baskı genişliği",
+            "en": "110-330 mm print width"
+          },
+          "raw": "110-330mm",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "printArea": null,
+        "mediaWidth": {
+          "value": "120-350",
+          "unit": "mm",
+          "text": {
+            "tr": "120-350 mm besleme (stok) genişliği",
+            "en": "120-350 mm feedstock width"
+          },
+          "raw": "120-350mm",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "mediaThickness": null,
+        "mediaWeight": null,
+        "printHeads": {
+          "value": "UV - 2&3 X i1600-U1  WaterBased - Epson 2 X i3200-A1",
+          "unit": null,
+          "text": {
+            "tr": "UV: 2 veya 3 adet i1600-U1; su bazlı: 2 adet Epson i3200-A1",
+            "en": "UV: 2 or 3 x i1600-U1; water-based: 2 x Epson i3200-A1"
+          },
+          "raw": "UV -  2&3 X i1600-U1  WaterBased - Epson 2 X i3200-A1",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 1
+          },
+          "translated": false,
+          "count": null,
+          "model": "Epson I1600-U1 (UV) / Epson I3200-A1 (water-based)",
+          "options": "UV: 2 or 3 x I1600-U1; water-based: 2 x I3200-A1"
+        },
+        "colors": {
+          "value": "UV: CMYK+W / CMYK",
+          "unit": null,
+          "text": {
+            "tr": "UV: CMYK+W / CMYK",
+            "en": "UV: CMYK+W / CMYK"
+          },
+          "raw": "UV Ink (CMYK+W/CMYK) or Waterbased Ink",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkType": {
+          "value": "UV Ink (CMYK+W/CMYK) or Waterbased Ink",
+          "unit": null,
+          "text": {
+            "tr": "UV mürekkep (CMYK+W/CMYK) veya su bazlı mürekkep",
+            "en": "UV ink (CMYK+W/CMYK) or water-based ink"
+          },
+          "raw": "UV Ink (CMYK+W/CMYK) or Waterbased Ink",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "inkSupply": null,
+        "resolution": null,
+        "curing": null,
+        "interface": {
+          "value": "Gigabit Network Port",
+          "unit": null,
+          "text": {
+            "tr": "Gigabit ağ portu",
+            "en": "Gigabit network port"
+          },
+          "raw": "Gigabit Network Port",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "rip": null,
+        "fileFormats": null,
+        "power": {
+          "value": "220V ± 5%, 16A, 50Hz ± 1; printer 1100 W, cutting machine 350 W",
+          "unit": null,
+          "text": {
+            "tr": "220 V ± %5, 16 A, 50 Hz ± 1; yazıcı 1100 W, kesim makinesi 350 W",
+            "en": "220V ± 5%, 16A, 50Hz ± 1; printer 1100 W, cutting machine 350 W"
+          },
+          "raw": "Power Supply 220V±5%,16A,50Hz±1; Rated power Printer:1100W Cutting Machine: 350W",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "environment": {
+          "value": "20-27 °C, 40%-70% RH",
+          "unit": null,
+          "text": {
+            "tr": "20-27 °C, %40-70 bağıl nem",
+            "en": "20-27 °C, 40%-70% RH"
+          },
+          "raw": "Temperature 20℃-27℃, humidity 40%-70%RH",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "dimensions": {
+          "value": "2480 x 1450 x 1480 mm (L x W x H)",
+          "unit": "mm",
+          "text": {
+            "tr": "2480 (U) x 1450 (G) x 1480 (Y) mm",
+            "en": "2480 (L) x 1450 (W) x 1480 (H) mm"
+          },
+          "raw": "2480mm（L）*1450mm（W）*1480m m(H)",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        "weight": null,
+        "packing": null
+      },
+      "speeds": [
+        {
+          "mode": {
+            "tr": "Su bazlı, 2 adet i3200-A1, 2 geçiş",
+            "en": "Water-based, 2 x i3200-A1, 2 pass"
+          },
+          "colors": null,
+          "passes": 2,
+          "resolution": "720x1200 dpi",
+          "value": 50,
+          "unit": "m/h",
+          "raw": "720x1200dpi - 2pass 50 m/h",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Su bazlı, 2 adet i3200-A1, 4 geçiş",
+            "en": "Water-based, 2 x i3200-A1, 4 pass"
+          },
+          "colors": null,
+          "passes": 4,
+          "resolution": "720x2400 dpi",
+          "value": 25,
+          "unit": "m/h",
+          "raw": "720x2400dpi - 4pass 25 m/h",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "UV, 3 adet i1600-U1 (2C+W), 4 geçiş",
+            "en": "UV, 3 x i1600-U1 (2C+W), 4 pass"
+          },
+          "colors": null,
+          "passes": 4,
+          "resolution": "720x1200 dpi",
+          "value": 27,
+          "unit": "m/h",
+          "raw": "720x1200dpi - 4pass 27 m/h",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "UV, 3 adet i1600-U1 (2C+W), 6 geçiş",
+            "en": "UV, 3 x i1600-U1 (2C+W), 6 pass"
+          },
+          "colors": null,
+          "passes": 6,
+          "resolution": "720x1800 dpi",
+          "value": 18,
+          "unit": "m/h",
+          "raw": "720x1800dpi - 6pass 18 m/h",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "mode": {
+            "tr": "Baskı hızı (teknik tablo)",
+            "en": "Printing speed (spec table)"
+          },
+          "colors": null,
+          "passes": null,
+          "resolution": null,
+          "value": "0.5-1",
+          "unit": "m/min",
+          "raw": "0.5-1m/min",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "extras": [
+        {
+          "key": "one-pass-line",
+          "label": {
+            "tr": "Baskı, laminasyon, kesim, atık sıyırma, şerit kesim, sarım tek makinede",
+            "en": "Print, laminate, die-cut, waste discharge, strip cut, wind in one machine"
+          },
+          "text": {
+            "tr": "Altı iş adımı tek makinede tamamlanıyor.",
+            "en": "Six process steps are completed on one machine."
+          },
+          "raw": "Printing/laminating/die-cutting/waste discharge/striping/winding are completed by one machine",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "no-plate",
+          "label": {
+            "tr": "Kalıp gerektirmiyor",
+            "en": "No plate required"
+          },
+          "text": {
+            "tr": "UV dijital inkjet; plaka gerekmiyor.",
+            "en": "UV digital inkjet; no plate required."
+          },
+          "raw": "Adopting UV digital inkjet technology, no plate required, efficient and fast",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "no-coating",
+          "label": {
+            "tr": "Çoğu malzemede kaplama ve laminasyon gerekmiyor",
+            "en": "No coating or lamination needed for most materials"
+          },
+          "text": {
+            "tr": "Malzeme maliyetinden tasarruf.",
+            "en": "Saves material costs."
+          },
+          "raw": "No coating is required for materials, and most materials do not need lamination",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "feed-capacity",
+          "label": {
+            "tr": "Besleme kapasitesi",
+            "en": "Feed capacity"
+          },
+          "text": {
+            "tr": "Besleme kapasitesi en fazla 1000 m, en büyük sarım çapı 400-500 mm.",
+            "en": "Feed capacity up to 1000 m; maximum winding diameter 400-500 mm."
+          },
+          "raw": "Feed capacity ≤1000m; Maximum Winding Diameter 400-500mm",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "cutting",
+          "label": {
+            "tr": "Kesim hızı ve en küçük kesim karakteri",
+            "en": "Pattern cutting speed and minimum cut character"
+          },
+          "text": {
+            "tr": "Desen kesim hızı 50-200 mm/s; en küçük kesim karakteri 5 mm (grafiğe göre değişir).",
+            "en": "Pattern cutting speed 50-200 mm/s; minimum cut character 5 mm (varies with the graphic)."
+          },
+          "raw": "Pattern Cutting Speed 50-200mm/s; Minimum Cut Character 5mm (For different characters graphics cutting is different)",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        },
+        {
+          "key": "variable-data",
+          "label": {
+            "tr": "Değişken veri baskısı",
+            "en": "Variable data printing"
+          },
+          "text": {
+            "tr": "Değişken veri eklentisiyle otomatik numaralandırma yapılabiliyor.",
+            "en": "Variable data plug-ins allow automatic numbering of each label."
+          },
+          "raw": "Support Variable Data Printing",
+          "source": {
+            "file": "AJ-330E.pdf",
+            "page": 2
+          },
+          "translated": false
+        }
+      ],
+      "sources": [
+        {
+          "file": "AJ-330E.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "notes": {
+        "tr": "Hız çubukları metre/saat (m/h) cinsinden, alan değil uzunluk. Teknik tabloda baskı hızı 0,5-1 m/dk olarak veriliyor.",
+        "en": "Speed bars are in metres per hour (m/h), a length, not an area. The spec table gives printing speed as 0.5-1 m/min."
+      },
+      "openQuestions": [
+        "Speed bars are printed in m/h (linear); the spec table says 0.5-1 m/min. 50 m/h is about 0.83 m/min, so the two are roughly consistent, but the sheet does not reconcile them.",
+        "No maximum resolution is printed; resolutions appear only in the speed bars.",
+        "UV heads: cover says '2&3 X i1600-U1', speed bar says '3*i1600-U1 (2C+W)'. Whether the 2-head version has its own speed is not printed.",
+        "Dimensions line prints '1480m m(H)'; read as mm."
+      ],
+      "slug": "aj-330e",
+      "variant": null,
+      "image": {
+        "web": "images/aj-330e.webp",
+        "width": 1312,
+        "height": 1052,
+        "transparent": false,
+        "original": "images/originals/aj-330e/AJ-330E_p1_obj47.webp",
+        "originalNote": "decoded from a Flate-compressed raw bitmap in the PDF and stored as lossless WebP (pixel-identical)",
+        "source": {
+          "file": "AJ-330E.pdf",
+          "page": 1
+        },
+        "sharedWith": null,
+        "treatment": "cropped from the brochure page; background left as printed",
+        "alt": {
+          "tr": "AJ-330E — Etiket Baskı",
+          "en": "AJ-330E — Label Printing"
+        }
+      }
+    }
+  ]
+}

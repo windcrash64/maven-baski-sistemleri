@@ -1,0 +1,10 @@
+{
+  "showManufacturerBrand": true,
+  "manufacturerDisplayNames": {
+    "Ainkjet": "Ainkjet",
+    "LANQI": "LANQI",
+    "RUIYIN": "RUIYIN",
+    "Fayon": "Fayon"
+  },
+  "_note": "Set showManufacturerBrand to false to hide the manufacturer name on every page. Edit manufacturerDisplayNames to rename a manufacturer site-wide. Model codes (AJ-..., IF..., GK-...) are separate and stay in each product."
+}
